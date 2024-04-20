@@ -93,7 +93,7 @@ const RegisterScreen = ({ navigation }: Props) => {
             }}
             >
                 <Image
-                    source={require('../../assets/images/ccLogo.png')}
+                    source={require('../../assets/images/ccLogo.jpg')}
                     style={{ width: 200, height: 200 }}
                 ></Image>
             </View>

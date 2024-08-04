@@ -26,7 +26,9 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
             .then(() => {
                 setRefreshing(false);
             });
-        queryClient.invalidateQueries(['entityList']);
+        queryClient.invalidateQueries({
+            queryKey: ['entityList']
+        });
     }, []);
     const eligibleDaysQuery = useQuery('eligibleDays', () => agent.TravelLog.getEligibleDays());
     if (eligibleDaysQuery.isLoading) {

@@ -1,25 +1,25 @@
 import { Dialog, SpeedDial, Tab, TabView } from '@rneui/themed';
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import {
-    Alert, StatusBar,
+    Alert
 } from 'react-native';
 import DashboardScreen from './Dashboard.screen';
 import SettingsScreen from './Settings.screen';
 import { useQuery, useQueryClient } from 'react-query';
 import agent from '../../agent';
-import { MMKVLoader, useMMKVStorage } from 'react-native-mmkv-storage';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
+import { useStorage, removeStorageItem } from '../Storage/mmkvStorageUtil';
 
-const storage = new MMKVLoader().initialize();
 type Props = {
     navigation: any;
 };
 const HomeScreen = ({ navigation }: Props) => {
     const queryClient = useQueryClient();
-    const [authToken, setAuthToken] = useMMKVStorage('authenticationToken', storage, '');
+    const [authToken, setAuthToken] = useStorage('authenticationToken', '');
     if (authToken !== '') {
-        agent.setToken(authToken!);
+        agent.setToken(authToken);
     }
+
     const [index, setIndex] = React.useState(0);
     const [speedDialOpen, setSpeedDialOpen] = React.useState(false);
     const { isLoading, isError, error, isSuccess } = useQuery('authenticationState', () => {
@@ -28,7 +28,8 @@ const HomeScreen = ({ navigation }: Props) => {
 
     const setHasTokenExpired = () => {
         console.log("Token has expired!");
-        storage.removeItem('authenticationToken');
+        agent.removeToken();
+        removeStorageItem('authenticationToken');
         navigation.navigate("Login");
     }
 
@@ -44,29 +45,26 @@ const HomeScreen = ({ navigation }: Props) => {
                 let message = JSON.parse(JSON.stringify(error));
                 let messageBody = message.response.body;
                 if (messageBody.appStatusCode === ERROR_CODES.UnauthorizedException) {
-                    navigation.navigate('Login');
+                    setHasTokenExpired();
                 }
                 if (messageBody.appStatusCode === ERROR_CODES.TokenExpiredException) {
                     Alert.alert("Error, token expired. Please log in again.");
-                    storage.removeItem('authenticationToken');
-                    agent.removeToken();
-                    navigation.navigate('Login');
+                    setHasTokenExpired();
                 }
                 if (messageBody.appStatusCode === ERROR_CODES.JsonWebTokenException
                     || messageBody.appStatusCode === ERROR_CODES.NotBeforeException) {
                     Alert.alert("Error, token invalid. Please log in again.");
-                    storage.removeItem('authenticationToken');
-                    agent.removeToken();
-                    navigation.navigate('Login');
+                    setHasTokenExpired();
                 }
             }
             catch (e) {
                 Alert.alert('Error, unable to reach server. Will retry in 5 seconds.');
                 setTimeout(() => {
-                    queryClient.invalidateQueries('authenticationState');
+                    queryClient.invalidateQueries({
+                        queryKey: ['authenticationState']
+                    });
                 }, 5000);
             }
-
         }
     }
     if (isSuccess) {

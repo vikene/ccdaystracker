@@ -10,6 +10,9 @@ import { QueryClient, useMutation, useQuery, useQueryClient } from 'react-query'
 import agent from '../../agent';
 import { SignupDto } from '../DTOs/incoming/signup.dto';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
+import { MMKVLoader, useMMKVStorage } from 'react-native-mmkv-storage';
+import { useStorage } from '../Storage/mmkvStorageUtil';
+
 type Props = {
     navigation: any;
 };
@@ -18,6 +21,7 @@ const RegisterScreen = ({ navigation }: Props) => {
     const mutation = useMutation({
         mutationFn: (signupDto: SignupDto) => agent.Authentication.register(signupDto),
     });
+    const [authToken, setAuthToken] = useStorage('authenticationToken', '');
     const [password, setPassword] = React.useState('');
     const [fullName, setFullName] = React.useState('');
     const [email, setEmail] = React.useState('');
@@ -61,24 +65,24 @@ const RegisterScreen = ({ navigation }: Props) => {
             let messageBody = message.response.body;
             if (messageBody.appStatusCode === ERROR_CODES.UserAlreadyExistsException) {
                 Alert.alert('User already exists, Please use login.');
-                mutation.reset();
             }
             else {
                 Alert.alert('Failed creating user, Please try again.');
-                mutation.reset();
             }
         }
         catch (err) {
             Alert.alert('Failed creating user, Please try again.');
+        }
+        finally {
             mutation.reset();
         }
     }
     if (mutation.isSuccess) {
-        Alert.alert('User created successfully.');
         let data = JSON.parse(JSON.stringify(mutation.data));
         agent.setToken(data["token"]);
+        setAuthToken(data["token"]);
         mutation.reset();
-        queryClient.invalidateQueries({ queryKey: ['authenticationState'] });
+        queryClient.resetQueries();
         navigation.navigate('Home');
     }
     return (

@@ -100,18 +100,24 @@ const EditEntityScreen = ({ navigation }: Props) => {
             if (messageBody.appStatusCode === ERROR_CODES.UnauthorizedException) {
                 Alert.alert("Error, unauthorized. Please log in again.");
                 updateTravelLogMutation.reset();
-                queryClient.invalidateQueries('authenticationState');
+                queryClient.invalidateQueries({
+                    queryKey: ['authenticationState']
+                });
             }
             if (messageBody.appStatusCode === ERROR_CODES.TokenExpiredException) {
                 Alert.alert("Error, token expired. Please log in again.");
                 updateTravelLogMutation.reset();
-                queryClient.invalidateQueries('authenticationState');
+                queryClient.invalidateQueries({
+                    queryKey: ['authenticationState']
+                });
             }
             if (messageBody.appStatusCode === ERROR_CODES.JsonWebTokenException
                 || messageBody.appStatusCode === ERROR_CODES.NotBeforeException) {
                 Alert.alert("Error, token invalid. Please log in again.");
                 updateTravelLogMutation.reset();
-                queryClient.invalidateQueries('authenticationState');
+                queryClient.invalidateQueries({
+                    queryKey: ['authenticationState']
+                });
             }
             if (messageBody !== undefined) {
                 Alert.alert("Unknown error has occured. Please try again later.");
@@ -127,8 +133,8 @@ const EditEntityScreen = ({ navigation }: Props) => {
     if (updateTravelLogMutation.isSuccess) {
         Alert.alert('Trip updated');
         updateTravelLogMutation.reset();
-        queryClient.invalidateQueries('entityList');
-        queryClient.invalidateQueries('eligibleDays');
+        queryClient.invalidateQueries({ queryKey: ['entityList'] });
+        queryClient.invalidateQueries({ queryKey: ['eligibleDays'] });
         navigation.navigate('Home');
     }
     let departureDate: Date;

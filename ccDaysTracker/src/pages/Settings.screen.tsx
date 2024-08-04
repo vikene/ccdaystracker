@@ -9,18 +9,22 @@ import {
 import { useMutation, useQuery, useQueryClient } from 'react-query';
 import agent from "../../agent";
 import { UserInfoDto } from '../DTOs/incoming/userInfo.dto';
-import { MMKVLoader, useMMKVStorage } from 'react-native-mmkv-storage';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
+import { removeStorageItem } from '../Storage/mmkvStorageUtil';
 
-const storage = new MMKVLoader().initialize();
 type Props = {
     navigation: any;
     setHasTokenExpired: any;
 };
 const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
     let queryClient = useQueryClient();
-    const [authToken, setAuthToken] = useMMKVStorage('authenticationToken', storage, '');
     const settingsQuery = useQuery('userInfo', () => agent.User.getCurrentUserInfo());
+    const emailBackupCSVMutation = useMutation({
+        mutationFn: () => agent.TravelLog.emailCSVBackup()
+    });
+    const deleteAccountMutation = useMutation({
+        mutationFn: () => agent.User.deleteUserAccount()
+    });
     const userInfoMutation = useMutation({
         mutationFn: (userInfo: UserInfoDto) => agent.User.updateUserInfo(userInfo),
     })
@@ -28,6 +32,7 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
     const [email, setEmail] = React.useState(settingsQuery.isSuccess ? settingsQuery.data.email : '');
     const [isPermanentResident, setIsPermanentResident] = React.useState(settingsQuery.isSuccess ? settingsQuery.data.IsPermanentResident : false);
     const [isThereChanges, setIsThereChanges] = React.useState(false);
+    const [deleteConfirmation, setDeleteConfirmation] = React.useState(false);
     useEffect(() => {
         if (settingsQuery.isSuccess) {
             setFullName(settingsQuery.data.fullName);
@@ -35,13 +40,31 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
             setIsPermanentResident(settingsQuery.data.IsPermanentResident);
         }
     }, settingsQuery.data);
+
     const logout = () => {
-        storage.removeItem('authenticationToken');
+        removeStorageItem('authenticationToken');
         agent.setToken('');
-        queryClient.invalidateQueries('authenticationState');
         Alert.alert('Successfully logged out');
         navigation.navigate('Login');
     }
+
+    const backupAccount = () => {
+        emailBackupCSVMutation.mutate();
+    }
+
+    const hideDeleteConfirmation = () => {
+        setDeleteConfirmation(false);
+    }
+
+    const showDeleteConfirmation = () => {
+        setDeleteConfirmation(true);
+    }
+
+    const deleteAccount = () => {
+        setDeleteConfirmation(false);
+        deleteAccountMutation.mutate();
+    }
+
     const submit = () => {
         if (fullName === '' || email === '') {
             Alert.alert('Error, full name and email are required.');
@@ -58,6 +81,24 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
         }
         userInfoMutation.mutate(userInfo);
     }
+
+    if (deleteAccountMutation.isError) {
+        deleteAccountMutation.reset();
+        Alert.alert("Failed deleting account, we are working to fix this issue.")
+    }
+    if (deleteAccountMutation.isSuccess) {
+        deleteAccountMutation.reset();
+        logout();
+    }
+
+    if (emailBackupCSVMutation.isError) {
+        emailBackupCSVMutation.reset();
+        Alert.alert("Failed to send backup email to registered mail account. Please do not delete your account, yet!")
+    }
+    if (emailBackupCSVMutation.isSuccess) {
+        emailBackupCSVMutation.reset();
+        Alert.alert("Email sent to your registered email address!");
+    }
     if (userInfoMutation.isError) {
         try {
             let message = JSON.parse(JSON.stringify(userInfoMutation.error));
@@ -73,13 +114,17 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
         catch (e) {
             Alert.alert('Error, unable to reach server. Will retry in 5 seconds.');
             setTimeout(() => {
-                queryClient.invalidateQueries('userInfo');
+                queryClient.invalidateQueries({
+                    queryKey: ['userInfo']
+                });
                 userInfoMutation.reset();
             }, 5000);
         }
     }
     if (userInfoMutation.isSuccess) {
-        queryClient.invalidateQueries('userInfo');
+        queryClient.invalidateQueries({
+            queryKey: ['userInfo']
+        });
         userInfoMutation.reset();
         setIsThereChanges(false);
     }
@@ -112,7 +157,9 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
         catch (e) {
             Alert.alert('Error, unable to reach server. Will retry in 5 seconds.');
             setTimeout(() => {
-                queryClient.invalidateQueries('userInfo');
+                queryClient.invalidateQueries({
+                    queryKey: ['userInfo']
+                });
             }, 5000);
         }
     }
@@ -122,6 +169,17 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
                 <ScrollView
                     contentInsetAdjustmentBehavior="automatic"
                 >
+                    <Dialog
+                        isVisible={deleteConfirmation}
+                        onBackdropPress={hideDeleteConfirmation}
+                    >
+                        <Dialog.Title title="Delete user account" />
+                        <Text>Confirm delete account and all data associated with it ?</Text>
+                        <Dialog.Actions>
+                            <Dialog.Button title="Delete" onPress={deleteAccount} />
+                            <Dialog.Button title="Cancel" onPress={hideDeleteConfirmation} />
+                        </Dialog.Actions>
+                    </Dialog>
                     <View style={{
                         flex: 1,
                         justifyContent: 'center',
@@ -212,6 +270,18 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
                             </View>
                         }
                         <Button
+                            title="Email backup"
+                            containerStyle={{
+                                width: 200,
+                                marginHorizontal: 50,
+                                marginVertical: 10,
+                            }}
+                            type="outline"
+                            titleStyle={{ fontWeight: 'bold' }}
+                            onPress={backupAccount}
+                        />
+
+                        <Button
                             title="Log out"
                             buttonStyle={{
                                 backgroundColor: 'red',
@@ -226,6 +296,25 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
                             }}
                             titleStyle={{ fontWeight: 'bold' }}
                             onPress={logout}
+                        />
+
+                        <Button
+                            title="Delete account"
+                            buttonStyle={{
+                                backgroundColor: 'red',
+                                borderWidth: 2,
+                                borderColor: 'white',
+                            }}
+                            containerStyle={{
+                                width: 200,
+                                marginHorizontal: 50,
+                                marginVertical: 10,
+                            }}
+                            style={{
+                                marginTop: "15%"
+                            }}
+                            titleStyle={{ fontWeight: 'bold' }}
+                            onPress={showDeleteConfirmation}
                         />
                     </View>
                 </ScrollView>

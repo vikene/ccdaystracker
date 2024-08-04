@@ -46,8 +46,12 @@ const ViewEntryScreen = ({ navigation }: Props) => {
                 // two arrival events without a departure event
                 Alert.alert("Trip not found");
                 deleteTripMutation.reset();
-                queryClient.invalidateQueries(['entityList']);
-                queryClient.invalidateQueries(['eligibleDays']);
+                queryClient.invalidateQueries({
+                    queryKey: ['entityList']
+                });
+                queryClient.invalidateQueries({
+                    queryKey: ['eligibleDays']
+                });
                 navigation.navigate('Home');
             }
             if (messageBody.appStatusCode === ERROR_CODES.UnableToDeleteTravelLogException) {
@@ -62,8 +66,12 @@ const ViewEntryScreen = ({ navigation }: Props) => {
     }
     if (deleteTripMutation.isSuccess) {
         Alert.alert('Trip deleted');
-        queryClient.invalidateQueries(['entityList']);
-        queryClient.invalidateQueries(['eligibleDays']);
+        queryClient.invalidateQueries({
+            queryKey: ['entityList']
+        });
+        queryClient.invalidateQueries({
+            queryKey: ['eligibleDays']
+        });
         deleteTripMutation.reset();
         navigation.navigate('Home');
     }
@@ -81,8 +89,12 @@ const ViewEntryScreen = ({ navigation }: Props) => {
             if (messageBody.appStatusCode === ERROR_CODES.TravelLogNotFoundException) {
                 // two arrival events without a departure event
                 Alert.alert("Trip not found");
-                queryClient.invalidateQueries(['entityList']);
-                queryClient.invalidateQueries(['eligibleDays']);
+                queryClient.invalidateQueries({
+                    queryKey: ['entityList']
+                });
+                queryClient.invalidateQueries({
+                    queryKey: ['eligibleDays']
+                });
                 navigation.navigate('Home');
             }
         }

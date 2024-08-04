@@ -72,8 +72,12 @@ const RecordDepartureScreen = ({ navigation }: Props) => {
     }
     if (recordDepartureMutation.isSuccess) {
         Alert.alert('Departure recorded');
-        queryClient.invalidateQueries('entityList');
-        queryClient.invalidateQueries('eligibleDays');
+        queryClient.invalidateQueries({
+            queryKey: ['entityList']
+        });
+        queryClient.invalidateQueries({
+            queryKey: ['eligibleDays']
+        });
         recordDepartureMutation.reset();
         navigation.navigate('Home');
     }

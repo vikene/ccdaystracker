@@ -65,11 +65,13 @@ const TravelLog = {
     postDepartureLog: (departureLog: DepartureLogDto) => requests.post("/travel-log/departure", departureLog),
     deleteTravelLog: (travelLogId: string) => requests.del(`/travel-log/${travelLogId}`),
     updateTravelLog: (travelLogId: string, updateTravelLog: UpdateTravelLogDto) => requests.put(`/travel-log/${travelLogId}`, updateTravelLog),
+    emailCSVBackup: () => requests.get(`/travel-log/data/emailbackupcsv`)
 };
 
 const User = {
     getCurrentUserInfo: () => requests.get("/user"),
     updateUserInfo: (userInfo: UserInfoDto) => requests.put("/user", userInfo),
+    deleteUserAccount: () => requests.del('/user')
 };
 
 var _export_agent = {

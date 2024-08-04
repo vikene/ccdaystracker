@@ -6,19 +6,18 @@ import {
     View,
     Alert
 } from 'react-native';
-import { Mutation, useMutation, useQueryClient } from 'react-query';
+import { useMutation, useQueryClient } from 'react-query';
 import agent from '../../agent';
 import { LoginDto } from '../DTOs/incoming/login.dto';
-import { MMKVLoader, useMMKVStorage } from 'react-native-mmkv-storage';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
+import { useStorage } from '../Storage/mmkvStorageUtil';
 
-const storage = new MMKVLoader().initialize();
 type Props = {
     navigation: any;
 };
 const LoginScreen = ({ navigation }: Props) => {
     const queryClient = useQueryClient();
-    const [authToken, setAuthToken] = useMMKVStorage('authenticationToken', storage, '');
+    const [authToken, setAuthToken] = useStorage('authenticationToken', '');
     const loginMutation = useMutation({
         mutationFn: (loginDto: LoginDto) => agent.Authentication.login(loginDto.email, loginDto.password),
     })
@@ -58,43 +57,38 @@ const LoginScreen = ({ navigation }: Props) => {
             let messageBody = message.response.body;
             if (messageBody.appStatusCode === ERROR_CODES.InCorrectPasswordException) {
                 Alert.alert('Invalid email or password');
-                loginMutation.reset();
-                return;
             }
             if (messageBody.appStatusCode === ERROR_CODES.UnauthorizedException) {
                 Alert.alert("Error, unauthorized. Please log in again.");
-                loginMutation.reset();
             }
             if (messageBody.appStatusCode === ERROR_CODES.TokenExpiredException) {
                 Alert.alert("Error, token expired. Please log in again.");
-                loginMutation.reset();
             }
             if (messageBody.appStatusCode === ERROR_CODES.JsonWebTokenException
                 || messageBody.appStatusCode === ERROR_CODES.NotBeforeException) {
                 Alert.alert("Error, token invalid. Please log in again.");
-                loginMutation.reset();
+            }
+            if (messageBody.appStatusCode === ERROR_CODES.UserDoesNotExistsException) {
+                Alert.alert("Error, user does not exist. Please sign up.");
             }
         }
         catch (e) {
             Alert.alert('Error, unable to reach server. Try again later.');
+        }
+        finally {
             loginMutation.reset();
         }
     }
     if (loginMutation.isSuccess) {
         let data = JSON.parse(JSON.stringify(loginMutation.data));
         let tokenString: string = data["token"];
-        console.log("HERE - at login success!")
         agent.setToken(tokenString);
         setAuthToken(tokenString);
         loginMutation.reset();
         queryClient.resetQueries();
         navigation.navigate('Home');
     }
-    else if (authToken !== '') {
-        queryClient.resetQueries();
-        navigation.navigate('Home');
-        agent.setToken(authToken);
-    }
+
 
     return (
         <ScrollView

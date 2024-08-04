@@ -71,10 +71,12 @@ const RecordArrivalScreen = ({ navigation }: Props) => {
     }
     if (recordArrivalMutation.isSuccess) {
         Alert.alert('Arrival recorded');
-        queryClient.invalidateQueries([
-            'entityList'
-        ]);
-        queryClient.invalidateQueries('eligibleDays');
+        queryClient.invalidateQueries({
+            queryKey: ['eligibleDays']
+        });
+        queryClient.invalidateQueries({
+            queryKey: ['entityList']
+        });
         recordArrivalMutation.reset();
         navigation.navigate('Home');
     }

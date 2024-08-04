@@ -10,7 +10,6 @@ import { QueryClient, useMutation, useQuery, useQueryClient } from 'react-query'
 import agent from '../../agent';
 import { SignupDto } from '../DTOs/incoming/signup.dto';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
-import { MMKVLoader, useMMKVStorage } from 'react-native-mmkv-storage';
 import { useStorage } from '../Storage/mmkvStorageUtil';
 
 type Props = {

@@ -1,16 +1,28 @@
-import { MMKVInstance, MMKVLoader, useMMKVStorage } from "react-native-mmkv-storage";
-const MMKV: MMKVInstance = new MMKVLoader().initialize();
-type LiteralUnion<T extends U, U = string> = T | (U & {});
+import { createMMKV, useMMKVString } from 'react-native-mmkv';
 
+const storage = createMMKV();
+
+type LiteralUnion<T extends U, U = string> = T | (U & {});
 
 export const useStorage = (
     key: LiteralUnion<"authenticationToken">,
     defaultValue?: string
 ): [string, (value: string | ((prevValue: string) => string)) => void] => {
-    const [value, setValue] = useMMKVStorage(key, MMKV, defaultValue);
-    return [value, setValue];
-}
+    const [value, setValue] = useMMKVString(key, storage);
+
+    const resolvedValue = value ?? defaultValue ?? '';
+
+    const setter = (next: string | ((prevValue: string) => string)) => {
+        if (typeof next === 'function') {
+            setValue((prev) => next(prev ?? defaultValue ?? ''));
+        } else {
+            setValue(next);
+        }
+    };
+
+    return [resolvedValue, setter];
+};
 
 export const removeStorageItem = (key: LiteralUnion<"authenticationToken">): void => {
-    MMKV.removeItem(key);
-}
+    storage.remove(key);
+};

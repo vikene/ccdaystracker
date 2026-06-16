@@ -1,11 +1,13 @@
-import { Button, Dialog, Divider, Image, Input } from '@rneui/themed';
+import { Button, Dialog, Divider, Input } from '@rneui/themed';
 import React from 'react';
 import {
+    Image,
     ScrollView,
     Text,
     View,
     Alert
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMutation, useQueryClient } from 'react-query';
 import agent from '../../agent';
 import { LoginDto } from '../DTOs/incoming/login.dto';
@@ -18,11 +20,44 @@ type Props = {
 const LoginScreen = ({ navigation }: Props) => {
     const queryClient = useQueryClient();
     const [authToken, setAuthToken] = useStorage('authenticationToken', '');
-    const loginMutation = useMutation({
-        mutationFn: (loginDto: LoginDto) => agent.Authentication.login(loginDto.email, loginDto.password),
-    })
     const [email, setEmail] = React.useState('');
     const [password, setPassword] = React.useState('');
+    const loginMutation = useMutation({
+        mutationFn: (loginDto: LoginDto) => agent.Authentication.login(loginDto.email, loginDto.password),
+        onSuccess: (responseData) => {
+            const data = JSON.parse(JSON.stringify(responseData));
+            const tokenString: string = data.token;
+            agent.setToken(tokenString);
+            setAuthToken(tokenString);
+            queryClient.resetQueries();
+            navigation.navigate('Home');
+        },
+        onError: (error) => {
+            try {
+                const message = JSON.parse(JSON.stringify(error));
+                const messageBody = message.response.body;
+                if (messageBody.appStatusCode === ERROR_CODES.InCorrectPasswordException) {
+                    Alert.alert('Invalid email or password');
+                }
+                if (messageBody.appStatusCode === ERROR_CODES.UnauthorizedException) {
+                    Alert.alert("Error, unauthorized. Please log in again.");
+                }
+                if (messageBody.appStatusCode === ERROR_CODES.TokenExpiredException) {
+                    Alert.alert("Error, token expired. Please log in again.");
+                }
+                if (messageBody.appStatusCode === ERROR_CODES.JsonWebTokenException
+                    || messageBody.appStatusCode === ERROR_CODES.NotBeforeException) {
+                    Alert.alert("Error, token invalid. Please log in again.");
+                }
+                if (messageBody.appStatusCode === ERROR_CODES.UserDoesNotExistsException) {
+                    Alert.alert("Error, user does not exist. Please sign up.");
+                }
+            }
+            catch (e) {
+                Alert.alert('Error, unable to reach server. Try again later.');
+            }
+        },
+    })
 
     const submit = () => {
         if (email === '') {
@@ -50,87 +85,31 @@ const LoginScreen = ({ navigation }: Props) => {
             </Dialog>
         )
     }
-    if (loginMutation.isError) {
-        let error = loginMutation.error as Error;
-        try {
-            let message = JSON.parse(JSON.stringify(error));
-            let messageBody = message.response.body;
-            if (messageBody.appStatusCode === ERROR_CODES.InCorrectPasswordException) {
-                Alert.alert('Invalid email or password');
-            }
-            if (messageBody.appStatusCode === ERROR_CODES.UnauthorizedException) {
-                Alert.alert("Error, unauthorized. Please log in again.");
-            }
-            if (messageBody.appStatusCode === ERROR_CODES.TokenExpiredException) {
-                Alert.alert("Error, token expired. Please log in again.");
-            }
-            if (messageBody.appStatusCode === ERROR_CODES.JsonWebTokenException
-                || messageBody.appStatusCode === ERROR_CODES.NotBeforeException) {
-                Alert.alert("Error, token invalid. Please log in again.");
-            }
-            if (messageBody.appStatusCode === ERROR_CODES.UserDoesNotExistsException) {
-                Alert.alert("Error, user does not exist. Please sign up.");
-            }
-        }
-        catch (e) {
-            Alert.alert('Error, unable to reach server. Try again later.');
-        }
-        finally {
-            loginMutation.reset();
-        }
-    }
-    if (loginMutation.isSuccess) {
-        let data = JSON.parse(JSON.stringify(loginMutation.data));
-        let tokenString: string = data["token"];
-        agent.setToken(tokenString);
-        setAuthToken(tokenString);
-        loginMutation.reset();
-        queryClient.resetQueries();
-        navigation.navigate('Home');
-    }
 
 
     return (
-        <ScrollView
-            contentInsetAdjustmentBehavior="automatic"
-        >
-            <View style={{
-                flex: 1,
-                justifyContent: 'center',
-                alignItems: 'center',
-                marginTop: 30,
-            }}
+        <SafeAreaView style={{ flex: 1 }} edges={['top', 'left', 'right']}>
+            <ScrollView
+                contentInsetAdjustmentBehavior="automatic"
+                contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 16, paddingBottom: 24 }}
+                keyboardShouldPersistTaps="handled"
             >
                 <Image
                     source={require('../../assets/images/ccLogo.jpg')}
-                    style={{ width: 200, height: 200 }}
-                ></Image>
-            </View>
-            <View>
-
+                    style={{ width: 200, height: 200, alignSelf: 'center', marginTop: 16 }}
+                    resizeMode="contain"
+                />
                 <Text style={{
                     fontSize: 26,
                     fontWeight: '600',
                     textAlign: 'center',
-                }}
-                >
+                    marginTop: 8,
+                }}>
                     Login
                 </Text>
-            </View>
-            <View style={{
-                flex: 1,
-                justifyContent: 'center',
-                alignItems: 'center',
-            }}
-            >
-                <Input placeholder='Email' autoCapitalize='none' inputContainerStyle={{ marginLeft: 15, marginRight: 15, marginTop: 10 }} onChangeText={(email) => setEmail(email.toLowerCase())} />
-                <Input placeholder='Password' autoCapitalize='none' inputContainerStyle={{ marginLeft: 15, marginRight: 15, marginTop: 10 }} secureTextEntry={true} onChangeText={(password) => setPassword(password)} />
-                <View style={{
-                    flex: 1,
-                    justifyContent: 'center',
-                    alignItems: 'center',
-                    flexDirection: 'row',
-                }}>
+                <View style={{ width: '100%', alignSelf: 'stretch', marginTop: 16 }}>
+                    <Input placeholder='Email' autoCapitalize='none' onChangeText={(email) => setEmail(email.toLowerCase())} />
+                    <Input placeholder='Password' autoCapitalize='none' secureTextEntry={true} onChangeText={(password) => setPassword(password)} />
                     <Button
                         title="LOG IN"
                         buttonStyle={{
@@ -140,34 +119,34 @@ const LoginScreen = ({ navigation }: Props) => {
                             borderRadius: 30,
                         }}
                         containerStyle={{
-                            width: 200,
-                            marginHorizontal: 50,
+                            width: '70%',
+                            maxWidth: 320,
+                            alignSelf: 'center',
                             marginVertical: 10,
                         }}
                         titleStyle={{ fontWeight: 'bold' }}
                         onPress={submit}
                     />
                 </View>
-            </View>
-            <Divider style={{ marginTop: 15 }} inset={true} insetType={"middle"} />
-            <View style={{
-                flex: 1,
-                justifyContent: 'center',
-                alignItems: 'center',
-                flexDirection: 'row',
-                marginTop: 15,
-            }}>
-                <Text style={{
-                    fontSize: 18,
-                    fontWeight: '300',
-                    textAlign: 'center',
-                }}
-                >
-                    Not having a account?
-                </Text>
-                <Button type="clear" onPress={() => navigation.navigate('Register')}>Sign up now!</Button>
-            </View>
-        </ScrollView >
+                <Divider style={{ marginTop: 15 }} inset={true} insetType={"middle"} />
+                <View style={{
+                    justifyContent: 'center',
+                    alignItems: 'center',
+                    flexDirection: 'row',
+                    flexWrap: 'wrap',
+                    marginTop: 15,
+                }}>
+                    <Text style={{
+                        fontSize: 18,
+                        fontWeight: '300',
+                        textAlign: 'center',
+                    }}>
+                        Not having a account?
+                    </Text>
+                    <Button type="clear" onPress={() => navigation.navigate('Register')}>Sign up now!</Button>
+                </View>
+            </ScrollView>
+        </SafeAreaView>
     )
 }
 

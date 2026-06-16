@@ -39,7 +39,7 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
             setEmail(settingsQuery.data.email);
             setIsPermanentResident(settingsQuery.data.IsPermanentResident);
         }
-    }, settingsQuery.data);
+    }, [settingsQuery.data, settingsQuery.isSuccess]);
 
     const logout = () => {
         removeStorageItem('authenticationToken');
@@ -165,160 +165,147 @@ const SettingsScreen = ({ navigation, setHasTokenExpired }: Props) => {
     }
     if (settingsQuery.isSuccess) {
         return (
-            <>
-                <ScrollView
-                    contentInsetAdjustmentBehavior="automatic"
+            <ScrollView
+                contentInsetAdjustmentBehavior="automatic"
+                contentContainerStyle={{ flexGrow: 1, paddingBottom: 24 }}
+                keyboardShouldPersistTaps="handled"
+            >
+                <Dialog
+                    isVisible={deleteConfirmation}
+                    onBackdropPress={hideDeleteConfirmation}
                 >
-                    <Dialog
-                        isVisible={deleteConfirmation}
-                        onBackdropPress={hideDeleteConfirmation}
-                    >
-                        <Dialog.Title title="Delete user account" />
-                        <Text>Confirm delete account and all data associated with it ?</Text>
-                        <Dialog.Actions>
-                            <Dialog.Button title="Delete" onPress={deleteAccount} />
-                            <Dialog.Button title="Cancel" onPress={hideDeleteConfirmation} />
-                        </Dialog.Actions>
-                    </Dialog>
-                    <View style={{
-                        flex: 1,
-                        justifyContent: 'center',
-                        alignItems: 'center',
-                        marginTop: 30,
+                    <Dialog.Title title="Delete user account" />
+                    <Text>Confirm delete account and all data associated with it ?</Text>
+                    <Dialog.Actions>
+                        <Dialog.Button title="Delete" onPress={deleteAccount} />
+                        <Dialog.Button title="Cancel" onPress={hideDeleteConfirmation} />
+                    </Dialog.Actions>
+                </Dialog>
+                <View style={{
+                    alignItems: 'center',
+                    paddingHorizontal: 16,
+                    marginTop: 16,
+                }}>
+                    <Text style={{
+                        fontSize: 26,
+                        fontWeight: '600',
+                        textAlign: 'center',
+                        marginBottom: 24,
                     }}>
+                        Settings
+                    </Text>
+                    <Input
+                        placeholder="Full name"
+                        label="Full name"
+                        value={fullName}
+                        onChangeText={(text) => {
+                            if (text !== settingsQuery.data.fullName && isThereChanges === false) {
+                                setIsThereChanges(true);
+                            }
+                            setFullName(text)
+                        }}
+                    />
+                    <Input
+                        placeholder="Email"
+                        label="Email"
+                        value={email}
+                        onChangeText={(text) => {
+                            if (isThereChanges === false) {
+                                setIsThereChanges(true);
+                            }
+                            setEmail(text)
+                        }}
+                    />
+                    <View
+                        style={{
+                            flexDirection: 'row',
+                            alignSelf: 'flex-start',
+                            alignItems: 'center',
+                            gap: 15,
+                            marginVertical: 8,
+                        }}
+                    >
                         <Text style={{
-                            fontSize: 26,
+                            fontSize: 20,
                             fontWeight: '600',
-                            textAlign: 'center',
-                            marginBottom: 30,
+
                         }}>
-                            Settings
+                            Permanant resident
                         </Text>
-                        <Input
-                            placeholder="Full name"
-                            label="Full name"
-                            value={fullName}
-                            onChangeText={(text) => {
-                                if (text !== settingsQuery.data.fullName && isThereChanges === false) {
-                                    setIsThereChanges(true);
-                                }
-                                setFullName(text)
-                            }}
-                        />
-                        <Input
-                            placeholder="Email"
-                            label="Email"
-                            value={email}
-                            onChangeText={(text) => {
+                        <Switch value={isPermanentResident}
+                            onValueChange={(value) => {
                                 if (isThereChanges === false) {
                                     setIsThereChanges(true);
                                 }
-                                setEmail(text)
+                                setIsPermanentResident(value);
                             }}
                         />
-                        <View
-                            style={{
-                                flex: 1,
-                                flexDirection: 'row',
-                                alignSelf: 'flex-start',
-                                marginLeft: 15,
-                                gap: 15,
-                            }}
-                        >
-                            <Text style={{
-                                fontSize: 20,
-                                fontWeight: '600',
-
-                            }}>
-                                Permanant resident
-                            </Text>
-                            <Switch value={isPermanentResident}
-                                onValueChange={(value) => {
-                                    if (isThereChanges === false) {
-                                        setIsThereChanges(true);
-                                    }
-                                    setIsPermanentResident(value);
-                                }}
-                            />
-                        </View>
-                        {isThereChanges &&
-                            <View
-                                style={{
-                                    flex: 1,
-                                    justifyContent: 'center',
-                                    alignItems: 'center',
-                                    flexDirection: 'row',
-                                    marginTop: 30,
-                                }}
-                            >
-                                <Button
-                                    title="Save changes"
-                                    buttonStyle={{
-                                        backgroundColor: 'black',
-                                        borderWidth: 2,
-                                        borderColor: 'white',
-                                        borderRadius: 30,
-                                    }}
-                                    containerStyle={{
-                                        width: 200,
-                                        marginHorizontal: 50,
-                                        marginVertical: 10,
-                                    }}
-                                    titleStyle={{ fontWeight: 'bold' }}
-                                    onPress={submit}
-                                />
-                            </View>
-                        }
+                    </View>
+                    {isThereChanges &&
                         <Button
-                            title="Email backup"
-                            containerStyle={{
-                                width: 200,
-                                marginHorizontal: 50,
-                                marginVertical: 10,
-                            }}
-                            type="outline"
-                            titleStyle={{ fontWeight: 'bold' }}
-                            onPress={backupAccount}
-                        />
-
-                        <Button
-                            title="Log out"
+                            title="Save changes"
                             buttonStyle={{
-                                backgroundColor: 'red',
+                                backgroundColor: 'black',
                                 borderWidth: 2,
                                 borderColor: 'white',
                                 borderRadius: 30,
                             }}
                             containerStyle={{
-                                width: 200,
-                                marginHorizontal: 50,
+                                width: '70%',
+                                maxWidth: 320,
                                 marginVertical: 10,
                             }}
                             titleStyle={{ fontWeight: 'bold' }}
-                            onPress={logout}
+                            onPress={submit}
                         />
+                    }
+                    <Button
+                        title="Email backup"
+                        containerStyle={{
+                            width: '70%',
+                            maxWidth: 320,
+                            marginVertical: 10,
+                        }}
+                        type="outline"
+                        titleStyle={{ fontWeight: 'bold' }}
+                        onPress={backupAccount}
+                    />
 
-                        <Button
-                            title="Delete account"
-                            buttonStyle={{
-                                backgroundColor: 'red',
-                                borderWidth: 2,
-                                borderColor: 'white',
-                            }}
-                            containerStyle={{
-                                width: 200,
-                                marginHorizontal: 50,
-                                marginVertical: 10,
-                            }}
-                            style={{
-                                marginTop: "15%"
-                            }}
-                            titleStyle={{ fontWeight: 'bold' }}
-                            onPress={showDeleteConfirmation}
-                        />
-                    </View>
-                </ScrollView>
-            </>
+                    <Button
+                        title="Log out"
+                        buttonStyle={{
+                            backgroundColor: 'red',
+                            borderWidth: 2,
+                            borderColor: 'white',
+                            borderRadius: 30,
+                        }}
+                        containerStyle={{
+                            width: '70%',
+                            maxWidth: 320,
+                            marginVertical: 10,
+                        }}
+                        titleStyle={{ fontWeight: 'bold' }}
+                        onPress={logout}
+                    />
+
+                    <Button
+                        title="Delete account"
+                        buttonStyle={{
+                            backgroundColor: 'red',
+                            borderWidth: 2,
+                            borderColor: 'white',
+                        }}
+                        containerStyle={{
+                            width: '70%',
+                            maxWidth: 320,
+                            marginTop: 24,
+                            marginVertical: 10,
+                        }}
+                        titleStyle={{ fontWeight: 'bold' }}
+                        onPress={showDeleteConfirmation}
+                    />
+                </View>
+            </ScrollView>
         );
     }
 

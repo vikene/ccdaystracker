@@ -1,11 +1,13 @@
-import { Button, Divider, Switch, Image, Input, Dialog } from '@rneui/themed';
+import { Button, Divider, Switch, Input, Dialog } from '@rneui/themed';
 import React from 'react';
 import {
+    Image,
     ScrollView,
     Text,
     View,
     Alert
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { QueryClient, useMutation, useQuery, useQueryClient } from 'react-query';
 import agent from '../../agent';
 import { SignupDto } from '../DTOs/incoming/signup.dto';
@@ -17,14 +19,36 @@ type Props = {
 };
 const RegisterScreen = ({ navigation }: Props) => {
     const queryClient = useQueryClient();
-    const mutation = useMutation({
-        mutationFn: (signupDto: SignupDto) => agent.Authentication.register(signupDto),
-    });
     const [authToken, setAuthToken] = useStorage('authenticationToken', '');
     const [password, setPassword] = React.useState('');
     const [fullName, setFullName] = React.useState('');
     const [email, setEmail] = React.useState('');
     const [isPermanentResident, setIsPermanentResident] = React.useState(false);
+    const mutation = useMutation({
+        mutationFn: (signupDto: SignupDto) => agent.Authentication.register(signupDto),
+        onSuccess: (responseData) => {
+            const data = JSON.parse(JSON.stringify(responseData));
+            agent.setToken(data.token);
+            setAuthToken(data.token);
+            queryClient.resetQueries();
+            navigation.navigate('Home');
+        },
+        onError: (error) => {
+            try {
+                const message = JSON.parse(JSON.stringify(error));
+                const messageBody = message.response.body;
+                if (messageBody.appStatusCode === ERROR_CODES.UserAlreadyExistsException) {
+                    Alert.alert('User already exists, Please use login.');
+                }
+                else {
+                    Alert.alert('Failed creating user, Please try again.');
+                }
+            }
+            catch (err) {
+                Alert.alert('Failed creating user, Please try again.');
+            }
+        },
+    });
     const submit = () => {
         if (fullName === '') {
             Alert.alert('Please enter your full name');
@@ -58,87 +82,42 @@ const RegisterScreen = ({ navigation }: Props) => {
             </Dialog>
         )
     }
-    if (mutation.isError) {
-        try {
-            let message = JSON.parse(JSON.stringify(mutation.error));
-            let messageBody = message.response.body;
-            if (messageBody.appStatusCode === ERROR_CODES.UserAlreadyExistsException) {
-                Alert.alert('User already exists, Please use login.');
-            }
-            else {
-                Alert.alert('Failed creating user, Please try again.');
-            }
-        }
-        catch (err) {
-            Alert.alert('Failed creating user, Please try again.');
-        }
-        finally {
-            mutation.reset();
-        }
-    }
-    if (mutation.isSuccess) {
-        let data = JSON.parse(JSON.stringify(mutation.data));
-        agent.setToken(data["token"]);
-        setAuthToken(data["token"]);
-        mutation.reset();
-        queryClient.resetQueries();
-        navigation.navigate('Home');
-    }
     return (
-        <ScrollView
-            contentInsetAdjustmentBehavior="automatic"
-        >
-            <View style={{
-                flex: 1,
-                justifyContent: 'center',
-                alignItems: 'center',
-                marginTop: 15,
-            }}
+        <SafeAreaView style={{ flex: 1 }} edges={['top', 'left', 'right']}>
+            <ScrollView
+                contentInsetAdjustmentBehavior="automatic"
+                contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 16, paddingBottom: 24 }}
+                keyboardShouldPersistTaps="handled"
             >
                 <Image
                     source={require('../../assets/images/ccLogo.jpg')}
-                    style={{ width: 200, height: 200 }}
-                ></Image>
-            </View>
-            <View>
-
+                    style={{ width: 200, height: 200, alignSelf: 'center', marginTop: 8 }}
+                    resizeMode="contain"
+                />
                 <Text style={{
                     fontSize: 26,
                     fontWeight: '600',
                     textAlign: 'center',
-                }}
-                >
+                    marginTop: 8,
+                }}>
                     Register
                 </Text>
-            </View>
-            <View style={{
-                flex: 1,
-                justifyContent: 'center',
-                alignItems: 'center',
-            }}
-            >
-                <Input placeholder='Full name' inputContainerStyle={{ marginLeft: 15, marginRight: 15, marginTop: 10 }} onChangeText={text => setFullName(text)} />
-                <Input placeholder='Email' autoCapitalize='none' inputContainerStyle={{ marginLeft: 15, marginRight: 15, marginTop: 10 }} onChangeText={text => setEmail(text.toLowerCase())} />
-                <Input placeholder='Password' autoCapitalize='none' inputContainerStyle={{ marginLeft: 15, marginRight: 15, marginTop: 10 }} secureTextEntry={true} onChangeText={password => setPassword(password)} />
-                <View
-                    style={{
-                        flex: 1,
-                        justifyContent: 'center',
-                        alignItems: 'center',
-                        flexDirection: 'row',
-                        gap: 20,
-                    }}
-                >
-                    <Text>Permanent resident ?</Text>
-                    <Switch value={isPermanentResident} onValueChange={(value) => setIsPermanentResident(value)} />
-                </View>
-                <View style={{
-                    flex: 1,
-                    justifyContent: 'center',
-                    alignItems: 'center',
-                    flexDirection: 'row',
-                    paddingTop: 20,
-                }}>
+                <View style={{ width: '100%', alignSelf: 'stretch', marginTop: 16 }}>
+                    <Input placeholder='Full name' onChangeText={text => setFullName(text)} />
+                    <Input placeholder='Email' autoCapitalize='none' onChangeText={text => setEmail(text.toLowerCase())} />
+                    <Input placeholder='Password' autoCapitalize='none' secureTextEntry={true} onChangeText={password => setPassword(password)} />
+                    <View
+                        style={{
+                            justifyContent: 'center',
+                            alignItems: 'center',
+                            flexDirection: 'row',
+                            gap: 20,
+                            marginVertical: 8,
+                        }}
+                    >
+                        <Text>Permanent resident ?</Text>
+                        <Switch value={isPermanentResident} onValueChange={(value) => setIsPermanentResident(value)} />
+                    </View>
                     <Button
                         title="Register"
                         buttonStyle={{
@@ -148,33 +127,33 @@ const RegisterScreen = ({ navigation }: Props) => {
                             borderRadius: 30,
                         }}
                         containerStyle={{
-                            width: 200,
-                            marginHorizontal: 50,
+                            width: '70%',
+                            maxWidth: 320,
+                            alignSelf: 'center',
                             marginVertical: 10,
                         }}
                         titleStyle={{ fontWeight: 'bold' }}
                         onPress={submit}
                     />
+                    <View style={{
+                        justifyContent: 'center',
+                        alignItems: 'center',
+                        flexDirection: 'row',
+                        flexWrap: 'wrap',
+                        marginTop: 10,
+                    }}>
+                        <Text style={{
+                            fontSize: 18,
+                            fontWeight: '300',
+                            textAlign: 'center',
+                        }}>
+                            Already having an account?
+                        </Text>
+                        <Button type="clear" onPress={() => navigation.navigate('Login')}>Login up now!</Button>
+                    </View>
                 </View>
-                <View style={{
-                    flex: 1,
-                    justifyContent: 'center',
-                    alignItems: 'center',
-                    flexDirection: 'row',
-                    marginTop: 10,
-                }}>
-                    <Text style={{
-                        fontSize: 18,
-                        fontWeight: '300',
-                        textAlign: 'center',
-                    }}
-                    >
-                        Already having an account?
-                    </Text>
-                    <Button type="clear" onPress={() => navigation.navigate('Login')}>Login up now!</Button>
-                </View>
-            </View>
-        </ScrollView >
+            </ScrollView>
+        </SafeAreaView>
     )
 }
 

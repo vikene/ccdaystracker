@@ -3,7 +3,6 @@ import Icon from 'react-native-vector-icons/FontAwesome';
 import React, { useState } from 'react';
 import {
     Alert,
-    Dimensions,
     ScrollView,
     Text,
     View,
@@ -104,108 +103,89 @@ const ViewEntryScreen = ({ navigation }: Props) => {
     }
     if (viewTripQuery.isSuccess) {
         let arrivalDate = parse(viewTripQuery.data.ArrivalInCanadaDate, "yyyy-MM-dd", new Date());
-        let departureDate = undefined;
+        let departureDate;
         if (viewTripQuery.data.DepartedCanadaOnDate != undefined) {
             departureDate = parse(viewTripQuery.data.DepartedCanadaOnDate, "yyyy-MM-dd", new Date());
         }
 
         return (
-            <>
-                <ScrollView
-                    contentInsetAdjustmentBehavior="automatic"
-                >
-                    <View style={{
-                        flex: 1,
-                        justifyContent: 'center',
-                        alignItems: 'center',
-                        height: Dimensions.get("window").height
+            <ScrollView
+                contentInsetAdjustmentBehavior="automatic"
+                contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 16, paddingVertical: 24 }}
+            >
+                <View style={{
+                    gap: 15,
+                }}>
+                    <Text
+                        style={{
+                            fontSize: 20,
+                            fontWeight: '400',
+                        }}
+                    >
+                        Status: {(viewTripQuery.data.IsPermanentResident === true) ? "Permanent resident" : "Temporary resident"}
+                    </Text>
+                    <Text style={{
+                        fontSize: 20,
+                        fontWeight: '400',
                     }}>
-                        <View style={{
-                            flex: 0.9,
-                            justifyContent: 'flex-start',
-                            alignItems: 'flex-start',
-                            alignSelf: 'flex-start',
-                            marginLeft: 15,
-                            gap: 15,
-                        }}>
-                            <Text
-                                style={{
-                                    fontSize: 20,
-                                    fontWeight: '400',
-                                }}
-                            >
-                                Status: {(viewTripQuery.data.IsPermanentResident === true) ? "Permanent resident" : "Temporary resident"}
-                            </Text>
-                            <Text style={{
-                                fontSize: 20,
-                                fontWeight: '400',
-                            }}>
-                                Arrived: {format(arrivalDate, "MMM dd, yyyy")}
-                            </Text>
-                            <Text style={{
-                                fontSize: 20,
-                                fontWeight: '400',
-                            }}>
-                                Departed: {departureDate !== undefined ? format(departureDate, "MMM dd, yyyy") : "N/A"}
-                            </Text>
-                            <Text style={{
-                                fontSize: 20,
-                                fontWeight: '400',
-                            }}>
-                                Destination: {viewTripQuery.data.Destination}
-                            </Text>
-                            <Text style={{
-                                fontSize: 20,
-                                fontWeight: '400',
-                            }}>
-                                Reason: {viewTripQuery.data.Reason}
-                            </Text>
-                            <View
-                                style={{
-                                    flex: 1,
-                                    flexDirection: 'column',
-                                    alignSelf: 'center',
-                                }}
-                            >
-                                <Button
-                                    title="Edit Trip"
-                                    buttonStyle={{
-                                        backgroundColor: 'black',
-                                        borderWidth: 2,
-                                        borderColor: 'white',
-                                        borderRadius: 30,
-                                    }}
-                                    containerStyle={{
-                                        width: 200,
-                                        marginHorizontal: 50,
-                                        marginVertical: 10,
-                                    }}
-                                    titleStyle={{ fontWeight: 'bold' }}
-                                    onPress={() => { EditTravelLog(TripUniqueId, viewTripQuery.data) }}
-                                />
-                                <Button
-                                    title="Delete Trip"
-                                    buttonStyle={{
-                                        backgroundColor: 'red',
-                                        borderWidth: 2,
-                                        borderColor: 'white',
-                                        borderRadius: 30,
-                                    }}
-                                    containerStyle={{
-                                        width: 200,
-                                        marginHorizontal: 50,
-                                        marginVertical: 10,
-                                    }}
-                                    titleStyle={{ fontWeight: 'bold' }}
-                                    onPress={() => {
-                                        deleteTripMutation.mutate(TripUniqueId);
-                                    }}
-                                />
-                            </View>
-                        </View>
+                        Arrived: {format(arrivalDate, "MMM dd, yyyy")}
+                    </Text>
+                    <Text style={{
+                        fontSize: 20,
+                        fontWeight: '400',
+                    }}>
+                        Departed: {departureDate !== undefined ? format(departureDate, "MMM dd, yyyy") : "N/A"}
+                    </Text>
+                    <Text style={{
+                        fontSize: 20,
+                        fontWeight: '400',
+                    }}>
+                        Destination: {viewTripQuery.data.Destination}
+                    </Text>
+                    <Text style={{
+                        fontSize: 20,
+                        fontWeight: '400',
+                    }}>
+                        Reason: {viewTripQuery.data.Reason}
+                    </Text>
+                    <View style={{ marginTop: 16, alignItems: 'center' }}>
+                        <Button
+                            title="Edit Trip"
+                            buttonStyle={{
+                                backgroundColor: 'black',
+                                borderWidth: 2,
+                                borderColor: 'white',
+                                borderRadius: 30,
+                            }}
+                            containerStyle={{
+                                width: '70%',
+                                maxWidth: 320,
+                                marginVertical: 10,
+                            }}
+                            titleStyle={{ fontWeight: 'bold' }}
+                            onPress={() => { EditTravelLog(TripUniqueId, viewTripQuery.data) }}
+                        />
+                        <Button
+                            title="Delete Trip"
+                            buttonStyle={{
+                                backgroundColor: 'red',
+                                borderWidth: 2,
+                                borderColor: 'white',
+                                borderRadius: 30,
+                            }}
+                            containerStyle={{
+                                width: '70%',
+                                maxWidth: 320,
+                                marginVertical: 10,
+                            }}
+                            titleStyle={{ fontWeight: 'bold' }}
+                            onPress={() => {
+                                deleteTripMutation.mutate(TripUniqueId);
+                            }}
+                        />
                     </View>
-                </ScrollView>
-            </>
+                </View>
+            </ScrollView>
         );
     }
 }

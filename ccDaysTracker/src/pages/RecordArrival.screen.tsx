@@ -1,6 +1,6 @@
 import { Button, Dialog, FAB, Input, Switch } from "@rneui/themed";
 import { useState } from "react";
-import { Dimensions, ScrollView, Text, View, Alert } from "react-native";
+import { ScrollView, Text, View, Alert } from "react-native";
 import DatePicker from "react-native-date-picker";
 import agent from "../../agent";
 import { ArrivalLogDto } from "../DTOs/incoming/arrivalLog.dto";
@@ -93,78 +93,64 @@ const RecordArrivalScreen = ({ navigation }: Props) => {
     }
 
     return (
-        <>
-            <ScrollView
-                contentInsetAdjustmentBehavior="automatic"
-            >
-                <View style={{
-                    flex: 1,
-                    justifyContent: 'center',
+        <ScrollView
+            contentInsetAdjustmentBehavior="automatic"
+            contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 16, paddingVertical: 24 }}
+            keyboardShouldPersistTaps="handled"
+        >
+            <Input
+                placeholder="mm/dd/yyyy"
+                label="Arrived in Canada"
+                onPressIn={(e) => {
+                    e.currentTarget.blur();
+                    setArrivedOpen(true)
+                }}
+                value={dateArrived.toDateString()}
+            />
+            <DatePicker
+                modal
+                open={openArrived}
+                date={dateArrived}
+                onConfirm={handleConfirmArrived}
+                onCancel={handleCancelArrived}
+                mode="date"
+            />
+            <View
+                style={{
+                    flexDirection: 'row',
+                    alignSelf: 'flex-start',
                     alignItems: 'center',
-                    marginTop: 30,
-                    height: Dimensions.get("window").height
-                }}>
-                    <Input
-                        placeholder="mm/dd/yyyy"
-                        label="Arrived in Canada"
-                        onPressIn={(e) => {
-                            e.currentTarget.blur();
-                            setArrivedOpen(true)
-                        }}
-                        value={dateArrived.toDateString()}
-                    />
-                    <DatePicker
-                        modal
-                        open={openArrived}
-                        date={dateArrived}
-                        onConfirm={handleConfirmArrived}
-                        onCancel={handleCancelArrived}
-                        mode="date"
-                    />
-                    <View
-                        style={{
-                            flex: 1,
-                            flexDirection: 'row',
-                            alignSelf: 'flex-start',
-                            marginLeft: 15,
-                            gap: 15,
-                        }}
-                    >
-                        <Text style={{
-                            fontSize: 20,
-                            fontWeight: '600',
+                    marginLeft: 8,
+                    gap: 15,
+                }}
+            >
+                <Text style={{
+                    fontSize: 20,
+                    fontWeight: '600',
 
-                        }}>
-                            Permanant resident
-                        </Text>
-                        <Switch value={isPermanentResident} onValueChange={(status) => setIsPermanentResident(status)} />
-                    </View>
-                    <View style={{
-                        flex: 1,
-                        justifyContent: 'center',
-                        alignItems: 'center',
-                        flexDirection: 'row',
-                    }}>
-                        <Button
-                            title="Record Arrival"
-                            buttonStyle={{
-                                backgroundColor: 'black',
-                                borderWidth: 2,
-                                borderColor: 'white',
-                                borderRadius: 30,
-                            }}
-                            containerStyle={{
-                                width: 200,
-                                marginHorizontal: 50,
-                                marginVertical: 10,
-                            }}
-                            titleStyle={{ fontWeight: 'bold' }}
-                            onPress={submitArrival}
-                        />
-                    </View>
-                </View>
-            </ScrollView>
-        </>
+                }}>
+                    Permanant resident
+                </Text>
+                <Switch value={isPermanentResident} onValueChange={(status) => setIsPermanentResident(status)} />
+            </View>
+            <Button
+                title="Record Arrival"
+                buttonStyle={{
+                    backgroundColor: 'black',
+                    borderWidth: 2,
+                    borderColor: 'white',
+                    borderRadius: 30,
+                }}
+                containerStyle={{
+                    width: '70%',
+                    maxWidth: 320,
+                    alignSelf: 'center',
+                    marginVertical: 16,
+                }}
+                titleStyle={{ fontWeight: 'bold' }}
+                onPress={submitArrival}
+            />
+        </ScrollView>
     );
 }
 export default RecordArrivalScreen;

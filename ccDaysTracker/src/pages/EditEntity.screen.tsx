@@ -3,7 +3,6 @@ import { Button, Dialog, Input, Switch } from '@rneui/themed';
 import React, { useState } from 'react';
 import {
     Alert,
-    Dimensions,
     ScrollView,
     Text,
     View,
@@ -146,103 +145,96 @@ const EditEntityScreen = ({ navigation }: Props) => {
     }
 
     return (
-        <>
-            <ScrollView
-                contentInsetAdjustmentBehavior="automatic"
-            >
-                <View style={{
-                    flex: 1,
-                    justifyContent: 'flex-start',
+        <ScrollView
+            contentInsetAdjustmentBehavior="automatic"
+            contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 16, paddingVertical: 24 }}
+            keyboardShouldPersistTaps="handled"
+        >
+            <Input
+                placeholder="mm/dd/yyyy"
+                label="Arrived in Canada"
+                onPressIn={(e) => {
+                    e.currentTarget.blur();
+                    setArrivedOpen(true)
+                }}
+                value={format(dateArrived, 'MMM dd, yyyy')}
+            />
+            <DatePicker
+                modal
+                open={openArrived}
+                date={dateArrived}
+                onConfirm={handleConfirmArrived}
+                onCancel={handleCancelArrived}
+                mode='date'
+            />
+            <Input
+                placeholder="mm/dd/yyyy"
+                label="Departed from Canada"
+                onPressIn={(e) => {
+                    e.currentTarget.blur();
+                    setDepartedOpen(true)
+                }}
+                value={dateDeparted === "N/A" ? "N/A" : format(dateDeparted, 'MMM dd, yyyy')}
+            />
+            <DatePicker
+                modal
+                open={openDeparted}
+                date={departureDate}
+                onConfirm={handleConfirmDeparted}
+                onCancel={handleCancelDeparted}
+                mode='date'
+            />
+            <Input
+                placeholder="Italy"
+                label="Destination"
+                value={destination}
+                onChangeText={(text) => setDestination(text)}
+            />
+            <Input
+                placeholder="Touring"
+                label="Reason for travel"
+                value={reason}
+                onChangeText={(text) => setReason(text)}
+            />
+            <View
+                style={{
+                    flexDirection: 'row',
+                    alignSelf: 'flex-start',
                     alignItems: 'center',
-                    marginTop: 30,
-                    height: Dimensions.get("window").height
-                }}>
-                    <Input
-                        placeholder="mm/dd/yyyy"
-                        label="Arrived in Canada"
-                        onPressIn={(e) => {
-                            e.currentTarget.blur();
-                            setArrivedOpen(true)
-                        }}
-                        value={format(dateArrived, 'MMM dd, yyyy')}
-                    />
-                    <DatePicker
-                        modal
-                        open={openArrived}
-                        date={dateArrived}
-                        onConfirm={handleConfirmArrived}
-                        onCancel={handleCancelArrived}
-                        mode='date'
-                    />
-                    <Input
-                        placeholder="mm/dd/yyyy"
-                        label="Departed from Canada"
-                        onPressIn={(e) => {
-                            e.currentTarget.blur();
-                            setDepartedOpen(true)
-                        }}
-                        value={dateDeparted === "N/A" ? "N/A" : format(dateDeparted, 'MMM dd, yyyy')}
-                    />
-                    <DatePicker
-                        modal
-                        open={openDeparted}
-                        date={departureDate}
-                        onConfirm={handleConfirmDeparted}
-                        onCancel={handleCancelDeparted}
-                        mode='date'
-                    />
-                    <Input
-                        placeholder="Italy"
-                        label="Destination"
-                        value={destination}
-                        onChangeText={(text) => setDestination(text)}
-                    />
-                    <Input
-                        placeholder="Touring"
-                        label="Reason for travel"
-                        value={reason}
-                        onChangeText={(text) => setReason(text)}
-                    />
-                    <View
-                        style={{
-                            flex: 0.25,
-                            flexDirection: 'row',
-                            alignSelf: 'flex-start',
-                            marginLeft: 15,
-                            gap: 15,
-                        }}
-                    >
-                        <Text style={{
-                            fontSize: 20,
-                            fontWeight: '600',
+                    marginLeft: 8,
+                    gap: 15,
+                }}
+            >
+                <Text style={{
+                    fontSize: 20,
+                    fontWeight: '600',
 
-                        }}>
-                            Permanant resident
-                        </Text>
-                        <Switch
-                            value={isPermanentResident}
-                            onValueChange={(value) => setIsPermanentResident(value)}
-                        />
-                    </View>
-                    <Button
-                        title="Update Trip"
-                        buttonStyle={{
-                            backgroundColor: 'black',
-                            borderWidth: 2,
-                            borderColor: 'white',
-                            borderRadius: 30,
-                        }}
-                        containerStyle={{
-                            width: 200,
-                            marginHorizontal: 50,
-                            marginVertical: 10,
-                        }}
-                        titleStyle={{ fontWeight: 'bold' }}
-                        onPress={updateTrip}
-                    />
-                </View>
-            </ScrollView>
-        </>
+                }}>
+                    Permanant resident
+                </Text>
+                <Switch
+                    value={isPermanentResident}
+                    onValueChange={(value) => setIsPermanentResident(value)}
+                />
+            </View>
+            <Button
+                title="Update Trip"
+                buttonStyle={{
+                    backgroundColor: 'black',
+                    borderWidth: 2,
+                    borderColor: 'white',
+                    borderRadius: 30,
+                }}
+                containerStyle={{
+                    width: '70%',
+                    maxWidth: 320,
+                    alignSelf: 'center',
+                    marginVertical: 16,
+                }}
+                titleStyle={{ fontWeight: 'bold' }}
+                onPress={updateTrip}
+            />
+        </ScrollView>
     );
 }
 

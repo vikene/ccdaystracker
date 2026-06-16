@@ -1,14 +1,19 @@
-import { Dialog, SpeedDial, Tab, TabView } from '@rneui/themed';
+import { Dialog, SpeedDial } from '@rneui/themed';
 import React from 'react';
 import {
-    Alert
+    Alert,
+    View
 } from 'react-native';
+import Ionicons from 'react-native-vector-icons/Ionicons';
+import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import DashboardScreen from './Dashboard.screen';
 import SettingsScreen from './Settings.screen';
 import { useQuery, useQueryClient } from 'react-query';
 import agent from '../../agent';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
 import { useStorage, removeStorageItem } from '../Storage/mmkvStorageUtil';
+
+const Tab = createBottomTabNavigator();
 
 type Props = {
     navigation: any;
@@ -19,9 +24,6 @@ const HomeScreen = ({ navigation }: Props) => {
     if (authToken !== '') {
         agent.setToken(authToken);
     }
-
-    const [index, setIndex] = React.useState(0);
-    const [speedDialOpen, setSpeedDialOpen] = React.useState(false);
     const { isLoading, isError, error, isSuccess } = useQuery('authenticationState', () => {
         return agent.Authentication.current();
     });
@@ -44,6 +46,9 @@ const HomeScreen = ({ navigation }: Props) => {
             try {
                 let message = JSON.parse(JSON.stringify(error));
                 let messageBody = message.response.body;
+                if (message.status == 401) {
+                    Alert.alert("Error, unauthorized!!");
+                }
                 if (messageBody.appStatusCode === ERROR_CODES.UnauthorizedException) {
                     setHasTokenExpired();
                 }
@@ -69,63 +74,51 @@ const HomeScreen = ({ navigation }: Props) => {
     }
     if (isSuccess) {
         return (
-            <>
-                <TabView value={index} onChange={setIndex} animationType="spring">
-                    <TabView.Item style={{ width: '100%' }}>
-                        <DashboardScreen navigation={navigation} setHasTokenExpired={setHasTokenExpired} />
-                    </TabView.Item>
-                    <TabView.Item style={{ width: '100%' }}>
-                        <SettingsScreen navigation={navigation} setHasTokenExpired={setHasTokenExpired} />
-                    </TabView.Item>
-                </TabView>
-                <SpeedDial
-                    isOpen={speedDialOpen}
-                    onOpen={() => setSpeedDialOpen(!speedDialOpen)}
-                    onClose={() => setSpeedDialOpen(!speedDialOpen)}
-                    openIcon={{ name: 'close', color: '#fff' }}
-                    icon={{ name: 'add', color: 'white' }}
-                    placement="right"
-                    style={{
-                        marginBottom: 60,
+            <View style={{ flex: 1 }}>
+                <Tab.Navigator
+                    safeAreaInsets={{ bottom: 0 }}
+                    screenOptions={{
+                        headerShown: false,
+                        tabBarActiveTintColor: 'white',
+                        tabBarInactiveTintColor: 'rgba(255,255,255,0.7)',
+                        tabBarStyle: { backgroundColor: '#2089dc' },
+                        tabBarLabelStyle: { fontSize: 12 },
                     }}
                 >
-                    <SpeedDial.Action
-                        icon={{ name: 'flight', color: 'white' }}
-                        title="Record Arrival"
-                        onPress={() => {
-                            setSpeedDialOpen(!speedDialOpen);
-                            navigation.navigate('RecordArrival');
+                    <Tab.Screen
+                        name="HomeTab"
+                        options={{
+                            tabBarLabel: 'Home',
+                            tabBarIcon: ({ color, size }: { color: string; size: number }) => (
+                                <Ionicons name="home" color={color} size={size} />
+                            ),
                         }}
-                    />
-                    <SpeedDial.Action
-                        title="Record Departure"
-                        icon={{ name: 'rotate-right', color: 'white' }}
-                        onPress={() => {
-                            setSpeedDialOpen(!speedDialOpen);
-                            navigation.navigate('RecordDeparture')
-                        }} />
-                </SpeedDial>
-                <Tab
-                    value={index}
-                    onChange={(e) => setIndex(e)}
-                    indicatorStyle={{
-                        backgroundColor: 'white',
-                        height: 3,
-                    }}
-                    variant="primary"
-                >
-                    <Tab.Item
-                        title="Home"
-                        titleStyle={{ fontSize: 12 }}
-                        icon={{ name: 'home', type: 'ionicon', color: 'white' }}
-                    />
-                    <Tab.Item
-                        title="Settings"
-                        titleStyle={{ fontSize: 12 }}
-                        icon={{ name: 'settings', type: 'ionicon', color: 'white' }}
-                    />
-                </Tab>
-            </>
+                    >
+                        {() => (
+                            <DashboardScreen
+                                navigation={navigation}
+                                setHasTokenExpired={setHasTokenExpired}
+                            />
+                        )}
+                    </Tab.Screen>
+                    <Tab.Screen
+                        name="SettingsTab"
+                        options={{
+                            tabBarLabel: 'Settings',
+                            tabBarIcon: ({ color, size }: { color: string; size: number }) => (
+                                <Ionicons name="settings" color={color} size={size} />
+                            ),
+                        }}
+                    >
+                        {() => (
+                            <SettingsScreen
+                                navigation={navigation}
+                                setHasTokenExpired={setHasTokenExpired}
+                            />
+                        )}
+                    </Tab.Screen>
+                </Tab.Navigator>
+            </View>
         );
     }
 }

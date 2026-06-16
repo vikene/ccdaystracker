@@ -1,4 +1,4 @@
-import { Button, Divider, Image, Input, Tab, TabView } from '@rneui/themed';
+import { Button, Divider, Image, Input, SpeedDial, Tab, TabView } from '@rneui/themed';
 import React from 'react';
 import {
     Alert,
@@ -12,6 +12,7 @@ import { useQuery, useQueryClient } from 'react-query';
 import agent from '../../agent';
 import { Dialog } from '@rneui/base';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 type Props = {
     navigation: any;
@@ -20,6 +21,9 @@ type Props = {
 const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
     const [refreshing, setRefreshing] = React.useState(false);
     const queryClient = useQueryClient();
+    const [speedDialOpen, setSpeedDialOpen] = React.useState(false);
+    const insets = useSafeAreaInsets();
+
     const onRefresh = React.useCallback(() => {
         setRefreshing(true);
         eligibleDaysQuery.refetch()
@@ -60,9 +64,10 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
     if (eligibleDaysQuery.isSuccess) {
         let data = JSON.parse(JSON.stringify(eligibleDaysQuery.data));
         return (
-            <>
+            <View style={{ flex: 1 }}>
                 <ScrollView
                     contentInsetAdjustmentBehavior="automatic"
+                    contentContainerStyle={{ flexGrow: 1 }}
                     refreshControl={
                         <RefreshControl
                             refreshing={refreshing}
@@ -71,63 +76,45 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                     }
                 >
                     <View style={{
-                        flex: 1,
                         justifyContent: 'center',
                         alignItems: 'center',
                         backgroundColor: '#7068EE',
-                        height: 200,
-                        flexDirection: 'column',
+                        paddingVertical: 24,
+                        paddingHorizontal: 16,
                     }}
                     >
-                        <View
-                            style={{
-                                flex: 0.4,
-                                justifyContent: 'flex-end',
-                            }}
-                        >
-                            <Text style={{
-                                fontSize: 55,
-                                fontWeight: '600',
-                                textAlign: 'center',
-                                color: 'white',
-                            }}>
-                                {1095 - data["EligibleDays"]} <Text style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                }}>
-                                    days
-                                </Text>
-                            </Text>
-                        </View>
-                        <View
-                            style={{
-                                flex: 0.3,
-                                justifyContent: 'flex-end',
-                            }}
-                        >
-                            <Text style={{
-                                color: 'white',
+                        <Text style={{
+                            fontSize: 55,
+                            fontWeight: '600',
+                            textAlign: 'center',
+                            color: 'white',
+                        }}>
+                            {1095 - data.EligibleDays} <Text style={{
                                 fontSize: 20,
+                                fontWeight: '600',
+                                color: 'white',
                             }}>
-                                To be eligible for Canadian Citizenship
+                                days
                             </Text>
-                        </View>
+                        </Text>
+                        <Text style={{
+                            color: 'white',
+                            fontSize: 20,
+                            textAlign: 'center',
+                            marginTop: 8,
+                        }}>
+                            To be eligible for Canadian Citizenship
+                        </Text>
                     </View>
                     <View style={{
-                        flex: 1,
-                        justifyContent: 'center',
-                        alignItems: 'center',
-                        height: 100,
                         flexDirection: 'row',
                     }}>
                         <View
                             style={{
                                 backgroundColor: "#F49191",
-                                height: 100,
-                                flex: 0.5,
-                                gap: 20
+                                flex: 1,
+                                paddingVertical: 16,
+                                gap: 12,
                             }}
                         >
                             <Text
@@ -136,7 +123,6 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                                     fontWeight: '600',
                                     textAlign: 'center',
                                     color: 'white',
-                                    marginTop: 10,
                                 }}
                             >
                                 Non-PR days
@@ -149,15 +135,15 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                                     color: 'white',
                                 }}
                             >
-                                {data["NonPrDays"]}
+                                {data.NonPrDays}
                             </Text>
                         </View>
                         <View
                             style={{
                                 backgroundColor: "#63D177",
-                                height: 100,
-                                flex: 0.5,
-                                gap: 20
+                                flex: 1,
+                                paddingVertical: 16,
+                                gap: 12,
                             }}
                         >
                             <Text
@@ -166,7 +152,6 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                                     fontWeight: '600',
                                     textAlign: 'center',
                                     color: 'white',
-                                    marginTop: 10,
                                 }}
                             >
                                 PR days
@@ -179,15 +164,11 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                                     color: 'white',
                                 }}
                             >
-                                {data["PrDays"]}
+                                {data.PrDays}
                             </Text>
                         </View>
                     </View>
-                    <View
-                        style={{
-                            flex: 1,
-                        }}
-                    >
+                    <View>
                         <Text style={{
                             fontSize: 20,
                             fontWeight: '600',
@@ -200,7 +181,34 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                         <EntityList navigation={navigation} setHasTokenExpired={setHasTokenExpired} />
                     </View>
                 </ScrollView>
-            </>
+                <SpeedDial
+                    isOpen={speedDialOpen}
+                    onOpen={() => setSpeedDialOpen(!speedDialOpen)}
+                    onClose={() => setSpeedDialOpen(!speedDialOpen)}
+                    openIcon={{ name: 'close', color: '#fff' }}
+                    icon={{ name: 'add', color: 'white' }}
+                    placement="right"
+                    style={{
+                        marginBottom: 0,
+                    }}
+                >
+                    <SpeedDial.Action
+                        icon={{ name: 'flight', color: 'white' }}
+                        title="Record Arrival"
+                        onPress={() => {
+                            setSpeedDialOpen(!speedDialOpen);
+                            navigation.navigate('RecordArrival');
+                        }}
+                    />
+                    <SpeedDial.Action
+                        title="Record Departure"
+                        icon={{ name: 'rotate-right', color: 'white' }}
+                        onPress={() => {
+                            setSpeedDialOpen(!speedDialOpen);
+                            navigation.navigate('RecordDeparture')
+                        }} />
+                </SpeedDial>
+            </View>
         );
     }
 

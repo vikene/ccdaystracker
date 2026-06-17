@@ -13,4 +13,6 @@ export interface EligibleDaysDto {
     Required: number;
     DaysRemaining: number;
     ProgressPct: number;
+    /** ISO date string (YYYY-MM-DD) of the earliest date eligible for permanent residence, or null if already eligible. */
+    EarliestEligibleDate?: string | null;
 }

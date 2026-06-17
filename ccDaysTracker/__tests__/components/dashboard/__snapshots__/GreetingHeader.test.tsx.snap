@@ -1,0 +1,303 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GreetingHeader skeleton snapshot 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+        "paddingBottom": 14,
+        "paddingHorizontal": 4,
+        "paddingTop": 6,
+      },
+      undefined,
+    ]
+  }
+>
+  <View>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "letterSpacing": 0.26,
+        }
+      }
+    >
+      Good morning,
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 20,
+          "fontWeight": "700",
+          "marginTop": 2,
+        }
+      }
+    >
+      Vigneash
+       🇨🇦
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "borderRadius": 19,
+        "elevation": 1,
+        "height": 38,
+        "justifyContent": "center",
+        "overflow": "hidden",
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+        "width": 38,
+      }
+    }
+  >
+    <RNSVGSvgView
+      bbHeight={38}
+      bbWidth={38}
+      focusable={false}
+      height={38}
+      style={
+        [
+          {
+            "backgroundColor": "transparent",
+            "borderWidth": 0,
+          },
+          {
+            "bottom": 0,
+            "left": 0,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+          },
+          {
+            "flex": 0,
+            "height": 38,
+            "width": 38,
+          },
+        ]
+      }
+      width={38}
+    >
+      <RNSVGGroup
+        fill={
+          {
+            "payload": 4278190080,
+            "type": 0,
+          }
+        }
+      >
+        <RNSVGDefs>
+          <RNSVGLinearGradient
+            gradient={
+              [
+                0,
+                -136983,
+                1,
+                -79158,
+              ]
+            }
+            gradientTransform={null}
+            gradientUnits={0}
+            name="avatarGradient"
+            x1="0"
+            x2="1"
+            y1="0"
+            y2="1"
+          />
+        </RNSVGDefs>
+        <RNSVGRect
+          fill={
+            {
+              "brushRef": "avatarGradient",
+              "type": 1,
+            }
+          }
+          height={38}
+          propList={
+            [
+              "fill",
+            ]
+          }
+          width={38}
+          x="0"
+          y="0"
+        />
+      </RNSVGGroup>
+    </RNSVGSvgView>
+    <Text
+      style={
+        {
+          "color": "#8a1418",
+          "fontSize": 14,
+          "fontWeight": "700",
+        }
+      }
+    >
+      VS
+    </Text>
+  </View>
+</View>
+`;
+
+exports[`GreetingHeader snapshot 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+        "paddingBottom": 14,
+        "paddingHorizontal": 4,
+        "paddingTop": 6,
+      },
+      undefined,
+    ]
+  }
+>
+  <View>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "letterSpacing": 0.26,
+        }
+      }
+    >
+      Good morning,
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 20,
+          "fontWeight": "700",
+          "marginTop": 2,
+        }
+      }
+    >
+      Vigneash
+       🇨🇦
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "borderRadius": 19,
+        "elevation": 1,
+        "height": 38,
+        "justifyContent": "center",
+        "overflow": "hidden",
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+        "width": 38,
+      }
+    }
+  >
+    <RNSVGSvgView
+      bbHeight={38}
+      bbWidth={38}
+      focusable={false}
+      height={38}
+      style={
+        [
+          {
+            "backgroundColor": "transparent",
+            "borderWidth": 0,
+          },
+          {
+            "bottom": 0,
+            "left": 0,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+          },
+          {
+            "flex": 0,
+            "height": 38,
+            "width": 38,
+          },
+        ]
+      }
+      width={38}
+    >
+      <RNSVGGroup
+        fill={
+          {
+            "payload": 4278190080,
+            "type": 0,
+          }
+        }
+      >
+        <RNSVGDefs>
+          <RNSVGLinearGradient
+            gradient={
+              [
+                0,
+                -136983,
+                1,
+                -79158,
+              ]
+            }
+            gradientTransform={null}
+            gradientUnits={0}
+            name="avatarGradient"
+            x1="0"
+            x2="1"
+            y1="0"
+            y2="1"
+          />
+        </RNSVGDefs>
+        <RNSVGRect
+          fill={
+            {
+              "brushRef": "avatarGradient",
+              "type": 1,
+            }
+          }
+          height={38}
+          propList={
+            [
+              "fill",
+            ]
+          }
+          width={38}
+          x="0"
+          y="0"
+        />
+      </RNSVGGroup>
+    </RNSVGSvgView>
+    <Text
+      style={
+        {
+          "color": "#8a1418",
+          "fontSize": 14,
+          "fontWeight": "700",
+        }
+      }
+    >
+      VS
+    </Text>
+  </View>
+</View>
+`;

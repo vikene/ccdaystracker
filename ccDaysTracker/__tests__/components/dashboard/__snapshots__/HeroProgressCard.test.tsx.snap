@@ -341,7 +341,7 @@ exports[`HeroProgressCard renders complete state 1`] = `
         style={
           {
             "color": "#0f172a",
-            "fontSize": 18,
+            "fontSize": 20,
             "fontWeight": "700",
             "marginBottom": 12,
             "marginTop": 4,
@@ -379,7 +379,7 @@ exports[`HeroProgressCard renders complete state 1`] = `
         style={
           {
             "color": "#0f172a",
-            "fontSize": 18,
+            "fontSize": 20,
             "fontWeight": "700",
             "marginBottom": 12,
             "marginTop": 4,
@@ -746,7 +746,7 @@ exports[`HeroProgressCard renders mid-progress state 1`] = `
         style={
           {
             "color": "#0f172a",
-            "fontSize": 18,
+            "fontSize": 20,
             "fontWeight": "700",
             "marginBottom": 12,
             "marginTop": 4,
@@ -784,7 +784,7 @@ exports[`HeroProgressCard renders mid-progress state 1`] = `
         style={
           {
             "color": "#0f172a",
-            "fontSize": 18,
+            "fontSize": 20,
             "fontWeight": "700",
             "marginBottom": 12,
             "marginTop": 4,

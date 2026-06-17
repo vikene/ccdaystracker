@@ -13,7 +13,7 @@ import { Dialog } from '@rneui/base';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useEligibleDays } from '@/hooks/useEligibleDays';
-import { HeroProgressCard } from '@/components/dashboard';
+import { GreetingHeader, HeroProgressCard } from '@/components/dashboard';
 
 type Props = {
     navigation: any;
@@ -76,12 +76,14 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                         />
                     }
                 >
+                    <GreetingHeader style={{ marginHorizontal: 16, marginTop: 8 }} />
                     <HeroProgressCard
                         style={{ margin: 16 }}
                         totalCredited={data.TotalCredited}
                         required={data.Required}
                         daysRemaining={data.DaysRemaining}
                         progressPct={data.ProgressPct}
+                        earliestEligibleDate={data.EarliestEligibleDate}
                     />
                     <View style={{
                         flexDirection: 'row',

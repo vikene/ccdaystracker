@@ -1,0 +1,7 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`EligibleDateBadge renders snapshot with eligible date 1`] = `null`;
+
+exports[`EligibleDateBadge renders snapshot with eligible today (null) 1`] = `null`;
+
+exports[`EligibleDateBadge renders snapshot with undefined eligibleDate (same as null) 1`] = `null`;

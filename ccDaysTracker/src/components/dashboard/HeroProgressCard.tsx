@@ -9,6 +9,7 @@ import Svg, {
 } from 'react-native-svg';
 import { colors, radii, typography } from '@/theme/tokens';
 import { ProgressRing } from './ProgressRing';
+import { EligibleDateBadge } from './EligibleDateBadge';
 
 export interface HeroProgressCardProps {
     /** Total credited days shown in the ring centre. */
@@ -21,6 +22,8 @@ export interface HeroProgressCardProps {
     progressPct: number;
     /** Animate the ring fill from zero on mount / refresh. Defaults to `true`. */
     animated?: boolean;
+    /** ISO date string of earliest eligible date, or null if already eligible. */
+    earliestEligibleDate?: string | null;
     /** Optional content rendered below the ring row (e.g. eligible date badge). */
     children?: React.ReactNode;
     /** Extra style overrides merged after the base card style. */
@@ -42,6 +45,7 @@ export function HeroProgressCard({
     daysRemaining,
     progressPct,
     animated = true,
+    earliestEligibleDate,
     children,
     style,
 }: HeroProgressCardProps): React.JSX.Element {
@@ -90,6 +94,9 @@ export function HeroProgressCard({
                     </Text>
                 </View>
             </View>
+            {earliestEligibleDate !== undefined && (
+                <EligibleDateBadge eligibleDate={earliestEligibleDate} />
+            )}
             {children}
         </View>
     );

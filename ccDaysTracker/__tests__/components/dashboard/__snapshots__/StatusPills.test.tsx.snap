@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`StatusPills handles singular day correctly 1`] = `null`;
+
+exports[`StatusPills renders snapshot in Canada state 1`] = `null`;
+
+exports[`StatusPills renders snapshot outside state 1`] = `null`;
+
+exports[`StatusPills renders with undefined outside date (in Canada) 1`] = `null`;

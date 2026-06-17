@@ -48,7 +48,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         alignSelf: 'flex-start',
-        gap: spacing.sm,
+        gap: spacing.lg,
         backgroundColor: colors.surface,
         borderWidth: 1,
         borderColor: colors.line,
@@ -63,7 +63,7 @@ const styles = StyleSheet.create({
         borderRadius: spacing.xs,
     },
     label: {
-        fontSize: typography.sizes.sm,
+        fontSize: typography.sizes.xl,
         fontWeight: typography.weights.semibold,
         color: colors.ink2,
     },

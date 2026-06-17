@@ -16,3 +16,6 @@ export {
     formatEligibleDate,
 } from './EligibleDateBadge';
 export type { EligibleDateBadgeProps } from './EligibleDateBadge';
+
+export { StatusPills } from './StatusPills';
+export type { StatusPillsProps } from './StatusPills';

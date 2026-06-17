@@ -13,7 +13,7 @@ import ViewEntryScreen from './src/pages/ViewEntry.screen';
 import { QueryClient, QueryClientProvider } from 'react-query';
 import RecordArrivalScreen from './src/pages/RecordArrival.screen';
 import RecordDepartureScreen from './src/pages/RecordDeparture.screen';
-import { AppThemeProvider } from '@/theme';
+import { AppThemeProvider } from './src/theme';
 
 const Stack = createNativeStackNavigator();
 

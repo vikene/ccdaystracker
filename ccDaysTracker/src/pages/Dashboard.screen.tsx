@@ -8,11 +8,12 @@ import {
     View,
 } from 'react-native';
 import EntityList from './EntityList.component';
-import { useQuery, useQueryClient } from 'react-query';
-import agent from '../../agent';
+import { useQueryClient } from 'react-query';
 import { Dialog } from '@rneui/base';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useEligibleDays } from '@/hooks/useEligibleDays';
+import { HeroProgressCard } from '@/components/dashboard';
 
 type Props = {
     navigation: any;
@@ -34,7 +35,7 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
             queryKey: ['entityList']
         });
     }, []);
-    const eligibleDaysQuery = useQuery('eligibleDays', () => agent.TravelLog.getEligibleDays());
+    const eligibleDaysQuery = useEligibleDays();
     if (eligibleDaysQuery.isLoading) {
         return (
             <Dialog isVisible={true} onBackdropPress={() => { }}>
@@ -75,37 +76,13 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                         />
                     }
                 >
-                    <View style={{
-                        justifyContent: 'center',
-                        alignItems: 'center',
-                        backgroundColor: '#7068EE',
-                        paddingVertical: 24,
-                        paddingHorizontal: 16,
-                    }}
-                    >
-                        <Text style={{
-                            fontSize: 55,
-                            fontWeight: '600',
-                            textAlign: 'center',
-                            color: 'white',
-                        }}>
-                            {1095 - data.EligibleDays} <Text style={{
-                                fontSize: 20,
-                                fontWeight: '600',
-                                color: 'white',
-                            }}>
-                                days
-                            </Text>
-                        </Text>
-                        <Text style={{
-                            color: 'white',
-                            fontSize: 20,
-                            textAlign: 'center',
-                            marginTop: 8,
-                        }}>
-                            To be eligible for Canadian Citizenship
-                        </Text>
-                    </View>
+                    <HeroProgressCard
+                        style={{ margin: 16 }}
+                        totalCredited={data.TotalCredited}
+                        required={data.Required}
+                        daysRemaining={data.DaysRemaining}
+                        progressPct={data.ProgressPct}
+                    />
                     <View style={{
                         flexDirection: 'row',
                     }}>

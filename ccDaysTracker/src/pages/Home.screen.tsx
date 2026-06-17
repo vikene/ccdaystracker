@@ -8,8 +8,10 @@ import {
 import Ionicons from 'react-native-vector-icons/Ionicons';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import DashboardScreen from './Dashboard.screen';
 import SettingsScreen from './Settings.screen';
+import { buildTabScreenOptions, NAV_ICON_SIZE } from './tabBarOptions';
 import { useQuery, useQueryClient } from 'react-query';
 import agent from '../../agent';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
@@ -45,6 +47,7 @@ type Props = {
 };
 const HomeScreen = ({ navigation }: Props) => {
     const queryClient = useQueryClient();
+    const insets = useSafeAreaInsets();
     const [authToken, setAuthToken] = useStorage('authenticationToken', '');
     if (authToken !== '') {
         agent.setToken(authToken);
@@ -67,33 +70,36 @@ const HomeScreen = ({ navigation }: Props) => {
         </Dialog>
     );
     if (isError) {
-        if (error instanceof Error) {
-            try {
-                let message = JSON.parse(JSON.stringify(error));
-                let messageBody = message.response.body;
-                if (message.status == 401) {
-                    Alert.alert("Error, unauthorized!!");
-                }
-                if (messageBody.appStatusCode === ERROR_CODES.UnauthorizedException) {
-                    setHasTokenExpired();
-                }
-                if (messageBody.appStatusCode === ERROR_CODES.TokenExpiredException) {
-                    Alert.alert("Error, token expired. Please log in again.");
-                    setHasTokenExpired();
-                }
-                if (messageBody.appStatusCode === ERROR_CODES.JsonWebTokenException
-                    || messageBody.appStatusCode === ERROR_CODES.NotBeforeException) {
-                    Alert.alert("Error, token invalid. Please log in again.");
-                    setHasTokenExpired();
-                }
+        console.log(error);
+        const err = error as any;
+        const response = err?.response;
+        const messageBody = response?.body;
+
+        if (!response) {
+            // No response at all means a genuine network/connection failure.
+            console.log('Authentication request failed without a response:', err?.message ?? err);
+            Alert.alert('Error, unable to reach server. Will retry in 5 seconds.');
+            setTimeout(() => {
+                queryClient.invalidateQueries({
+                    queryKey: ['authenticationState']
+                });
+            }, 5000);
+        } else {
+            const status = err?.status ?? response?.status;
+            if (status === 401) {
+                Alert.alert("Error, unauthorized!!");
             }
-            catch (e) {
-                Alert.alert('Error, unable to reach server. Will retry in 5 seconds.');
-                setTimeout(() => {
-                    queryClient.invalidateQueries({
-                        queryKey: ['authenticationState']
-                    });
-                }, 5000);
+            if (messageBody?.appStatusCode === ERROR_CODES.UnauthorizedException) {
+                setHasTokenExpired();
+            }
+            if (messageBody?.appStatusCode === ERROR_CODES.TokenExpiredException) {
+                Alert.alert("Error, token expired. Please log in again.");
+                setHasTokenExpired();
+            }
+            if (messageBody?.appStatusCode === ERROR_CODES.JsonWebTokenException
+                || messageBody?.appStatusCode === ERROR_CODES.NotBeforeException) {
+                Alert.alert("Error, token invalid. Please log in again.");
+                setHasTokenExpired();
             }
         }
     }
@@ -101,21 +107,14 @@ const HomeScreen = ({ navigation }: Props) => {
         return (
             <View style={{ flex: 1 }}>
                 <Tab.Navigator
-                    safeAreaInsets={{ bottom: 0 }}
-                    screenOptions={{
-                        headerShown: false,
-                        tabBarActiveTintColor: 'white',
-                        tabBarInactiveTintColor: 'rgba(255,255,255,0.7)',
-                        tabBarStyle: { backgroundColor: '#2089dc' },
-                        tabBarLabelStyle: { fontSize: 12 },
-                    }}
+                    screenOptions={buildTabScreenOptions(insets.bottom)}
                 >
                     <Tab.Screen
                         name="HomeTab"
                         options={{
                             tabBarLabel: 'Home',
-                            tabBarIcon: ({ color, size }: { color: string; size: number }) => (
-                                <Ionicons name="home-outline" color={color} size={size} />
+                            tabBarIcon: ({ color }: { color: string }) => (
+                                <Ionicons name="home-outline" color={color} size={NAV_ICON_SIZE} />
                             ),
                         }}
                     >
@@ -131,8 +130,8 @@ const HomeScreen = ({ navigation }: Props) => {
                         component={CalendarScreen}
                         options={{
                             tabBarLabel: 'Calendar',
-                            tabBarIcon: ({ color, size }: { color: string; size: number }) => (
-                                <Ionicons name="calendar-outline" color={color} size={size} />
+                            tabBarIcon: ({ color }: { color: string }) => (
+                                <Ionicons name="calendar-outline" color={color} size={NAV_ICON_SIZE} />
                             ),
                         }}
                     />
@@ -141,8 +140,8 @@ const HomeScreen = ({ navigation }: Props) => {
                         component={InsightsScreen}
                         options={{
                             tabBarLabel: 'Insights',
-                            tabBarIcon: ({ color, size }: { color: string; size: number }) => (
-                                <Ionicons name="trending-up-outline" color={color} size={size} />
+                            tabBarIcon: ({ color }: { color: string }) => (
+                                <Ionicons name="trending-up-outline" color={color} size={NAV_ICON_SIZE} />
                             ),
                         }}
                     />
@@ -150,8 +149,8 @@ const HomeScreen = ({ navigation }: Props) => {
                         name="ProfileTab"
                         options={{
                             tabBarLabel: 'Profile',
-                            tabBarIcon: ({ color, size }: { color: string; size: number }) => (
-                                <Ionicons name="person-outline" color={color} size={size} />
+                            tabBarIcon: ({ color }: { color: string }) => (
+                                <Ionicons name="person-outline" color={color} size={NAV_ICON_SIZE} />
                             ),
                         }}
                     >

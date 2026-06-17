@@ -30,6 +30,9 @@ export const colors = {
 
     // Neutral track (progress-bar background) — mockup `.barbg`
     track: '#eef0f5',
+
+    // Translucent bottom-nav surface — mockup `.nav` background
+    navSurface: 'rgba(255, 255, 255, 0.92)',
 } as const;
 
 /**

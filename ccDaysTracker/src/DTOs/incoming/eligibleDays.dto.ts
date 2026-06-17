@@ -9,6 +9,7 @@ export interface EligibleDaysDto {
     EligibleDays: number;
     NonPrDays: number;
     PrDays: number;
+    PrePrDaysCredited?: number;
     TotalCredited: number;
     Required: number;
     DaysRemaining: number;

@@ -26,6 +26,7 @@ export type RootStackParamList = {
     RecordDeparture: undefined;
     EditEntity: undefined;
     ViewEntry: undefined;
+    AllTrips: undefined;
 };
 
 const Tab = createBottomTabNavigator();

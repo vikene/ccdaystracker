@@ -1,19 +1,22 @@
-import { Button, Divider, Image, Input, SpeedDial, Tab, TabView } from '@rneui/themed';
+import { SpeedDial } from '@rneui/themed';
 import React from 'react';
 import {
     Alert,
     RefreshControl,
     ScrollView,
-    Text,
     View,
 } from 'react-native';
-import EntityList from './EntityList.component';
 import { useQueryClient } from 'react-query';
 import { Dialog } from '@rneui/base';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useEligibleDays } from '@/hooks/useEligibleDays';
-import { GreetingHeader, HeroProgressCard, StatusPills } from '@/components/dashboard';
+import {
+    BreakdownStatCards,
+    GreetingHeader,
+    HeroProgressCard,
+    RecentTripsList,
+    StatusPills,
+} from '@/components/dashboard';
 
 type Props = {
     navigation: any;
@@ -23,7 +26,7 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
     const [refreshing, setRefreshing] = React.useState(false);
     const queryClient = useQueryClient();
     const [speedDialOpen, setSpeedDialOpen] = React.useState(false);
-    const insets = useSafeAreaInsets();
+    const eligibleDaysQuery = useEligibleDays();
 
     const onRefresh = React.useCallback(() => {
         setRefreshing(true);
@@ -34,8 +37,7 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
         queryClient.invalidateQueries({
             queryKey: ['entityList']
         });
-    }, []);
-    const eligibleDaysQuery = useEligibleDays();
+    }, [eligibleDaysQuery, queryClient]);
     if (eligibleDaysQuery.isLoading) {
         return (
             <Dialog isVisible={true} onBackdropPress={() => { }}>
@@ -58,7 +60,7 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                 setHasTokenExpired();
             }
         }
-        catch (e) {
+        catch {
             Alert.alert('Error, unable to reach server. Try again later.');
         }
     }
@@ -91,79 +93,20 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                             currentlyOutsideSince={data.CurrentlyOutsideSince}
                         />
                     </View>
-                    <View style={{
-                        flexDirection: 'row',
-                    }}>
-                        <View
-                            style={{
-                                backgroundColor: "#F49191",
-                                flex: 1,
-                                paddingVertical: 16,
-                                gap: 12,
-                            }}
-                        >
-                            <Text
-                                style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                }}
-                            >
-                                Non-PR days
-                            </Text>
-                            <Text
-                                style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                }}
-                            >
-                                {data.NonPrDays}
-                            </Text>
-                        </View>
-                        <View
-                            style={{
-                                backgroundColor: "#63D177",
-                                flex: 1,
-                                paddingVertical: 16,
-                                gap: 12,
-                            }}
-                        >
-                            <Text
-                                style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                }}
-                            >
-                                PR days
-                            </Text>
-                            <Text
-                                style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                }}
-                            >
-                                {data.PrDays}
-                            </Text>
-                        </View>
+                    <View style={{ marginHorizontal: 16 }}>
+                        <BreakdownStatCards
+                            prDays={data.PrDays}
+                            required={data.Required}
+                            prePrDaysCredited={data.PrePrDaysCredited ?? 0}
+                        />
                     </View>
-                    <View>
-                        <Text style={{
-                            fontSize: 20,
-                            fontWeight: '600',
-                            marginTop: 20,
-                            marginLeft: 10,
-                        }}
-                        >
-                            Travel logs
-                        </Text>
-                        <EntityList navigation={navigation} setHasTokenExpired={setHasTokenExpired} />
+                    <View style={{ marginHorizontal: 16 }}>
+                        <RecentTripsList
+                            navigation={navigation}
+                            setHasTokenExpired={setHasTokenExpired}
+                            limit={4}
+                            onPressSeeAll={() => navigation.navigate('AllTrips')}
+                        />
                     </View>
                 </ScrollView>
                 <SpeedDial

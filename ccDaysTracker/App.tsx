@@ -10,6 +10,7 @@ import RegisterScreen from './src/pages/Register.screen';
 import HomeScreen from './src/pages/Home.screen';
 import EditEntityScreen from './src/pages/EditEntity.screen';
 import ViewEntryScreen from './src/pages/ViewEntry.screen';
+import AllTripsScreen from './src/pages/AllTrips.screen';
 import { QueryClient, QueryClientProvider } from 'react-query';
 import RecordArrivalScreen from './src/pages/RecordArrival.screen';
 import RecordDepartureScreen from './src/pages/RecordDeparture.screen';
@@ -34,6 +35,7 @@ function App(): React.JSX.Element {
               <Stack.Screen name="Register" component={RegisterScreen} options={{ title: 'Register' }} />
               <Stack.Screen name="EditEntity" component={EditEntityScreen} options={{ title: 'Edit Entity', headerShown: true }} />
               <Stack.Screen name="ViewEntry" component={ViewEntryScreen} options={{ title: 'View Entry', headerShown: true }} />
+              <Stack.Screen name="AllTrips" component={AllTripsScreen} options={{ title: 'Recent trips', headerShown: true }} />
             </Stack.Navigator>
           </NavigationContainer>
         </AppThemeProvider>

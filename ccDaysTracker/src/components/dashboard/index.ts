@@ -19,3 +19,23 @@ export type { EligibleDateBadgeProps } from './EligibleDateBadge';
 
 export { StatusPills } from './StatusPills';
 export type { StatusPillsProps } from './StatusPills';
+
+export {
+    BreakdownStatCards,
+    prProgressPct,
+    prePrProgressPct,
+    formatPrePrValue,
+} from './BreakdownStatCards';
+export type { BreakdownStatCardsProps } from './BreakdownStatCards';
+
+export {
+    RecentTripsList,
+    RecentTripRow,
+    destinationToFlag,
+    tripBadgeLabel,
+    tripBadgeVariant,
+    sortTripsDesc,
+    tripSubtitle,
+    tripTitle,
+} from './RecentTripsList';
+export type { RecentTripRowProps, RecentTripsListProps, TravelLogEvent } from './RecentTripsList';

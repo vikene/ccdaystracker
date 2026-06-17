@@ -27,6 +27,21 @@ export const colors = {
     warn: '#b45309', // --warn
     success: '#16a34a', // --success
     indigo: '#4f46e5', // --indigo
+
+    // Neutral track (progress-bar background) — mockup `.barbg`
+    track: '#eef0f5',
+} as const;
+
+/**
+ * Soft tint backgrounds — translucent fills used behind badges and icon
+ * tiles. They mirror the `rgba(...)` values from the mockup
+ * (`.badge.pr/.tr/.open`, `.stat-card .ico`) and pair with the matching
+ * `colors` accent for foreground ink.
+ */
+export const tints = {
+    accent: 'rgba(15, 118, 110, 0.10)', // teal — .badge.pr / .stat-card.pr .ico
+    warn: 'rgba(180, 83, 9, 0.12)', // amber — .badge.tr / .stat-card.tr .ico
+    indigo: 'rgba(79, 70, 229, 0.12)', // indigo — .badge.open
 } as const;
 
 /**
@@ -101,6 +116,7 @@ export const typography = {
 } as const;
 
 export type Colors = typeof colors;
+export type Tints = typeof tints;
 export type Shadows = typeof shadows;
 export type Spacing = typeof spacing;
 export type Radii = typeof radii;

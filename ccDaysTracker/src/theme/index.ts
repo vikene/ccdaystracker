@@ -4,6 +4,7 @@ export {
     spacing,
     radii,
     typography,
+    tints,
 } from './tokens';
 export type {
     Colors,
@@ -11,5 +12,6 @@ export type {
     Spacing,
     Radii,
     Typography,
+    Tints,
 } from './tokens';
 export { AppThemeProvider, theme } from './ThemeProvider';

@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Card renders with children 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 14,
+        "borderWidth": 1,
+        "elevation": 1,
+        "padding": 16,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <Text>
+    Body
+  </Text>
+</View>
+`;

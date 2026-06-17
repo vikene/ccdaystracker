@@ -3,4 +3,16 @@ module.exports = {
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/src/$1',
   },
+  transformIgnorePatterns: [
+    'node_modules/(?!(' +
+    [
+      '@react-native',
+      '@react-native-community',
+      '@react-navigation',
+      '@rneui',
+      'react-native',
+      'react-native-.*',
+    ].join('|') +
+    ')/)',
+  ],
 };

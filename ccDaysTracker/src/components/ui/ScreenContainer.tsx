@@ -1,5 +1,6 @@
 import React from 'react';
 import { ScrollView, StyleProp, StyleSheet, ViewStyle } from 'react-native';
+import type { ScrollViewProps } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors, spacing } from '@/theme/tokens';
 
@@ -10,6 +11,8 @@ export interface ScreenContainerProps {
     contentContainerStyle?: StyleProp<ViewStyle>;
     /** Disable scrolling when the screen content is fixed height. */
     scrollable?: boolean;
+    /** Pull-to-refresh control for the scrollable body. */
+    refreshControl?: ScrollViewProps['refreshControl'];
 }
 
 /**
@@ -20,6 +23,7 @@ export function ScreenContainer({
     children,
     contentContainerStyle,
     scrollable = true,
+    refreshControl,
 }: ScreenContainerProps): React.JSX.Element {
     return (
         <SafeAreaView style={styles.safeArea}>
@@ -30,6 +34,7 @@ export function ScreenContainer({
                         styles.content,
                         contentContainerStyle,
                     ]}
+                    refreshControl={refreshControl}
                     showsVerticalScrollIndicator={false}>
                     {children}
                 </ScrollView>

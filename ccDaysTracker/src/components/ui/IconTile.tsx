@@ -3,7 +3,7 @@ import { StyleProp, StyleSheet, View, ViewStyle } from 'react-native';
 import { radii, tints } from '@/theme/tokens';
 
 /** Tint background variants matching the mockup icon tiles. */
-export type IconTileTint = 'accent' | 'warn' | 'indigo';
+export type IconTileTint = 'accent' | 'warn' | 'indigo' | 'brand';
 
 /** Supported square sizes (px). */
 export type IconTileSize = 28 | 32;

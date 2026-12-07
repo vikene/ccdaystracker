@@ -2,13 +2,13 @@ import React from 'react';
 import { StyleProp, StyleSheet, Text, View, ViewStyle } from 'react-native';
 import { colors, radii, spacing, tints, typography } from '@/theme/tokens';
 
-/** Badge colour variants matching `.badge.pr/.tr/.open` from the mockup. */
-export type BadgeVariant = 'pr' | 'tr' | 'open';
+/** Badge colour variants matching `.badge.pr/.tr/.open` from the mockup, plus `neutral`. */
+export type BadgeVariant = 'pr' | 'tr' | 'open' | 'neutral';
 
 export interface BadgeProps {
     /** Short label rendered inside the badge. */
     label: string;
-    /** Colour variant: teal (`pr`), amber (`tr`), indigo (`open`). */
+    /** Colour variant: teal (`pr`), amber (`tr`), indigo (`open`), or muted gray (`neutral`). */
     variant: BadgeVariant;
     /** Extra style overrides merged after the base badge style. */
     style?: StyleProp<ViewStyle>;
@@ -21,6 +21,7 @@ const VARIANT_STYLES: Record<
     pr: { backgroundColor: tints.accent, color: colors.accent },
     tr: { backgroundColor: tints.warn, color: colors.warn },
     open: { backgroundColor: tints.indigo, color: colors.indigo },
+    neutral: { backgroundColor: colors.surface2, color: colors.ink3 },
 };
 
 /**

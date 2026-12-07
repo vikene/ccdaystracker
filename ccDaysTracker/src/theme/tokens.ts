@@ -13,6 +13,7 @@ export const colors = {
     surface: '#ffffff', // --surface
     surface2: '#f7f7fb', // --surface-2
     ink: '#0f172a', // --ink
+    summaryEnd: '#1e293b',
     ink2: '#475569', // --ink-2
     ink3: '#94a3b8', // --ink-3
     line: '#e6e8ef', // --line
@@ -27,6 +28,21 @@ export const colors = {
     warn: '#b45309', // --warn
     success: '#16a34a', // --success
     indigo: '#4f46e5', // --indigo
+    heatmapTravel: '#c7d2fe',
+    heatmapOut: '#e5e7eb',
+
+    // Pace card dark hero gradient
+    paceStart: '#1e1b4b',
+    paceEnd: '#4338ca',
+
+    // Insights header avatar mint
+    mintSoft: '#dcfce7',
+    mintEnd: '#bbf7d0',
+    mintInk: '#065f46',
+
+    // Yearly bar chart segments
+    chartPr: '#0f766e',
+    chartPrePr: '#f59e0b',
 
     // Neutral track (progress-bar background) — mockup `.barbg`
     track: '#eef0f5',
@@ -45,6 +61,7 @@ export const tints = {
     accent: 'rgba(15, 118, 110, 0.10)', // teal — .badge.pr / .stat-card.pr .ico
     warn: 'rgba(180, 83, 9, 0.12)', // amber — .badge.tr / .stat-card.tr .ico
     indigo: 'rgba(79, 70, 229, 0.12)', // indigo — .badge.open
+    brand: 'rgba(216, 35, 42, 0.10)', // brand red — .stat-tile.streak .ico-sm
 } as const;
 
 /**
@@ -74,6 +91,7 @@ export const shadows = {
 
 /** Spacing step scale (px). */
 export const spacing = {
+    heatmapGap: 3,
     xs: 4,
     sm: 8,
     md: 12,
@@ -85,12 +103,14 @@ export const spacing = {
 
 /** Corner radii (px). */
 export const radii = {
+    heatmap: 3,
     sm: 10,
     md: 12,
     lg: 14,
     xl: 16,
     xxl: 18,
     xxxl: 20,
+    pace: 22,
     pill: 24,
 } as const;
 

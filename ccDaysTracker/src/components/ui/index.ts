@@ -16,5 +16,15 @@ export type { StatCardProps, StatCardVariant } from './StatCard';
 export { SectionHeader } from './SectionHeader';
 export type { SectionHeaderProps } from './SectionHeader';
 
+export { SettingsRow } from './SettingsRow';
+export type {
+    SettingsRowProps,
+    SettingsRowVariant,
+    SettingsRowTileTone,
+} from './SettingsRow';
+
+export { SettingsGroup } from './SettingsGroup';
+export type { SettingsGroupProps } from './SettingsGroup';
+
 export { ScreenContainer } from './ScreenContainer';
 export type { ScreenContainerProps } from './ScreenContainer';

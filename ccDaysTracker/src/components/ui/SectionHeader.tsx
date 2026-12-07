@@ -7,7 +7,7 @@ import {
     View,
     ViewStyle,
 } from 'react-native';
-import { colors, spacing, typography } from '@/theme/tokens';
+import { colors, typography } from '@/theme/tokens';
 
 export interface SectionHeaderProps {
     /** Section title (rendered as the bold left-side heading). */

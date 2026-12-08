@@ -3,6 +3,7 @@ import { ArrivalLogDto } from './src/DTOs/incoming/arrivalLog.dto';
 import { DepartureLogDto } from './src/DTOs/incoming/departureLog.dto';
 import { UserInfoDto } from './src/DTOs/incoming/userInfo.dto';
 import { UpdateTravelLogDto } from './src/DTOs/incoming/updateTravelLog.dto';
+import { CalendarDto } from './src/DTOs/incoming/calendar.dto';
 
 const API_ROOT = "https://stage-trackerbackend.onrender.com";
 // "";
@@ -106,6 +107,8 @@ const Authentication = {
 
 const TravelLog = {
     getEligibleDays: () => requests.get("/travel-log/dashboard/eligible-days"),
+    getCalendar: (year: number): Promise<CalendarDto> =>
+        requests.getWithQueries("/travel-log/calendar", { year }),
     getTravelLogs: () => requests.get("/travel-log"),
     getTravelLog: (travelLogId: string) => requests.get(`/travel-log/${travelLogId}`),
     postArrivalLog: (arrivalLog: ArrivalLogDto) => requests.post("/travel-log/arrival", arrivalLog),

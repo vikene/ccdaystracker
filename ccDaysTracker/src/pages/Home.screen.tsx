@@ -10,6 +10,7 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import DashboardScreen from './Dashboard.screen';
+import CalendarScreen from './Calendar.screen';
 import SettingsScreen from './Settings.screen';
 import { buildTabScreenOptions, NAV_ICON_SIZE } from './tabBarOptions';
 import { useQuery, useQueryClient } from 'react-query';
@@ -30,12 +31,6 @@ export type RootStackParamList = {
 };
 
 const Tab = createBottomTabNavigator();
-
-const CalendarScreen = () => (
-    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
-        <Text>Calendar</Text>
-    </View>
-);
 
 const InsightsScreen = () => (
     <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
@@ -128,14 +123,15 @@ const HomeScreen = ({ navigation }: Props) => {
                     </Tab.Screen>
                     <Tab.Screen
                         name="CalendarTab"
-                        component={CalendarScreen}
                         options={{
                             tabBarLabel: 'Calendar',
                             tabBarIcon: ({ color }: { color: string }) => (
                                 <Ionicons name="calendar-outline" color={color} size={NAV_ICON_SIZE} />
                             ),
                         }}
-                    />
+                    >
+                        {() => <CalendarScreen navigation={navigation} />}
+                    </Tab.Screen>
                     <Tab.Screen
                         name="InsightsTab"
                         component={InsightsScreen}

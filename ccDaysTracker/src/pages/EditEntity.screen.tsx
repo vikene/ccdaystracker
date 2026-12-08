@@ -134,6 +134,7 @@ const EditEntityScreen = ({ navigation }: Props) => {
         updateTravelLogMutation.reset();
         queryClient.invalidateQueries({ queryKey: ['entityList'] });
         queryClient.invalidateQueries({ queryKey: ['eligibleDays'] });
+        queryClient.invalidateQueries({ queryKey: ['calendar'] });
         navigation.navigate('Home');
     }
     let departureDate: Date;

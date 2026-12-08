@@ -78,6 +78,7 @@ const RecordDepartureScreen = ({ navigation }: Props) => {
         queryClient.invalidateQueries({
             queryKey: ['eligibleDays']
         });
+        queryClient.invalidateQueries({ queryKey: ['calendar'] });
         recordDepartureMutation.reset();
         navigation.navigate('Home');
     }

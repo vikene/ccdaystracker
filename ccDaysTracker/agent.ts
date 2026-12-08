@@ -4,6 +4,9 @@ import { DepartureLogDto } from './src/DTOs/incoming/departureLog.dto';
 import { UserInfoDto } from './src/DTOs/incoming/userInfo.dto';
 import { UpdateTravelLogDto } from './src/DTOs/incoming/updateTravelLog.dto';
 import { CalendarDto } from './src/DTOs/incoming/calendar.dto';
+import { InsightsPaceDto } from './src/DTOs/incoming/insightsPace.dto';
+import { InsightsStatsDto } from './src/DTOs/incoming/insightsStats.dto';
+import { InsightsYearlyDto } from './src/DTOs/incoming/insightsYearly.dto';
 
 const API_ROOT = "https://stage-trackerbackend.onrender.com";
 // "";
@@ -124,10 +127,17 @@ const User = {
     deleteUserAccount: () => requests.del('/user')
 };
 
+const Insights = {
+    getPace: (): Promise<InsightsPaceDto> => requests.get("/insights/pace"),
+    getStats: (): Promise<InsightsStatsDto> => requests.get("/insights/stats"),
+    getYearly: (): Promise<InsightsYearlyDto[]> => requests.get("/insights/yearly"),
+};
+
 var _export_agent = {
     Authentication,
     TravelLog,
     User,
+    Insights,
     setToken: (_token: string) => { token = _token; },
     removeToken: () => {
         token = null;

@@ -72,6 +72,9 @@ const ViewEntryScreen = ({ navigation }: Props) => {
             queryKey: ['eligibleDays']
         });
         queryClient.invalidateQueries({ queryKey: ['calendar'] });
+        queryClient.invalidateQueries({ queryKey: ['insightsPace'] });
+        queryClient.invalidateQueries({ queryKey: ['insightsStats'] });
+        queryClient.invalidateQueries({ queryKey: ['insightsYearly'] });
         deleteTripMutation.reset();
         navigation.navigate('Home');
     }

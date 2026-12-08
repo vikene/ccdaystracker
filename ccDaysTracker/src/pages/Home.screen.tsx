@@ -2,8 +2,7 @@ import { Dialog } from '@rneui/themed';
 import React from 'react';
 import {
     Alert,
-    Text,
-    View
+    View,
 } from 'react-native';
 import Ionicons from 'react-native-vector-icons/Ionicons';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
@@ -11,6 +10,7 @@ import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import DashboardScreen from './Dashboard.screen';
 import CalendarScreen from './Calendar.screen';
+import InsightsScreen from './Insights.screen';
 import SettingsScreen from './Settings.screen';
 import { buildTabScreenOptions, NAV_ICON_SIZE } from './tabBarOptions';
 import { useQuery, useQueryClient } from 'react-query';
@@ -31,12 +31,6 @@ export type RootStackParamList = {
 };
 
 const Tab = createBottomTabNavigator();
-
-const InsightsScreen = () => (
-    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
-        <Text>Insights</Text>
-    </View>
-);
 
 type Props = {
     navigation: NativeStackNavigationProp<RootStackParamList, 'Home'>;

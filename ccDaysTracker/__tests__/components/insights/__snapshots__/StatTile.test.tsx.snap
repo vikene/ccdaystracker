@@ -1,0 +1,386 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`StatTile renders average trip length tile variant (accent teal) 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 16,
+        "borderWidth": 1,
+        "elevation": 1,
+        "paddingHorizontal": 14,
+        "paddingVertical": 12,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "alignItems": "center",
+          "borderRadius": 10,
+          "justifyContent": "center",
+        },
+        {
+          "backgroundColor": "rgba(15, 118, 110, 0.10)",
+          "height": 28,
+          "width": 28,
+        },
+        undefined,
+      ]
+    }
+  >
+    <Text>
+      ⏱️
+    </Text>
+  </View>
+  <Text
+    numberOfLines={1}
+    style={
+      {
+        "color": "#0f172a",
+        "fontSize": 20,
+        "fontWeight": "800",
+        "letterSpacing": -0.2,
+        "marginTop": 8,
+      }
+    }
+  >
+    21d
+  </Text>
+  <Text
+    numberOfLines={2}
+    style={
+      {
+        "color": "#94a3b8",
+        "fontSize": 11,
+        "fontWeight": "600",
+        "letterSpacing": 0.44,
+        "marginTop": 2,
+        "textTransform": "uppercase",
+      }
+    }
+  >
+    Average trip length
+  </Text>
+</View>
+`;
+
+exports[`StatTile renders empty dash for null value 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 16,
+        "borderWidth": 1,
+        "elevation": 1,
+        "paddingHorizontal": 14,
+        "paddingVertical": 12,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "alignItems": "center",
+          "borderRadius": 10,
+          "justifyContent": "center",
+        },
+        {
+          "backgroundColor": "rgba(216, 35, 42, 0.10)",
+          "height": 28,
+          "width": 28,
+        },
+        undefined,
+      ]
+    }
+  >
+    <Text>
+      🔥
+    </Text>
+  </View>
+  <Text
+    numberOfLines={1}
+    style={
+      {
+        "color": "#0f172a",
+        "fontSize": 20,
+        "fontWeight": "800",
+        "letterSpacing": -0.2,
+        "marginTop": 8,
+      }
+    }
+  >
+    —
+  </Text>
+  <Text
+    numberOfLines={2}
+    style={
+      {
+        "color": "#94a3b8",
+        "fontSize": 11,
+        "fontWeight": "600",
+        "letterSpacing": 0.44,
+        "marginTop": 2,
+        "textTransform": "uppercase",
+      }
+    }
+  >
+    Longest streak in Canada
+  </Text>
+</View>
+`;
+
+exports[`StatTile renders longest trip tile variant (amber warn) 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 16,
+        "borderWidth": 1,
+        "elevation": 1,
+        "paddingHorizontal": 14,
+        "paddingVertical": 12,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "alignItems": "center",
+          "borderRadius": 10,
+          "justifyContent": "center",
+        },
+        {
+          "backgroundColor": "rgba(180, 83, 9, 0.12)",
+          "height": 28,
+          "width": 28,
+        },
+        undefined,
+      ]
+    }
+  >
+    <Text>
+      📅
+    </Text>
+  </View>
+  <Text
+    numberOfLines={1}
+    style={
+      {
+        "color": "#0f172a",
+        "fontSize": 20,
+        "fontWeight": "800",
+        "letterSpacing": -0.2,
+        "marginTop": 8,
+      }
+    }
+  >
+    42d
+  </Text>
+  <Text
+    numberOfLines={2}
+    style={
+      {
+        "color": "#94a3b8",
+        "fontSize": 11,
+        "fontWeight": "600",
+        "letterSpacing": 0.44,
+        "marginTop": 2,
+        "textTransform": "uppercase",
+      }
+    }
+  >
+    Longest single trip
+  </Text>
+</View>
+`;
+
+exports[`StatTile renders streak tile variant (brand red) 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 16,
+        "borderWidth": 1,
+        "elevation": 1,
+        "paddingHorizontal": 14,
+        "paddingVertical": 12,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "alignItems": "center",
+          "borderRadius": 10,
+          "justifyContent": "center",
+        },
+        {
+          "backgroundColor": "rgba(216, 35, 42, 0.10)",
+          "height": 28,
+          "width": 28,
+        },
+        undefined,
+      ]
+    }
+  >
+    <Text>
+      🔥
+    </Text>
+  </View>
+  <Text
+    numberOfLines={1}
+    style={
+      {
+        "color": "#0f172a",
+        "fontSize": 20,
+        "fontWeight": "800",
+        "letterSpacing": -0.2,
+        "marginTop": 8,
+      }
+    }
+  >
+    214d
+  </Text>
+  <Text
+    numberOfLines={2}
+    style={
+      {
+        "color": "#94a3b8",
+        "fontSize": 11,
+        "fontWeight": "600",
+        "letterSpacing": 0.44,
+        "marginTop": 2,
+        "textTransform": "uppercase",
+      }
+    }
+  >
+    Longest streak in Canada
+  </Text>
+</View>
+`;
+
+exports[`StatTile renders trips tile variant (indigo) 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 16,
+        "borderWidth": 1,
+        "elevation": 1,
+        "paddingHorizontal": 14,
+        "paddingVertical": 12,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "alignItems": "center",
+          "borderRadius": 10,
+          "justifyContent": "center",
+        },
+        {
+          "backgroundColor": "rgba(79, 70, 229, 0.12)",
+          "height": 28,
+          "width": 28,
+        },
+        undefined,
+      ]
+    }
+  >
+    <Text>
+      ✈️
+    </Text>
+  </View>
+  <Text
+    numberOfLines={1}
+    style={
+      {
+        "color": "#0f172a",
+        "fontSize": 20,
+        "fontWeight": "800",
+        "letterSpacing": -0.2,
+        "marginTop": 8,
+      }
+    }
+  >
+    14
+  </Text>
+  <Text
+    numberOfLines={2}
+    style={
+      {
+        "color": "#94a3b8",
+        "fontSize": 11,
+        "fontWeight": "600",
+        "letterSpacing": 0.44,
+        "marginTop": 2,
+        "textTransform": "uppercase",
+      }
+    }
+  >
+    Total trips abroad
+  </Text>
+</View>
+`;

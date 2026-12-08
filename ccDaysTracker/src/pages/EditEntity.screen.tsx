@@ -135,6 +135,9 @@ const EditEntityScreen = ({ navigation }: Props) => {
         queryClient.invalidateQueries({ queryKey: ['entityList'] });
         queryClient.invalidateQueries({ queryKey: ['eligibleDays'] });
         queryClient.invalidateQueries({ queryKey: ['calendar'] });
+        queryClient.invalidateQueries({ queryKey: ['insightsPace'] });
+        queryClient.invalidateQueries({ queryKey: ['insightsStats'] });
+        queryClient.invalidateQueries({ queryKey: ['insightsYearly'] });
         navigation.navigate('Home');
     }
     let departureDate: Date;

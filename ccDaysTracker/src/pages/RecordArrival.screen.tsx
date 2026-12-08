@@ -78,6 +78,9 @@ const RecordArrivalScreen = ({ navigation }: Props) => {
             queryKey: ['entityList']
         });
         queryClient.invalidateQueries({ queryKey: ['calendar'] });
+        queryClient.invalidateQueries({ queryKey: ['insightsPace'] });
+        queryClient.invalidateQueries({ queryKey: ['insightsStats'] });
+        queryClient.invalidateQueries({ queryKey: ['insightsYearly'] });
         recordArrivalMutation.reset();
         navigation.navigate('Home');
     }

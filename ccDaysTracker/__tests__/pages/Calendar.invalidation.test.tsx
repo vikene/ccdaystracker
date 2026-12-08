@@ -46,6 +46,9 @@ beforeEach(() => {
     mockQueryClient = new QueryClient();
     mockQueryClient.setQueryData(['calendar', 2025], { year: 2025 });
     mockQueryClient.setQueryData(['calendar', 2026], { year: 2026 });
+    mockQueryClient.setQueryData(['insightsPace'], { avgDaysPerMonth: 20 });
+    mockQueryClient.setQueryData(['insightsStats'], { totalTrips: 1 });
+    mockQueryClient.setQueryData(['insightsYearly'], [{ year: 2026 }]);
     mockQueryClient.setQueryData(['unrelated'], 'unchanged');
     jest.spyOn(Alert, 'alert').mockImplementation(() => {});
 });
@@ -64,7 +67,7 @@ test.each([
     ['Recording a departure', RecordDepartureScreen],
     ['Editing a trip', EditEntityScreen],
     ['Deleting a trip', ViewEntryScreen],
-])('%s invalidates every cached Calendar year', async (_label, Screen) => {
+])('%s invalidates Calendar and Insights caches', async (_label, Screen) => {
     const navigation = { navigate: jest.fn(), setOptions: jest.fn() };
     await ReactTestRenderer.act(() => {
         tree = ReactTestRenderer.create(<Screen navigation={navigation} />);
@@ -74,6 +77,9 @@ test.each([
         .toBe(true);
     expect(mockQueryClient.getQueryState(['calendar', 2026])?.isInvalidated)
         .toBe(true);
+    for (const key of ['insightsPace', 'insightsStats', 'insightsYearly']) {
+        expect(mockQueryClient.getQueryState([key])?.isInvalidated).toBe(true);
+    }
     expect(mockQueryClient.getQueryState(['unrelated'])?.isInvalidated)
         .toBe(false);
 });

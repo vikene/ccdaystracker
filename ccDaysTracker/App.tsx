@@ -1,9 +1,7 @@
 import React from 'react';
-import {
-  useColorScheme,
-} from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import type { NativeStackNavigationOptions } from '@react-navigation/native-stack';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import LoginScreen from './src/pages/Login.screen';
 import RegisterScreen from './src/pages/Register.screen';
@@ -16,12 +14,27 @@ import RecordArrivalScreen from './src/pages/RecordArrival.screen';
 import RecordDepartureScreen from './src/pages/RecordDeparture.screen';
 import EditProfileScreen from './src/pages/EditProfile.screen';
 import { AppThemeProvider } from './src/theme';
+import { colors, typography } from './src/theme/tokens';
 
 const Stack = createNativeStackNavigator();
 
 function App(): React.JSX.Element {
-  const isDarkMode = useColorScheme() === 'dark';
   const queryClient = new QueryClient();
+
+  const stackHeaderStyle: NativeStackNavigationOptions = {
+    headerShown: true,
+    headerStyle: {
+      backgroundColor: colors.bg,
+    },
+    headerTintColor: colors.ink,
+    headerShadowVisible: false,
+    headerBackButtonDisplayMode: 'minimal',
+    headerTitleStyle: {
+      color: colors.ink,
+      fontSize: typography.sizes['3xl'],
+      fontWeight: typography.weights.bold,
+    },
+  };
 
   return (
     <QueryClientProvider client={queryClient}>
@@ -31,13 +44,55 @@ function App(): React.JSX.Element {
             <Stack.Navigator initialRouteName="Home" screenOptions={{ headerShown: false }}>
               <Stack.Screen name="Home" component={HomeScreen} options={{ title: 'Home' }} />
               <Stack.Screen name="Login" component={LoginScreen} options={{ title: 'Canadian Citizenship Days Tracker' }} />
-              <Stack.Screen name="RecordArrival" component={RecordArrivalScreen} options={{ title: 'Add Arrival Record', headerShown: true }} />
-              <Stack.Screen name="RecordDeparture" component={RecordDepartureScreen} options={{ title: 'Add Departure Record', headerShown: true }} />
+              <Stack.Screen
+                name="RecordArrival"
+                component={RecordArrivalScreen}
+                options={{
+                  ...stackHeaderStyle,
+                  title: 'Add Arrival Record',
+                }}
+              />
+              <Stack.Screen
+                name="RecordDeparture"
+                component={RecordDepartureScreen}
+                options={{
+                  ...stackHeaderStyle,
+                  title: 'Add Departure Record',
+                }}
+              />
               <Stack.Screen name="Register" component={RegisterScreen} options={{ title: 'Register' }} />
-              <Stack.Screen name="EditEntity" component={EditEntityScreen} options={{ title: 'Edit Entity', headerShown: true }} />
-              <Stack.Screen name="ViewEntry" component={ViewEntryScreen} options={{ title: 'View Entry', headerShown: true }} />
-              <Stack.Screen name="AllTrips" component={AllTripsScreen} options={{ title: 'Recent trips', headerShown: true }} />
-              <Stack.Screen name="EditProfile" component={EditProfileScreen} options={{ title: 'Edit Profile', headerShown: true }} />
+              <Stack.Screen
+                name="EditEntity"
+                component={EditEntityScreen}
+                options={{
+                  ...stackHeaderStyle,
+                  title: 'Edit Entity',
+                }}
+              />
+              <Stack.Screen
+                name="ViewEntry"
+                component={ViewEntryScreen}
+                options={{
+                  ...stackHeaderStyle,
+                  title: 'View Entry',
+                }}
+              />
+              <Stack.Screen
+                name="AllTrips"
+                component={AllTripsScreen}
+                options={{
+                  ...stackHeaderStyle,
+                  title: 'Recent trips',
+                }}
+              />
+              <Stack.Screen
+                name="EditProfile"
+                component={EditProfileScreen}
+                options={{
+                  ...stackHeaderStyle,
+                  title: 'Edit Profile',
+                }}
+              />
             </Stack.Navigator>
           </NavigationContainer>
         </AppThemeProvider>

@@ -11,7 +11,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import DashboardScreen from './Dashboard.screen';
 import CalendarScreen from './Calendar.screen';
 import InsightsScreen from './Insights.screen';
-import SettingsScreen from './Settings.screen';
+import ProfileScreen from './Profile.screen';
 import { buildTabScreenOptions, NAV_ICON_SIZE } from './tabBarOptions';
 import { useQuery, useQueryClient } from 'react-query';
 import agent from '../../agent';
@@ -28,6 +28,7 @@ export type RootStackParamList = {
     EditEntity: undefined;
     ViewEntry: undefined;
     AllTrips: undefined;
+    EditProfile: undefined;
 };
 
 const Tab = createBottomTabNavigator();
@@ -38,7 +39,7 @@ type Props = {
 const HomeScreen = ({ navigation }: Props) => {
     const queryClient = useQueryClient();
     const insets = useSafeAreaInsets();
-    const [authToken, setAuthToken] = useStorage('authenticationToken', '');
+    const [authToken] = useStorage('authenticationToken', '');
     if (authToken !== '') {
         agent.setToken(authToken);
     }
@@ -147,7 +148,7 @@ const HomeScreen = ({ navigation }: Props) => {
                         }}
                     >
                         {() => (
-                            <SettingsScreen
+                            <ProfileScreen
                                 navigation={navigation}
                                 setHasTokenExpired={setHasTokenExpired}
                             />

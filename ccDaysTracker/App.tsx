@@ -14,6 +14,7 @@ import AllTripsScreen from './src/pages/AllTrips.screen';
 import { QueryClient, QueryClientProvider } from 'react-query';
 import RecordArrivalScreen from './src/pages/RecordArrival.screen';
 import RecordDepartureScreen from './src/pages/RecordDeparture.screen';
+import EditProfileScreen from './src/pages/EditProfile.screen';
 import { AppThemeProvider } from './src/theme';
 
 const Stack = createNativeStackNavigator();
@@ -36,6 +37,7 @@ function App(): React.JSX.Element {
               <Stack.Screen name="EditEntity" component={EditEntityScreen} options={{ title: 'Edit Entity', headerShown: true }} />
               <Stack.Screen name="ViewEntry" component={ViewEntryScreen} options={{ title: 'View Entry', headerShown: true }} />
               <Stack.Screen name="AllTrips" component={AllTripsScreen} options={{ title: 'Recent trips', headerShown: true }} />
+              <Stack.Screen name="EditProfile" component={EditProfileScreen} options={{ title: 'Edit Profile', headerShown: true }} />
             </Stack.Navigator>
           </NavigationContainer>
         </AppThemeProvider>

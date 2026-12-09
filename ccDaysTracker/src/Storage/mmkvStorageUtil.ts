@@ -4,8 +4,10 @@ const storage = createMMKV();
 
 type LiteralUnion<T extends U, U = string> = T | (U & {});
 
+type StorageKey = LiteralUnion<"authenticationToken" | "appearance">;
+
 export const useStorage = (
-    key: LiteralUnion<"authenticationToken">,
+    key: StorageKey,
     defaultValue?: string
 ): [string, (value: string | ((prevValue: string) => string)) => void] => {
     const [value, setValue] = useMMKVString(key, storage);
@@ -23,6 +25,6 @@ export const useStorage = (
     return [resolvedValue, setter];
 };
 
-export const removeStorageItem = (key: LiteralUnion<"authenticationToken">): void => {
+export const removeStorageItem = (key: StorageKey): void => {
     storage.remove(key);
 };

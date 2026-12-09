@@ -1,35 +1,49 @@
-import { Button, Divider, Image, Input, Tab, TabView } from '@rneui/themed';
 import React from 'react';
 import {
     Alert,
     RefreshControl,
     ScrollView,
-    Text,
+    StyleSheet,
     View,
 } from 'react-native';
-import EntityList from './EntityList.component';
-import { useQuery, useQueryClient } from 'react-query';
-import agent from '../../agent';
+import { useQueryClient } from 'react-query';
 import { Dialog } from '@rneui/base';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
-import * as Sentry from "@sentry/react-native";
+import { useEligibleDays } from '@/hooks/useEligibleDays';
+import {
+    BreakdownStatCards,
+    GlobalFab,
+    GreetingHeader,
+    HeroProgressCard,
+    RecentTripsList,
+    StatusPills,
+} from '@/components/dashboard';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 type Props = {
     navigation: any;
     setHasTokenExpired: any;
+    showGlobalFab?: boolean;
 };
-const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
+const DashboardScreen = ({
+    navigation,
+    setHasTokenExpired,
+    showGlobalFab = false,
+}: Props) => {
     const [refreshing, setRefreshing] = React.useState(false);
     const queryClient = useQueryClient();
+    const eligibleDaysQuery = useEligibleDays();
+
     const onRefresh = React.useCallback(() => {
         setRefreshing(true);
         eligibleDaysQuery.refetch()
             .then(() => {
                 setRefreshing(false);
             });
-        queryClient.invalidateQueries(['entityList']);
-    }, []);
-    const eligibleDaysQuery = useQuery('eligibleDays', () => agent.TravelLog.getEligibleDays());
+        queryClient.invalidateQueries({
+            queryKey: ['entityList']
+        });
+    }, [eligibleDaysQuery, queryClient]);
     if (eligibleDaysQuery.isLoading) {
         return (
             <Dialog isVisible={true} onBackdropPress={() => { }}>
@@ -52,157 +66,68 @@ const DashboardScreen = ({ navigation, setHasTokenExpired }: Props) => {
                 setHasTokenExpired();
             }
         }
-        catch (e) {
+        catch {
             Alert.alert('Error, unable to reach server. Try again later.');
         }
     }
     if (eligibleDaysQuery.isSuccess) {
         let data = JSON.parse(JSON.stringify(eligibleDaysQuery.data));
         return (
-            <>
-                <ScrollView
-                    contentInsetAdjustmentBehavior="automatic"
-                    refreshControl={
-                        <RefreshControl
-                            refreshing={refreshing}
-                            onRefresh={onRefresh}
+            <View style={styles.container}>
+                <SafeAreaView style={styles.container}>
+                    <ScrollView
+                        contentInsetAdjustmentBehavior="automatic"
+                        contentContainerStyle={{ flexGrow: 1 }}
+                        refreshControl={
+                            <RefreshControl
+                                refreshing={refreshing}
+                                onRefresh={onRefresh}
+                            />
+                        }
+                    >
+                        <GreetingHeader style={{ marginHorizontal: 16, marginTop: 8 }} />
+                        <HeroProgressCard
+                            style={{ margin: 16 }}
+                            totalCredited={data.TotalCredited}
+                            required={data.Required}
+                            daysRemaining={data.DaysRemaining}
+                            progressPct={data.ProgressPct}
+                            earliestEligibleDate={data.EarliestEligibleDate}
                         />
-                    }
-                >
-                    <View style={{
-                        flex: 1,
-                        justifyContent: 'center',
-                        alignItems: 'center',
-                        backgroundColor: '#7068EE',
-                        height: 200,
-                        flexDirection: 'column',
-                    }}
-                    >
-                        <View
-                            style={{
-                                flex: 0.4,
-                                justifyContent: 'flex-end',
-                            }}
-                        >
-                            <Text style={{
-                                fontSize: 55,
-                                fontWeight: '600',
-                                textAlign: 'center',
-                                color: 'white',
-                            }}>
-                                {1095 - data["EligibleDays"]} <Text style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                }}>
-                                    days
-                                </Text>
-                            </Text>
+                        <View style={{ marginHorizontal: 16, alignItems: 'center' }}>
+                            <StatusPills
+                                inCanadaDays={data.InCanadaDaysCurrentWindow}
+                                currentlyOutsideSince={data.CurrentlyOutsideSince}
+                            />
                         </View>
-                        <View
-                            style={{
-                                flex: 0.3,
-                                justifyContent: 'flex-end',
-                            }}
-                        >
-                            <Text style={{
-                                color: 'white',
-                                fontSize: 20,
-                            }}>
-                                To be eligible for Canadian Citizenship
-                            </Text>
+                        <View style={{ marginHorizontal: 16 }}>
+                            <BreakdownStatCards
+                                prDays={data.PrDays}
+                                required={data.Required}
+                                prePrDaysCredited={data.PrePrDaysCredited ?? 0}
+                            />
                         </View>
-                    </View>
-                    <View style={{
-                        flex: 1,
-                        justifyContent: 'center',
-                        alignItems: 'center',
-                        height: 100,
-                        flexDirection: 'row',
-                    }}>
-                        <View
-                            style={{
-                                backgroundColor: "#F49191",
-                                height: 100,
-                                flex: 0.5,
-                                gap: 20
-                            }}
-                        >
-                            <Text
-                                style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                    marginTop: 10,
-                                }}
-                            >
-                                Non-PR days
-                            </Text>
-                            <Text
-                                style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                }}
-                            >
-                                {data["NonPrDays"]}
-                            </Text>
+                        <View style={{ marginHorizontal: 16 }}>
+                            <RecentTripsList
+                                navigation={navigation}
+                                setHasTokenExpired={setHasTokenExpired}
+                                limit={4}
+                                onPressSeeAll={() => navigation.navigate('AllTrips')}
+                            />
                         </View>
-                        <View
-                            style={{
-                                backgroundColor: "#63D177",
-                                height: 100,
-                                flex: 0.5,
-                                gap: 20
-                            }}
-                        >
-                            <Text
-                                style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                    marginTop: 10,
-                                }}
-                            >
-                                PR days
-                            </Text>
-                            <Text
-                                style={{
-                                    fontSize: 20,
-                                    fontWeight: '600',
-                                    textAlign: 'center',
-                                    color: 'white',
-                                }}
-                            >
-                                {data["PrDays"]}
-                            </Text>
-                        </View>
-                    </View>
-                    <View
-                        style={{
-                            flex: 1,
-                        }}
-                    >
-                        <Text style={{
-                            fontSize: 20,
-                            fontWeight: '600',
-                            marginTop: 20,
-                            marginLeft: 10,
-                        }}
-                        >
-                            Travel logs
-                        </Text>
-                        <EntityList navigation={navigation} setHasTokenExpired={setHasTokenExpired} />
-                    </View>
-                </ScrollView>
-            </>
+                    </ScrollView>
+                    {showGlobalFab ? <GlobalFab navigation={navigation} /> : null}
+                </SafeAreaView>
+            </View>
         );
     }
 
 }
+
+const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+    },
+});
 
 export default DashboardScreen;

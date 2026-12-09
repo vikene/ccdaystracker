@@ -1,0 +1,211 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Pill renders variant=neutral 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "alignSelf": "flex-start",
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 24,
+        "borderWidth": 1,
+        "elevation": 1,
+        "flexDirection": "row",
+        "gap": 14,
+        "paddingHorizontal": 12,
+        "paddingVertical": 8,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "borderRadius": 4,
+          "height": 8,
+          "width": 8,
+        },
+        {
+          "backgroundColor": "#94a3b8",
+        },
+      ]
+    }
+  />
+  <Text
+    style={
+      {
+        "color": "#475569",
+        "fontSize": 16,
+        "fontWeight": "600",
+      }
+    }
+  >
+    In Canada
+  </Text>
+</View>
+`;
+
+exports[`Pill renders variant=success 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "alignSelf": "flex-start",
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 24,
+        "borderWidth": 1,
+        "elevation": 1,
+        "flexDirection": "row",
+        "gap": 14,
+        "paddingHorizontal": 12,
+        "paddingVertical": 8,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "borderRadius": 4,
+          "height": 8,
+          "width": 8,
+        },
+        {
+          "backgroundColor": "#16a34a",
+        },
+      ]
+    }
+  />
+  <Text
+    style={
+      {
+        "color": "#475569",
+        "fontSize": 16,
+        "fontWeight": "600",
+      }
+    }
+  >
+    In Canada
+  </Text>
+</View>
+`;
+
+exports[`Pill renders variant=undefined 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "alignSelf": "flex-start",
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 24,
+        "borderWidth": 1,
+        "elevation": 1,
+        "flexDirection": "row",
+        "gap": 14,
+        "paddingHorizontal": 12,
+        "paddingVertical": 8,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <Text
+    style={
+      {
+        "color": "#475569",
+        "fontSize": 16,
+        "fontWeight": "600",
+      }
+    }
+  >
+    In Canada
+  </Text>
+</View>
+`;
+
+exports[`Pill renders variant=warn 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "alignSelf": "flex-start",
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 24,
+        "borderWidth": 1,
+        "elevation": 1,
+        "flexDirection": "row",
+        "gap": 14,
+        "paddingHorizontal": 12,
+        "paddingVertical": 8,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      undefined,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "borderRadius": 4,
+          "height": 8,
+          "width": 8,
+        },
+        {
+          "backgroundColor": "#b45309",
+        },
+      ]
+    }
+  />
+  <Text
+    style={
+      {
+        "color": "#475569",
+        "fontSize": 16,
+        "fontWeight": "600",
+      }
+    }
+  >
+    In Canada
+  </Text>
+</View>
+`;

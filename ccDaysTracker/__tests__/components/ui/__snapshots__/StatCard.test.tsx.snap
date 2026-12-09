@@ -1,0 +1,204 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`StatCard renders pr variant with progress bar 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 14,
+        "borderWidth": 1,
+        "elevation": 1,
+        "padding": 16,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      [
+        {
+          "borderRadius": 18,
+        },
+        undefined,
+      ],
+    ]
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "700",
+          "letterSpacing": 0.8,
+          "textTransform": "uppercase",
+        }
+      }
+    >
+      PR Days
+    </Text>
+    <View
+      style={
+        [
+          {
+            "alignItems": "center",
+            "borderRadius": 10,
+            "justifyContent": "center",
+          },
+          {
+            "backgroundColor": "rgba(15, 118, 110, 0.10)",
+            "height": 28,
+            "width": 28,
+          },
+          undefined,
+        ]
+      }
+    >
+      <Text>
+        ★
+      </Text>
+    </View>
+  </View>
+  <Text
+    style={
+      {
+        "color": "#0f172a",
+        "fontSize": 24,
+        "fontWeight": "800",
+        "marginTop": 8,
+      }
+    }
+  >
+    730
+  </Text>
+  <Text
+    style={
+      {
+        "color": "#94a3b8",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "marginTop": 2,
+      }
+    }
+  >
+    of 1095 required
+  </Text>
+  <View
+    style={
+      {
+        "backgroundColor": "#eef0f5",
+        "borderRadius": 24,
+        "height": 5,
+        "marginTop": 12,
+        "overflow": "hidden",
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "borderRadius": 24,
+            "height": "100%",
+          },
+          {
+            "backgroundColor": "#0f766e",
+            "width": "58%",
+          },
+        ]
+      }
+    />
+  </View>
+</View>
+`;
+
+exports[`StatCard renders tr variant without progress bar 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 14,
+        "borderWidth": 1,
+        "elevation": 1,
+        "padding": 16,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      [
+        {
+          "borderRadius": 18,
+        },
+        undefined,
+      ],
+    ]
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "700",
+          "letterSpacing": 0.8,
+          "textTransform": "uppercase",
+        }
+      }
+    >
+      Trips
+    </Text>
+  </View>
+  <Text
+    style={
+      {
+        "color": "#0f172a",
+        "fontSize": 24,
+        "fontWeight": "800",
+        "marginTop": 8,
+      }
+    }
+  >
+    4
+  </Text>
+  <Text
+    style={
+      {
+        "color": "#94a3b8",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "marginTop": 2,
+      }
+    }
+  >
+    this year
+  </Text>
+</View>
+`;

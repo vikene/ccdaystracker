@@ -1,0 +1,547 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ProgressRing renders at 0% 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "justifyContent": "center",
+        "position": "relative",
+      },
+      {
+        "height": 200,
+        "width": 200,
+      },
+      undefined,
+    ]
+  }
+>
+  <RNSVGSvgView
+    align="xMidYMid"
+    bbHeight={200}
+    bbWidth={200}
+    focusable={false}
+    height={200}
+    meetOrSlice={0}
+    minX={0}
+    minY={0}
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        },
+        {
+          "flex": 0,
+          "height": 200,
+          "width": 200,
+        },
+      ]
+    }
+    vbHeight={200}
+    vbWidth={200}
+    width={200}
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGDefs>
+        <RNSVGLinearGradient
+          gradient={
+            [
+              0,
+              -2612438,
+              1,
+              -8446691,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="progressRingGradient"
+          x1="0"
+          x2="1"
+          y1="0"
+          y2="1"
+        />
+      </RNSVGDefs>
+      <RNSVGCircle
+        cx={100}
+        cy={100}
+        fill={null}
+        propList={
+          [
+            "fill",
+            "stroke",
+            "strokeWidth",
+          ]
+        }
+        r={90}
+        stroke={
+          {
+            "payload": 4293849333,
+            "type": 0,
+          }
+        }
+        strokeWidth={20}
+      />
+      <RNSVGCircle
+        cx={100}
+        cy={100}
+        fill={null}
+        matrix={
+          [
+            6.123233995736766e-17,
+            -1,
+            1,
+            6.123233995736766e-17,
+            0,
+            200,
+          ]
+        }
+        propList={
+          [
+            "fill",
+            "stroke",
+            "strokeWidth",
+            "strokeDasharray",
+            "strokeDashoffset",
+            "strokeLinecap",
+          ]
+        }
+        r={90}
+        stroke={
+          {
+            "brushRef": "progressRingGradient",
+            "type": 1,
+          }
+        }
+        strokeDasharray={
+          [
+            565.4866776461628,
+            565.4866776461628,
+          ]
+        }
+        strokeDashoffset={565.4866776461628}
+        strokeLinecap={1}
+        strokeWidth={20}
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <View
+    pointerEvents="none"
+    style={
+      {
+        "alignItems": "center",
+        "justifyContent": "center",
+        "position": "absolute",
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 30,
+          "fontWeight": "800",
+          "letterSpacing": -0.6,
+          "lineHeight": 30,
+        }
+      }
+    >
+      0
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "600",
+          "letterSpacing": 0.44,
+          "marginTop": 4,
+          "textTransform": "uppercase",
+        }
+      }
+    >
+      of 
+      1,095
+    </Text>
+  </View>
+</View>
+`;
+
+exports[`ProgressRing renders at 50% 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "justifyContent": "center",
+        "position": "relative",
+      },
+      {
+        "height": 200,
+        "width": 200,
+      },
+      undefined,
+    ]
+  }
+>
+  <RNSVGSvgView
+    align="xMidYMid"
+    bbHeight={200}
+    bbWidth={200}
+    focusable={false}
+    height={200}
+    meetOrSlice={0}
+    minX={0}
+    minY={0}
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        },
+        {
+          "flex": 0,
+          "height": 200,
+          "width": 200,
+        },
+      ]
+    }
+    vbHeight={200}
+    vbWidth={200}
+    width={200}
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGDefs>
+        <RNSVGLinearGradient
+          gradient={
+            [
+              0,
+              -2612438,
+              1,
+              -8446691,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="progressRingGradient"
+          x1="0"
+          x2="1"
+          y1="0"
+          y2="1"
+        />
+      </RNSVGDefs>
+      <RNSVGCircle
+        cx={100}
+        cy={100}
+        fill={null}
+        propList={
+          [
+            "fill",
+            "stroke",
+            "strokeWidth",
+          ]
+        }
+        r={90}
+        stroke={
+          {
+            "payload": 4293849333,
+            "type": 0,
+          }
+        }
+        strokeWidth={20}
+      />
+      <RNSVGCircle
+        cx={100}
+        cy={100}
+        fill={null}
+        matrix={
+          [
+            6.123233995736766e-17,
+            -1,
+            1,
+            6.123233995736766e-17,
+            0,
+            200,
+          ]
+        }
+        propList={
+          [
+            "fill",
+            "stroke",
+            "strokeWidth",
+            "strokeDasharray",
+            "strokeDashoffset",
+            "strokeLinecap",
+          ]
+        }
+        r={90}
+        stroke={
+          {
+            "brushRef": "progressRingGradient",
+            "type": 1,
+          }
+        }
+        strokeDasharray={
+          [
+            565.4866776461628,
+            565.4866776461628,
+          ]
+        }
+        strokeDashoffset={282.7433388230814}
+        strokeLinecap={1}
+        strokeWidth={20}
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <View
+    pointerEvents="none"
+    style={
+      {
+        "alignItems": "center",
+        "justifyContent": "center",
+        "position": "absolute",
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 30,
+          "fontWeight": "800",
+          "letterSpacing": -0.6,
+          "lineHeight": 30,
+        }
+      }
+    >
+      547.5
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "600",
+          "letterSpacing": 0.44,
+          "marginTop": 4,
+          "textTransform": "uppercase",
+        }
+      }
+    >
+      of 
+      1,095
+    </Text>
+  </View>
+</View>
+`;
+
+exports[`ProgressRing renders at 100% 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "justifyContent": "center",
+        "position": "relative",
+      },
+      {
+        "height": 200,
+        "width": 200,
+      },
+      undefined,
+    ]
+  }
+>
+  <RNSVGSvgView
+    align="xMidYMid"
+    bbHeight={200}
+    bbWidth={200}
+    focusable={false}
+    height={200}
+    meetOrSlice={0}
+    minX={0}
+    minY={0}
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        },
+        {
+          "flex": 0,
+          "height": 200,
+          "width": 200,
+        },
+      ]
+    }
+    vbHeight={200}
+    vbWidth={200}
+    width={200}
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGDefs>
+        <RNSVGLinearGradient
+          gradient={
+            [
+              0,
+              -2612438,
+              1,
+              -8446691,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="progressRingGradient"
+          x1="0"
+          x2="1"
+          y1="0"
+          y2="1"
+        />
+      </RNSVGDefs>
+      <RNSVGCircle
+        cx={100}
+        cy={100}
+        fill={null}
+        propList={
+          [
+            "fill",
+            "stroke",
+            "strokeWidth",
+          ]
+        }
+        r={90}
+        stroke={
+          {
+            "payload": 4293849333,
+            "type": 0,
+          }
+        }
+        strokeWidth={20}
+      />
+      <RNSVGCircle
+        cx={100}
+        cy={100}
+        fill={null}
+        matrix={
+          [
+            6.123233995736766e-17,
+            -1,
+            1,
+            6.123233995736766e-17,
+            0,
+            200,
+          ]
+        }
+        propList={
+          [
+            "fill",
+            "stroke",
+            "strokeWidth",
+            "strokeDasharray",
+            "strokeDashoffset",
+            "strokeLinecap",
+          ]
+        }
+        r={90}
+        stroke={
+          {
+            "brushRef": "progressRingGradient",
+            "type": 1,
+          }
+        }
+        strokeDasharray={
+          [
+            565.4866776461628,
+            565.4866776461628,
+          ]
+        }
+        strokeDashoffset={null}
+        strokeLinecap={1}
+        strokeWidth={20}
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <View
+    pointerEvents="none"
+    style={
+      {
+        "alignItems": "center",
+        "justifyContent": "center",
+        "position": "absolute",
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 30,
+          "fontWeight": "800",
+          "letterSpacing": -0.6,
+          "lineHeight": 30,
+        }
+      }
+    >
+      1,095
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "600",
+          "letterSpacing": 0.44,
+          "marginTop": 4,
+          "textTransform": "uppercase",
+        }
+      }
+    >
+      of 
+      1,095
+    </Text>
+  </View>
+</View>
+`;

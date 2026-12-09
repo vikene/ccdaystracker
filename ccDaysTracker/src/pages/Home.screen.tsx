@@ -1,34 +1,56 @@
-import { Dialog, SpeedDial, Tab, TabView } from '@rneui/themed';
-import React, { useEffect, useState } from 'react';
+import { Dialog } from '@rneui/themed';
+import React from 'react';
 import {
-    Alert, StatusBar,
+    Alert,
+    View,
 } from 'react-native';
+import Ionicons from 'react-native-vector-icons/Ionicons';
+import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import DashboardScreen from './Dashboard.screen';
-import SettingsScreen from './Settings.screen';
+import CalendarScreen from './Calendar.screen';
+import InsightsScreen from './Insights.screen';
+import ProfileScreen from './Profile.screen';
+import { buildTabScreenOptions, NAV_ICON_SIZE } from './tabBarOptions';
 import { useQuery, useQueryClient } from 'react-query';
 import agent from '../../agent';
-import { MMKVLoader, useMMKVStorage } from 'react-native-mmkv-storage';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
+import { useStorage, removeStorageItem } from '../Storage/mmkvStorageUtil';
 
-const storage = new MMKVLoader().initialize();
+/** Root stack routes hosted by `App.tsx`. */
+export type RootStackParamList = {
+    Home: undefined;
+    Login: undefined;
+    Register: undefined;
+    RecordArrival: undefined;
+    RecordDeparture: undefined;
+    EditEntity: undefined;
+    ViewEntry: undefined;
+    AllTrips: undefined;
+    EditProfile: undefined;
+};
+
+const Tab = createBottomTabNavigator();
+
 type Props = {
-    navigation: any;
+    navigation: NativeStackNavigationProp<RootStackParamList, 'Home'>;
 };
 const HomeScreen = ({ navigation }: Props) => {
     const queryClient = useQueryClient();
-    const [authToken, setAuthToken] = useMMKVStorage('authenticationToken', storage, '');
+    const insets = useSafeAreaInsets();
+    const [authToken] = useStorage('authenticationToken', '');
     if (authToken !== '') {
-        agent.setToken(authToken!);
+        agent.setToken(authToken);
     }
-    const [index, setIndex] = React.useState(0);
-    const [speedDialOpen, setSpeedDialOpen] = React.useState(false);
     const { isLoading, isError, error, isSuccess } = useQuery('authenticationState', () => {
         return agent.Authentication.current();
     });
 
     const setHasTokenExpired = () => {
         console.log("Token has expired!");
-        storage.removeItem('authenticationToken');
+        agent.removeToken();
+        removeStorageItem('authenticationToken');
         navigation.navigate("Login");
     }
 
@@ -39,95 +61,101 @@ const HomeScreen = ({ navigation }: Props) => {
         </Dialog>
     );
     if (isError) {
-        if (error instanceof Error) {
-            try {
-                let message = JSON.parse(JSON.stringify(error));
-                let messageBody = message.response.body;
-                if (messageBody.appStatusCode === ERROR_CODES.UnauthorizedException) {
-                    navigation.navigate('Login');
-                }
-                if (messageBody.appStatusCode === ERROR_CODES.TokenExpiredException) {
-                    Alert.alert("Error, token expired. Please log in again.");
-                    storage.removeItem('authenticationToken');
-                    agent.removeToken();
-                    navigation.navigate('Login');
-                }
-                if (messageBody.appStatusCode === ERROR_CODES.JsonWebTokenException
-                    || messageBody.appStatusCode === ERROR_CODES.NotBeforeException) {
-                    Alert.alert("Error, token invalid. Please log in again.");
-                    storage.removeItem('authenticationToken');
-                    agent.removeToken();
-                    navigation.navigate('Login');
-                }
-            }
-            catch (e) {
-                Alert.alert('Error, unable to reach server. Will retry in 5 seconds.');
-                setTimeout(() => {
-                    queryClient.invalidateQueries('authenticationState');
-                }, 5000);
-            }
+        console.log(error);
+        const err = error as any;
+        const response = err?.response;
+        const messageBody = response?.body;
 
+        if (!response) {
+            // No response at all means a genuine network/connection failure.
+            console.log('Authentication request failed without a response:', err?.message ?? err);
+            Alert.alert('Error, unable to reach server. Will retry in 5 seconds.');
+            setTimeout(() => {
+                queryClient.invalidateQueries({
+                    queryKey: ['authenticationState']
+                });
+            }, 5000);
+        } else {
+            const status = err?.status ?? response?.status;
+            if (status === 401) {
+                Alert.alert("Error, unauthorized!!");
+            }
+            if (messageBody?.appStatusCode === ERROR_CODES.UnauthorizedException) {
+                setHasTokenExpired();
+            }
+            if (messageBody?.appStatusCode === ERROR_CODES.TokenExpiredException) {
+                Alert.alert("Error, token expired. Please log in again.");
+                setHasTokenExpired();
+            }
+            if (messageBody?.appStatusCode === ERROR_CODES.JsonWebTokenException
+                || messageBody?.appStatusCode === ERROR_CODES.NotBeforeException) {
+                Alert.alert("Error, token invalid. Please log in again.");
+                setHasTokenExpired();
+            }
         }
     }
     if (isSuccess) {
         return (
-            <>
-                <TabView value={index} onChange={setIndex} animationType="spring">
-                    <TabView.Item style={{ width: '100%' }}>
-                        <DashboardScreen navigation={navigation} setHasTokenExpired={setHasTokenExpired} />
-                    </TabView.Item>
-                    <TabView.Item style={{ width: '100%' }}>
-                        <SettingsScreen navigation={navigation} setHasTokenExpired={setHasTokenExpired} />
-                    </TabView.Item>
-                </TabView>
-                <SpeedDial
-                    isOpen={speedDialOpen}
-                    onOpen={() => setSpeedDialOpen(!speedDialOpen)}
-                    onClose={() => setSpeedDialOpen(!speedDialOpen)}
-                    openIcon={{ name: 'close', color: '#fff' }}
-                    icon={{ name: 'add', color: 'white' }}
-                    placement="right"
-                    style={{
-                        marginBottom: 60,
-                    }}
+            <View style={{ flex: 1 }}>
+                <Tab.Navigator
+                    screenOptions={buildTabScreenOptions(insets.bottom)}
                 >
-                    <SpeedDial.Action
-                        icon={{ name: 'flight', color: 'white' }}
-                        title="Record Arrival"
-                        onPress={() => {
-                            setSpeedDialOpen(!speedDialOpen);
-                            navigation.navigate('RecordArrival');
+                    <Tab.Screen
+                        name="HomeTab"
+                        options={{
+                            tabBarLabel: 'Home',
+                            tabBarIcon: ({ color }: { color: string }) => (
+                                <Ionicons name="home-outline" color={color} size={NAV_ICON_SIZE} />
+                            ),
+                        }}
+                    >
+                        {() => (
+                            <DashboardScreen
+                                navigation={navigation}
+                                setHasTokenExpired={setHasTokenExpired}
+                                showGlobalFab={true}
+                            />
+                        )}
+                    </Tab.Screen>
+                    <Tab.Screen
+                        name="CalendarTab"
+                        options={{
+                            tabBarLabel: 'Calendar',
+                            tabBarIcon: ({ color }: { color: string }) => (
+                                <Ionicons name="calendar-outline" color={color} size={NAV_ICON_SIZE} />
+                            ),
+                        }}
+                    >
+                        {() => <CalendarScreen navigation={navigation} />}
+                    </Tab.Screen>
+                    <Tab.Screen
+                        name="InsightsTab"
+                        component={InsightsScreen}
+                        options={{
+                            tabBarLabel: 'Insights',
+                            tabBarIcon: ({ color }: { color: string }) => (
+                                <Ionicons name="trending-up-outline" color={color} size={NAV_ICON_SIZE} />
+                            ),
                         }}
                     />
-                    <SpeedDial.Action
-                        title="Record Departure"
-                        icon={{ name: 'rotate-right', color: 'white' }}
-                        onPress={() => {
-                            setSpeedDialOpen(!speedDialOpen);
-                            navigation.navigate('RecordDeparture')
-                        }} />
-                </SpeedDial>
-                <Tab
-                    value={index}
-                    onChange={(e) => setIndex(e)}
-                    indicatorStyle={{
-                        backgroundColor: 'white',
-                        height: 3,
-                    }}
-                    variant="primary"
-                >
-                    <Tab.Item
-                        title="Home"
-                        titleStyle={{ fontSize: 12 }}
-                        icon={{ name: 'home', type: 'ionicon', color: 'white' }}
-                    />
-                    <Tab.Item
-                        title="Settings"
-                        titleStyle={{ fontSize: 12 }}
-                        icon={{ name: 'settings', type: 'ionicon', color: 'white' }}
-                    />
-                </Tab>
-            </>
+                    <Tab.Screen
+                        name="ProfileTab"
+                        options={{
+                            tabBarLabel: 'Profile',
+                            tabBarIcon: ({ color }: { color: string }) => (
+                                <Ionicons name="person-outline" color={color} size={NAV_ICON_SIZE} />
+                            ),
+                        }}
+                    >
+                        {() => (
+                            <ProfileScreen
+                                navigation={navigation}
+                                setHasTokenExpired={setHasTokenExpired}
+                            />
+                        )}
+                    </Tab.Screen>
+                </Tab.Navigator>
+            </View>
         );
     }
 }

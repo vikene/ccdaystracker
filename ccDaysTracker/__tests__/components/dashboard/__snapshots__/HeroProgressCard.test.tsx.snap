@@ -1,0 +1,811 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HeroProgressCard renders complete state 1`] = `
+<View
+  style={
+    [
+      {
+        "borderColor": "#e6e8ef",
+        "borderRadius": 24,
+        "borderWidth": 1,
+        "overflow": "hidden",
+        "paddingBottom": 18,
+        "paddingHorizontal": 20,
+        "paddingTop": 22,
+      },
+      undefined,
+    ]
+  }
+>
+  <RNSVGSvgView
+    focusable={false}
+    pointerEvents="none"
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        },
+      ]
+    }
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGDefs>
+        <RNSVGLinearGradient
+          gradient={
+            [
+              0,
+              -1,
+              1,
+              -328705,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="heroBg"
+          x1="0"
+          x2="0.5"
+          y1="0"
+          y2="1"
+        />
+        <RNSVGRadialGradient
+          cx="50%"
+          cy="50%"
+          fx="50%"
+          fy="50%"
+          gradient={
+            [
+              0,
+              349709098,
+              0.6,
+              14164778,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="heroGlow"
+          rx="50%"
+          ry="50%"
+        />
+      </RNSVGDefs>
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "heroBg",
+            "type": 1,
+          }
+        }
+        height="100%"
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width="100%"
+        x="0"
+        y="0"
+      />
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "heroGlow",
+            "type": 1,
+          }
+        }
+        height={180}
+        matrix={
+          [
+            1,
+            0,
+            -0,
+            1,
+            -130,
+            0,
+          ]
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width={180}
+        x="100%"
+        y={-50}
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 18,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "alignItems": "center",
+            "justifyContent": "center",
+            "position": "relative",
+          },
+          {
+            "height": 200,
+            "width": 200,
+          },
+          undefined,
+        ]
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={200}
+        bbWidth={200}
+        focusable={false}
+        height={200}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "flex": 0,
+              "height": 200,
+              "width": 200,
+            },
+          ]
+        }
+        vbHeight={200}
+        vbWidth={200}
+        width={200}
+      >
+        <RNSVGGroup
+          fill={
+            {
+              "payload": 4278190080,
+              "type": 0,
+            }
+          }
+        >
+          <RNSVGDefs>
+            <RNSVGLinearGradient
+              gradient={
+                [
+                  0,
+                  -2612438,
+                  1,
+                  -8446691,
+                ]
+              }
+              gradientTransform={null}
+              gradientUnits={0}
+              name="progressRingGradient"
+              x1="0"
+              x2="1"
+              y1="0"
+              y2="1"
+            />
+          </RNSVGDefs>
+          <RNSVGCircle
+            cx={100}
+            cy={100}
+            fill={null}
+            propList={
+              [
+                "fill",
+                "stroke",
+                "strokeWidth",
+              ]
+            }
+            r={90}
+            stroke={
+              {
+                "payload": 4293849333,
+                "type": 0,
+              }
+            }
+            strokeWidth={20}
+          />
+          <RNSVGCircle
+            cx={100}
+            cy={100}
+            fill={null}
+            matrix={
+              [
+                6.123233995736766e-17,
+                -1,
+                1,
+                6.123233995736766e-17,
+                0,
+                200,
+              ]
+            }
+            propList={
+              [
+                "fill",
+                "stroke",
+                "strokeWidth",
+                "strokeDasharray",
+                "strokeDashoffset",
+                "strokeLinecap",
+              ]
+            }
+            r={90}
+            stroke={
+              {
+                "brushRef": "progressRingGradient",
+                "type": 1,
+              }
+            }
+            strokeDasharray={
+              [
+                565.4866776461628,
+                565.4866776461628,
+              ]
+            }
+            strokeDashoffset={null}
+            strokeLinecap={1}
+            strokeWidth={20}
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <View
+        pointerEvents="none"
+        style={
+          {
+            "alignItems": "center",
+            "justifyContent": "center",
+            "position": "absolute",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#0f172a",
+              "fontSize": 30,
+              "fontWeight": "800",
+              "letterSpacing": -0.6,
+              "lineHeight": 30,
+            }
+          }
+        >
+          1,095
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#94a3b8",
+              "fontSize": 11,
+              "fontWeight": "600",
+              "letterSpacing": 0.44,
+              "marginTop": 4,
+              "textTransform": "uppercase",
+            }
+          }
+        >
+          of 
+          1,095
+        </Text>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "flex": 1,
+          "paddingLeft": 10,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 15,
+            "fontWeight": "700",
+            "letterSpacing": 0.88,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Days remaining
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 20,
+            "fontWeight": "700",
+            "marginBottom": 12,
+            "marginTop": 4,
+          }
+        }
+      >
+        0
+         
+        <Text
+          style={
+            {
+              "color": "#475569",
+              "fontSize": 12,
+              "fontWeight": "500",
+            }
+          }
+        >
+          days
+        </Text>
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 15,
+            "fontWeight": "700",
+            "letterSpacing": 0.88,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Progress
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 20,
+            "fontWeight": "700",
+            "marginBottom": 12,
+            "marginTop": 4,
+          }
+        }
+      >
+        100
+        % 
+        <Text
+          style={
+            {
+              "color": "#475569",
+              "fontSize": 12,
+              "fontWeight": "500",
+            }
+          }
+        >
+          complete
+        </Text>
+      </Text>
+    </View>
+  </View>
+</View>
+`;
+
+exports[`HeroProgressCard renders mid-progress state 1`] = `
+<View
+  style={
+    [
+      {
+        "borderColor": "#e6e8ef",
+        "borderRadius": 24,
+        "borderWidth": 1,
+        "overflow": "hidden",
+        "paddingBottom": 18,
+        "paddingHorizontal": 20,
+        "paddingTop": 22,
+      },
+      undefined,
+    ]
+  }
+>
+  <RNSVGSvgView
+    focusable={false}
+    pointerEvents="none"
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        },
+      ]
+    }
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGDefs>
+        <RNSVGLinearGradient
+          gradient={
+            [
+              0,
+              -1,
+              1,
+              -328705,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="heroBg"
+          x1="0"
+          x2="0.5"
+          y1="0"
+          y2="1"
+        />
+        <RNSVGRadialGradient
+          cx="50%"
+          cy="50%"
+          fx="50%"
+          fy="50%"
+          gradient={
+            [
+              0,
+              349709098,
+              0.6,
+              14164778,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="heroGlow"
+          rx="50%"
+          ry="50%"
+        />
+      </RNSVGDefs>
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "heroBg",
+            "type": 1,
+          }
+        }
+        height="100%"
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width="100%"
+        x="0"
+        y="0"
+      />
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "heroGlow",
+            "type": 1,
+          }
+        }
+        height={180}
+        matrix={
+          [
+            1,
+            0,
+            -0,
+            1,
+            -130,
+            0,
+          ]
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width={180}
+        x="100%"
+        y={-50}
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 18,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "alignItems": "center",
+            "justifyContent": "center",
+            "position": "relative",
+          },
+          {
+            "height": 200,
+            "width": 200,
+          },
+          undefined,
+        ]
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={200}
+        bbWidth={200}
+        focusable={false}
+        height={200}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "flex": 0,
+              "height": 200,
+              "width": 200,
+            },
+          ]
+        }
+        vbHeight={200}
+        vbWidth={200}
+        width={200}
+      >
+        <RNSVGGroup
+          fill={
+            {
+              "payload": 4278190080,
+              "type": 0,
+            }
+          }
+        >
+          <RNSVGDefs>
+            <RNSVGLinearGradient
+              gradient={
+                [
+                  0,
+                  -2612438,
+                  1,
+                  -8446691,
+                ]
+              }
+              gradientTransform={null}
+              gradientUnits={0}
+              name="progressRingGradient"
+              x1="0"
+              x2="1"
+              y1="0"
+              y2="1"
+            />
+          </RNSVGDefs>
+          <RNSVGCircle
+            cx={100}
+            cy={100}
+            fill={null}
+            propList={
+              [
+                "fill",
+                "stroke",
+                "strokeWidth",
+              ]
+            }
+            r={90}
+            stroke={
+              {
+                "payload": 4293849333,
+                "type": 0,
+              }
+            }
+            strokeWidth={20}
+          />
+          <RNSVGCircle
+            cx={100}
+            cy={100}
+            fill={null}
+            matrix={
+              [
+                6.123233995736766e-17,
+                -1,
+                1,
+                6.123233995736766e-17,
+                0,
+                200,
+              ]
+            }
+            propList={
+              [
+                "fill",
+                "stroke",
+                "strokeWidth",
+                "strokeDasharray",
+                "strokeDashoffset",
+                "strokeLinecap",
+              ]
+            }
+            r={90}
+            stroke={
+              {
+                "brushRef": "progressRingGradient",
+                "type": 1,
+              }
+            }
+            strokeDasharray={
+              [
+                565.4866776461628,
+                565.4866776461628,
+              ]
+            }
+            strokeDashoffset={137.11115334708327}
+            strokeLinecap={1}
+            strokeWidth={20}
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <View
+        pointerEvents="none"
+        style={
+          {
+            "alignItems": "center",
+            "justifyContent": "center",
+            "position": "absolute",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#0f172a",
+              "fontSize": 30,
+              "fontWeight": "800",
+              "letterSpacing": -0.6,
+              "lineHeight": 30,
+            }
+          }
+        >
+          829.5
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#94a3b8",
+              "fontSize": 11,
+              "fontWeight": "600",
+              "letterSpacing": 0.44,
+              "marginTop": 4,
+              "textTransform": "uppercase",
+            }
+          }
+        >
+          of 
+          1,095
+        </Text>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "flex": 1,
+          "paddingLeft": 10,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 15,
+            "fontWeight": "700",
+            "letterSpacing": 0.88,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Days remaining
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 20,
+            "fontWeight": "700",
+            "marginBottom": 12,
+            "marginTop": 4,
+          }
+        }
+      >
+        265.5
+         
+        <Text
+          style={
+            {
+              "color": "#475569",
+              "fontSize": 12,
+              "fontWeight": "500",
+            }
+          }
+        >
+          days
+        </Text>
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 15,
+            "fontWeight": "700",
+            "letterSpacing": 0.88,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Progress
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 20,
+            "fontWeight": "700",
+            "marginBottom": 12,
+            "marginTop": 4,
+          }
+        }
+      >
+        76
+        % 
+        <Text
+          style={
+            {
+              "color": "#475569",
+              "fontSize": 12,
+              "fontWeight": "500",
+            }
+          }
+        >
+          complete
+        </Text>
+      </Text>
+    </View>
+  </View>
+</View>
+`;

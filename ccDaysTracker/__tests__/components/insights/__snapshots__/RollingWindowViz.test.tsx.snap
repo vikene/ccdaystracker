@@ -1,0 +1,905 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`RollingWindowViz degrades gracefully when prGrantedOn is null 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 14,
+        "borderWidth": 1,
+        "elevation": 1,
+        "padding": 16,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      [
+        {
+          "borderRadius": 20,
+          "padding": 16,
+        },
+        undefined,
+      ],
+    ]
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+        "marginBottom": 12,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 14,
+          "fontWeight": "700",
+        }
+      }
+    >
+      5-year rolling window
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "600",
+        }
+      }
+    >
+      today
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "height": 56,
+        "marginBottom": 4,
+        "marginTop": 4,
+        "position": "relative",
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 999,
+          "height": 6,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 26,
+        }
+      }
+    />
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "rgba(216, 35, 42, 0.15)",
+            "borderColor": "#d8232a",
+            "borderRadius": 999,
+            "borderWidth": 1.5,
+            "height": 14,
+            "position": "absolute",
+            "top": 22,
+          },
+          {
+            "left": "18%",
+            "width": "62%",
+          },
+        ]
+      }
+    />
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#4f46e5",
+            "height": 40,
+            "position": "absolute",
+            "top": 8,
+            "transform": [
+              {
+                "translateX": -1,
+              },
+            ],
+            "width": 2,
+          },
+          {
+            "left": "80%",
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "backgroundColor": "#4f46e5",
+            "borderColor": "#ffffff",
+            "borderRadius": 5,
+            "borderWidth": 2,
+            "height": 10,
+            "left": -4,
+            "position": "absolute",
+            "top": -4,
+            "width": 10,
+          }
+        }
+      />
+    </View>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "18%",
+          },
+        ]
+      }
+    >
+      2021
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "55%",
+          },
+        ]
+      }
+    >
+      2024
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "80%",
+          },
+        ]
+      }
+    >
+      Today
+    </Text>
+  </View>
+  <Text
+    style={
+      {
+        "color": "#475569",
+        "fontSize": 11,
+        "lineHeight": 16,
+        "marginTop": 8,
+      }
+    }
+  >
+    Only days inside the red window count. Older days drop off the back as time moves forward.
+  </Text>
+</View>
+`;
+
+exports[`RollingWindowViz renders scenario 1: 1-year old PR 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 14,
+        "borderWidth": 1,
+        "elevation": 1,
+        "padding": 16,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      [
+        {
+          "borderRadius": 20,
+          "padding": 16,
+        },
+        undefined,
+      ],
+    ]
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+        "marginBottom": 12,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 14,
+          "fontWeight": "700",
+        }
+      }
+    >
+      5-year rolling window
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "600",
+        }
+      }
+    >
+      today
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "height": 56,
+        "marginBottom": 4,
+        "marginTop": 4,
+        "position": "relative",
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 999,
+          "height": 6,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 26,
+        }
+      }
+    />
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "rgba(216, 35, 42, 0.15)",
+            "borderColor": "#d8232a",
+            "borderRadius": 999,
+            "borderWidth": 1.5,
+            "height": 14,
+            "position": "absolute",
+            "top": 22,
+          },
+          {
+            "left": "18%",
+            "width": "62%",
+          },
+        ]
+      }
+    />
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#4f46e5",
+            "height": 40,
+            "position": "absolute",
+            "top": 8,
+            "transform": [
+              {
+                "translateX": -1,
+              },
+            ],
+            "width": 2,
+          },
+          {
+            "left": "80%",
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "backgroundColor": "#4f46e5",
+            "borderColor": "#ffffff",
+            "borderRadius": 5,
+            "borderWidth": 2,
+            "height": 10,
+            "left": -4,
+            "position": "absolute",
+            "top": -4,
+            "width": 10,
+          }
+        }
+      />
+    </View>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "18%",
+          },
+        ]
+      }
+    >
+      2021
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "68%",
+          },
+        ]
+      }
+    >
+      2025
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "80%",
+          },
+        ]
+      }
+    >
+      Today
+    </Text>
+  </View>
+  <Text
+    style={
+      {
+        "color": "#475569",
+        "fontSize": 11,
+        "lineHeight": 16,
+        "marginTop": 8,
+      }
+    }
+  >
+    Only days inside the red window count. Older days drop off the back as time moves forward.
+  </Text>
+</View>
+`;
+
+exports[`RollingWindowViz renders scenario 2: 4-year old PR 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 14,
+        "borderWidth": 1,
+        "elevation": 1,
+        "padding": 16,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      [
+        {
+          "borderRadius": 20,
+          "padding": 16,
+        },
+        undefined,
+      ],
+    ]
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+        "marginBottom": 12,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 14,
+          "fontWeight": "700",
+        }
+      }
+    >
+      5-year rolling window
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "600",
+        }
+      }
+    >
+      today
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "height": 56,
+        "marginBottom": 4,
+        "marginTop": 4,
+        "position": "relative",
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 999,
+          "height": 6,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 26,
+        }
+      }
+    />
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "rgba(216, 35, 42, 0.15)",
+            "borderColor": "#d8232a",
+            "borderRadius": 999,
+            "borderWidth": 1.5,
+            "height": 14,
+            "position": "absolute",
+            "top": 22,
+          },
+          {
+            "left": "18%",
+            "width": "62%",
+          },
+        ]
+      }
+    />
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#4f46e5",
+            "height": 40,
+            "position": "absolute",
+            "top": 8,
+            "transform": [
+              {
+                "translateX": -1,
+              },
+            ],
+            "width": 2,
+          },
+          {
+            "left": "80%",
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "backgroundColor": "#4f46e5",
+            "borderColor": "#ffffff",
+            "borderRadius": 5,
+            "borderWidth": 2,
+            "height": 10,
+            "left": -4,
+            "position": "absolute",
+            "top": -4,
+            "width": 10,
+          }
+        }
+      />
+    </View>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "18%",
+          },
+        ]
+      }
+    >
+      2021
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "30%",
+          },
+        ]
+      }
+    >
+      2022
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "80%",
+          },
+        ]
+      }
+    >
+      Today
+    </Text>
+  </View>
+  <Text
+    style={
+      {
+        "color": "#475569",
+        "fontSize": 11,
+        "lineHeight": 16,
+        "marginTop": 8,
+      }
+    }
+  >
+    Only days inside the red window count. Older days drop off the back as time moves forward.
+  </Text>
+</View>
+`;
+
+exports[`RollingWindowViz renders scenario 3: 6-year old PR 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 14,
+        "borderWidth": 1,
+        "elevation": 1,
+        "padding": 16,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      [
+        {
+          "borderRadius": 20,
+          "padding": 16,
+        },
+        undefined,
+      ],
+    ]
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+        "marginBottom": 12,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 14,
+          "fontWeight": "700",
+        }
+      }
+    >
+      5-year rolling window
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "600",
+        }
+      }
+    >
+      today
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "height": 56,
+        "marginBottom": 4,
+        "marginTop": 4,
+        "position": "relative",
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 999,
+          "height": 6,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 26,
+        }
+      }
+    />
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "rgba(216, 35, 42, 0.15)",
+            "borderColor": "#d8232a",
+            "borderRadius": 999,
+            "borderWidth": 1.5,
+            "height": 14,
+            "position": "absolute",
+            "top": 22,
+          },
+          {
+            "left": "18%",
+            "width": "62%",
+          },
+        ]
+      }
+    />
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#4f46e5",
+            "height": 40,
+            "position": "absolute",
+            "top": 8,
+            "transform": [
+              {
+                "translateX": -1,
+              },
+            ],
+            "width": 2,
+          },
+          {
+            "left": "80%",
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "backgroundColor": "#4f46e5",
+            "borderColor": "#ffffff",
+            "borderRadius": 5,
+            "borderWidth": 2,
+            "height": 10,
+            "left": -4,
+            "position": "absolute",
+            "top": -4,
+            "width": 10,
+          }
+        }
+      />
+    </View>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "18%",
+          },
+        ]
+      }
+    >
+      2021
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "55%",
+          },
+        ]
+      }
+    >
+      2024
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "bottom": 0,
+            "color": "#94a3b8",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "position": "absolute",
+            "transform": [
+              {
+                "translateX": -12,
+              },
+            ],
+          },
+          {
+            "left": "80%",
+          },
+        ]
+      }
+    >
+      Today
+    </Text>
+  </View>
+  <Text
+    style={
+      {
+        "color": "#475569",
+        "fontSize": 11,
+        "lineHeight": 16,
+        "marginTop": 8,
+      }
+    }
+  >
+    Only days inside the red window count. Older days drop off the back as time moves forward.
+  </Text>
+</View>
+`;

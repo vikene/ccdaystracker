@@ -1,0 +1,109 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Badge renders variant=open 1`] = `
+<View
+  style={
+    [
+      {
+        "alignSelf": "flex-start",
+        "borderRadius": 24,
+        "paddingHorizontal": 8,
+        "paddingVertical": 2,
+      },
+      {
+        "backgroundColor": "rgba(79, 70, 229, 0.12)",
+      },
+      undefined,
+    ]
+  }
+>
+  <Text
+    style={
+      [
+        {
+          "fontSize": 11,
+          "fontWeight": "700",
+          "letterSpacing": 0.4,
+        },
+        {
+          "color": "#4f46e5",
+        },
+      ]
+    }
+  >
+    OPEN
+  </Text>
+</View>
+`;
+
+exports[`Badge renders variant=pr 1`] = `
+<View
+  style={
+    [
+      {
+        "alignSelf": "flex-start",
+        "borderRadius": 24,
+        "paddingHorizontal": 8,
+        "paddingVertical": 2,
+      },
+      {
+        "backgroundColor": "rgba(15, 118, 110, 0.10)",
+      },
+      undefined,
+    ]
+  }
+>
+  <Text
+    style={
+      [
+        {
+          "fontSize": 11,
+          "fontWeight": "700",
+          "letterSpacing": 0.4,
+        },
+        {
+          "color": "#0f766e",
+        },
+      ]
+    }
+  >
+    PR
+  </Text>
+</View>
+`;
+
+exports[`Badge renders variant=tr 1`] = `
+<View
+  style={
+    [
+      {
+        "alignSelf": "flex-start",
+        "borderRadius": 24,
+        "paddingHorizontal": 8,
+        "paddingVertical": 2,
+      },
+      {
+        "backgroundColor": "rgba(180, 83, 9, 0.12)",
+      },
+      undefined,
+    ]
+  }
+>
+  <Text
+    style={
+      [
+        {
+          "fontSize": 11,
+          "fontWeight": "700",
+          "letterSpacing": 0.4,
+        },
+        {
+          "color": "#b45309",
+        },
+      ]
+    }
+  >
+    TR
+  </Text>
+</View>
+`;

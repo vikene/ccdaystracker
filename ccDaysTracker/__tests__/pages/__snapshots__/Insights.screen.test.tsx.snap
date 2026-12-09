@@ -1,0 +1,5085 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InsightsScreen renders error message when pace query fails 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#f3f4f8",
+      "flex": 1,
+    }
+  }
+>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "paddingBottom": 22,
+          "paddingHorizontal": 18,
+          "paddingTop": 4,
+        },
+        {
+          "gap": 16,
+        },
+      ]
+    }
+    keyboardShouldPersistTaps="handled"
+    showsVerticalScrollIndicator={false}
+    style={
+      {
+        "flex": 1,
+      }
+    }
+  >
+    <View>
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "paddingBottom": 14,
+              "paddingHorizontal": 4,
+              "paddingTop": 6,
+            },
+            undefined,
+          ]
+        }
+      >
+        <View>
+          <Text
+            style={
+              {
+                "color": "#0f172a",
+                "fontSize": 22,
+                "fontWeight": "700",
+              }
+            }
+          >
+            Insights
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#94a3b8",
+                "fontSize": 13,
+                "fontWeight": "600",
+                "letterSpacing": 0.26,
+                "marginTop": 2,
+              }
+            }
+          >
+            Trends & forecasts
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "borderRadius": 19,
+              "elevation": 1,
+              "height": 38,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 1,
+                "width": 0,
+              },
+              "shadowOpacity": 0.06,
+              "shadowRadius": 2,
+              "width": 38,
+            }
+          }
+        >
+          <RNSVGSvgView
+            bbHeight={38}
+            bbWidth={38}
+            focusable={false}
+            height={38}
+            style={
+              [
+                {
+                  "backgroundColor": "transparent",
+                  "borderWidth": 0,
+                },
+                {
+                  "bottom": 0,
+                  "left": 0,
+                  "position": "absolute",
+                  "right": 0,
+                  "top": 0,
+                },
+                {
+                  "flex": 0,
+                  "height": 38,
+                  "width": 38,
+                },
+              ]
+            }
+            width={38}
+          >
+            <RNSVGGroup
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+            >
+              <RNSVGDefs>
+                <RNSVGLinearGradient
+                  gradient={
+                    [
+                      0,
+                      -2294553,
+                      1,
+                      -4458544,
+                    ]
+                  }
+                  gradientTransform={null}
+                  gradientUnits={0}
+                  name="insightsAvatarGradient"
+                  x1="0"
+                  x2="1"
+                  y1="0"
+                  y2="1"
+                />
+              </RNSVGDefs>
+              <RNSVGRect
+                fill={
+                  {
+                    "brushRef": "insightsAvatarGradient",
+                    "type": 1,
+                  }
+                }
+                height={38}
+                propList={
+                  [
+                    "fill",
+                  ]
+                }
+                width={38}
+                x="0"
+                y="0"
+              />
+            </RNSVGGroup>
+          </RNSVGSvgView>
+          <Text
+            allowFontScaling={false}
+            selectable={false}
+            style={
+              [
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                },
+                undefined,
+                {
+                  "fontFamily": "Material Design Icons",
+                  "fontStyle": "normal",
+                  "fontWeight": "normal",
+                },
+                {},
+              ]
+            }
+          >
+            󰄨
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "justifyContent": "center",
+            "minHeight": 120,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#d8232a",
+              "fontSize": 14,
+            }
+          }
+        >
+          Unable to load pace forecast.
+        </Text>
+      </View>
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#ffffff",
+              "borderColor": "#e6e8ef",
+              "borderRadius": 14,
+              "borderWidth": 1,
+              "elevation": 1,
+              "padding": 16,
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 1,
+                "width": 0,
+              },
+              "shadowOpacity": 0.06,
+              "shadowRadius": 2,
+            },
+            [
+              {
+                "borderRadius": 20,
+                "padding": 16,
+              },
+              undefined,
+            ],
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginBottom": 12,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0f172a",
+                "fontSize": 14,
+                "fontWeight": "700",
+              }
+            }
+          >
+            Days in Canada by year
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#94a3b8",
+                "fontSize": 11,
+                "fontWeight": "600",
+              }
+            }
+          >
+            last 5 yrs
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flexDirection": "row",
+              "gap": 10,
+              "height": 160,
+              "paddingHorizontal": 4,
+              "paddingTop": 18,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              186
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 69,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={69}
+                bbWidth="100%"
+                focusable={false}
+                height={69}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 69,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4294286859,
+                        "type": 0,
+                      }
+                    }
+                    height={69}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y="0"
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2022
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              235
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 88,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={88}
+                bbWidth="100%"
+                focusable={false}
+                height={88}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 88,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4294286859,
+                        "type": 0,
+                      }
+                    }
+                    height={88}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y="0"
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2023
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              118
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 44,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={44}
+                bbWidth="100%"
+                focusable={false}
+                height={44}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 44,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4294286859,
+                        "type": 0,
+                      }
+                    }
+                    height={18}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y="0"
+                  />
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4279203438,
+                        "type": 0,
+                      }
+                    }
+                    height={26}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y={18}
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2024
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              348
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 130,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={130}
+                bbWidth="100%"
+                focusable={false}
+                height={130}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 130,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4279203438,
+                        "type": 0,
+                      }
+                    }
+                    height={130}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y={0}
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2025
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              142
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 53,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={53}
+                bbWidth="100%"
+                focusable={false}
+                height={53}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 53,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4279203438,
+                        "type": 0,
+                      }
+                    }
+                    height={53}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y={0}
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2026
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 14,
+              "justifyContent": "center",
+              "marginTop": 12,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 5,
+              }
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 3,
+                    "height": 10,
+                    "width": 10,
+                  },
+                  {
+                    "backgroundColor": "#0f766e",
+                  },
+                ]
+              }
+            />
+            <Text
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                }
+              }
+            >
+              PR days
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 5,
+              }
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 3,
+                    "height": 10,
+                    "width": 10,
+                  },
+                  {
+                    "backgroundColor": "#f59e0b",
+                  },
+                ]
+              }
+            />
+            <Text
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                }
+              }
+            >
+              Pre-PR days
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#ffffff",
+              "borderColor": "#e6e8ef",
+              "borderRadius": 14,
+              "borderWidth": 1,
+              "elevation": 1,
+              "padding": 16,
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 1,
+                "width": 0,
+              },
+              "shadowOpacity": 0.06,
+              "shadowRadius": 2,
+            },
+            [
+              {
+                "borderRadius": 20,
+                "padding": 16,
+              },
+              undefined,
+            ],
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginBottom": 12,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0f172a",
+                "fontSize": 14,
+                "fontWeight": "700",
+              }
+            }
+          >
+            5-year rolling window
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#94a3b8",
+                "fontSize": 11,
+                "fontWeight": "600",
+              }
+            }
+          >
+            today
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "height": 56,
+              "marginBottom": 4,
+              "marginTop": 4,
+              "position": "relative",
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#eef0f5",
+                "borderRadius": 999,
+                "height": 6,
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 26,
+              }
+            }
+          />
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "rgba(216, 35, 42, 0.15)",
+                  "borderColor": "#d8232a",
+                  "borderRadius": 999,
+                  "borderWidth": 1.5,
+                  "height": 14,
+                  "position": "absolute",
+                  "top": 22,
+                },
+                {
+                  "left": "18%",
+                  "width": "62%",
+                },
+              ]
+            }
+          />
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#4f46e5",
+                  "height": 40,
+                  "position": "absolute",
+                  "top": 8,
+                  "transform": [
+                    {
+                      "translateX": -1,
+                    },
+                  ],
+                  "width": 2,
+                },
+                {
+                  "left": "80%",
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                {
+                  "backgroundColor": "#4f46e5",
+                  "borderColor": "#ffffff",
+                  "borderRadius": 5,
+                  "borderWidth": 2,
+                  "height": 10,
+                  "left": -4,
+                  "position": "absolute",
+                  "top": -4,
+                  "width": 10,
+                }
+              }
+            />
+          </View>
+          <Text
+            style={
+              [
+                {
+                  "bottom": 0,
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "translateX": -12,
+                    },
+                  ],
+                },
+                {
+                  "left": "18%",
+                },
+              ]
+            }
+          >
+            2021
+          </Text>
+          <Text
+            style={
+              [
+                {
+                  "bottom": 0,
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "translateX": -12,
+                    },
+                  ],
+                },
+                {
+                  "left": "30%",
+                },
+              ]
+            }
+          >
+            2022
+          </Text>
+          <Text
+            style={
+              [
+                {
+                  "bottom": 0,
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "translateX": -12,
+                    },
+                  ],
+                },
+                {
+                  "left": "80%",
+                },
+              ]
+            }
+          >
+            Today
+          </Text>
+        </View>
+        <Text
+          style={
+            {
+              "color": "#475569",
+              "fontSize": 11,
+              "lineHeight": 16,
+              "marginTop": 8,
+            }
+          }
+        >
+          Only days inside the red window count. Older days drop off the back as time moves forward.
+        </Text>
+      </View>
+      <View
+        style={
+          [
+            {
+              "gap": 10,
+            },
+            undefined,
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 10,
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(216, 35, 42, 0.10)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#d8232a",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              214d
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Longest streak in Canada
+            </Text>
+          </View>
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(79, 70, 229, 0.12)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#4f46e5",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              14
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Total trips abroad
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 10,
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(15, 118, 110, 0.10)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#0f766e",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              21d
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Average trip length
+            </Text>
+          </View>
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(180, 83, 9, 0.12)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#b45309",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              42d
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Longest single trip
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`InsightsScreen renders screen with already-eligible pace data 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#f3f4f8",
+      "flex": 1,
+    }
+  }
+>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "paddingBottom": 22,
+          "paddingHorizontal": 18,
+          "paddingTop": 4,
+        },
+        {
+          "gap": 16,
+        },
+      ]
+    }
+    keyboardShouldPersistTaps="handled"
+    showsVerticalScrollIndicator={false}
+    style={
+      {
+        "flex": 1,
+      }
+    }
+  >
+    <View>
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "paddingBottom": 14,
+              "paddingHorizontal": 4,
+              "paddingTop": 6,
+            },
+            undefined,
+          ]
+        }
+      >
+        <View>
+          <Text
+            style={
+              {
+                "color": "#0f172a",
+                "fontSize": 22,
+                "fontWeight": "700",
+              }
+            }
+          >
+            Insights
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#94a3b8",
+                "fontSize": 13,
+                "fontWeight": "600",
+                "letterSpacing": 0.26,
+                "marginTop": 2,
+              }
+            }
+          >
+            Trends & forecasts
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "borderRadius": 19,
+              "elevation": 1,
+              "height": 38,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 1,
+                "width": 0,
+              },
+              "shadowOpacity": 0.06,
+              "shadowRadius": 2,
+              "width": 38,
+            }
+          }
+        >
+          <RNSVGSvgView
+            bbHeight={38}
+            bbWidth={38}
+            focusable={false}
+            height={38}
+            style={
+              [
+                {
+                  "backgroundColor": "transparent",
+                  "borderWidth": 0,
+                },
+                {
+                  "bottom": 0,
+                  "left": 0,
+                  "position": "absolute",
+                  "right": 0,
+                  "top": 0,
+                },
+                {
+                  "flex": 0,
+                  "height": 38,
+                  "width": 38,
+                },
+              ]
+            }
+            width={38}
+          >
+            <RNSVGGroup
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+            >
+              <RNSVGDefs>
+                <RNSVGLinearGradient
+                  gradient={
+                    [
+                      0,
+                      -2294553,
+                      1,
+                      -4458544,
+                    ]
+                  }
+                  gradientTransform={null}
+                  gradientUnits={0}
+                  name="insightsAvatarGradient"
+                  x1="0"
+                  x2="1"
+                  y1="0"
+                  y2="1"
+                />
+              </RNSVGDefs>
+              <RNSVGRect
+                fill={
+                  {
+                    "brushRef": "insightsAvatarGradient",
+                    "type": 1,
+                  }
+                }
+                height={38}
+                propList={
+                  [
+                    "fill",
+                  ]
+                }
+                width={38}
+                x="0"
+                y="0"
+              />
+            </RNSVGGroup>
+          </RNSVGSvgView>
+          <Text
+            allowFontScaling={false}
+            selectable={false}
+            style={
+              [
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                },
+                undefined,
+                {
+                  "fontFamily": "Material Design Icons",
+                  "fontStyle": "normal",
+                  "fontWeight": "normal",
+                },
+                {},
+              ]
+            }
+          >
+            󰄨
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "borderRadius": 22,
+              "elevation": 8,
+              "overflow": "hidden",
+              "padding": 18,
+              "position": "relative",
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 8,
+                "width": 0,
+              },
+              "shadowOpacity": 0.08,
+              "shadowRadius": 24,
+            },
+            undefined,
+          ]
+        }
+      >
+        <RNSVGSvgView
+          focusable={false}
+          pointerEvents="none"
+          style={
+            [
+              {
+                "backgroundColor": "transparent",
+                "borderWidth": 0,
+              },
+              {
+                "bottom": 0,
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 0,
+              },
+            ]
+          }
+        >
+          <RNSVGGroup
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+          >
+            <RNSVGDefs>
+              <RNSVGLinearGradient
+                gradient={
+                  [
+                    0,
+                    -14804149,
+                    1,
+                    -12371766,
+                  ]
+                }
+                gradientTransform={null}
+                gradientUnits={0}
+                name="paceBg"
+                x1="0"
+                x2="1"
+                y1="0"
+                y2="1"
+              />
+              <RNSVGRadialGradient
+                cx="50%"
+                cy="50%"
+                fx="50%"
+                fy="50%"
+                gradient={
+                  [
+                    0,
+                    536870911,
+                    0.6,
+                    16777215,
+                  ]
+                }
+                gradientTransform={null}
+                gradientUnits={0}
+                name="paceGlow"
+                rx="50%"
+                ry="50%"
+              />
+            </RNSVGDefs>
+            <RNSVGRect
+              fill={
+                {
+                  "brushRef": "paceBg",
+                  "type": 1,
+                }
+              }
+              height="100%"
+              propList={
+                [
+                  "fill",
+                ]
+              }
+              width="100%"
+              x="0"
+              y="0"
+            />
+            <RNSVGRect
+              fill={
+                {
+                  "brushRef": "paceGlow",
+                  "type": 1,
+                }
+              }
+              height={160}
+              matrix={
+                [
+                  1,
+                  0,
+                  -0,
+                  1,
+                  -110,
+                  -120,
+                ]
+              }
+              propList={
+                [
+                  "fill",
+                ]
+              }
+              width={160}
+              x="100%"
+              y="100%"
+            />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontSize": 11,
+              "fontWeight": "700",
+              "letterSpacing": 0.88,
+              "opacity": 0.75,
+              "textTransform": "uppercase",
+            }
+          }
+        >
+          At your current pace
+        </Text>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+              "marginTop": 6,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "backgroundColor": "#16a34a",
+                "borderRadius": 11,
+                "height": 22,
+                "justifyContent": "center",
+                "width": 22,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#ffffff",
+                  "fontSize": 13,
+                  "fontWeight": "800",
+                }
+              }
+            >
+              ✓
+            </Text>
+          </View>
+          <Text
+            style={
+              {
+                "color": "#ffffff",
+                "fontSize": 24,
+                "fontWeight": "800",
+              }
+            }
+          >
+            You're eligible today
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 14,
+              "marginTop": 14,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "rgba(255, 255, 255, 0.08)",
+                "borderRadius": 12,
+                "flex": 1,
+                "paddingHorizontal": 12,
+                "paddingVertical": 10,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#ffffff",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "letterSpacing": 0.6,
+                  "opacity": 0.7,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Avg / month
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#ffffff",
+                  "fontSize": 16,
+                  "fontWeight": "800",
+                  "marginTop": 2,
+                }
+              }
+            >
+              28 days
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "backgroundColor": "rgba(255, 255, 255, 0.08)",
+                "borderRadius": 12,
+                "flex": 1,
+                "paddingHorizontal": 12,
+                "paddingVertical": 10,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#ffffff",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "letterSpacing": 0.6,
+                  "opacity": 0.7,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              If you stay put
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#ffffff",
+                  "fontSize": 16,
+                  "fontWeight": "800",
+                  "marginTop": 2,
+                }
+              }
+            >
+              Eligible
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#ffffff",
+              "borderColor": "#e6e8ef",
+              "borderRadius": 14,
+              "borderWidth": 1,
+              "elevation": 1,
+              "padding": 16,
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 1,
+                "width": 0,
+              },
+              "shadowOpacity": 0.06,
+              "shadowRadius": 2,
+            },
+            [
+              {
+                "borderRadius": 20,
+                "padding": 16,
+              },
+              undefined,
+            ],
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginBottom": 12,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0f172a",
+                "fontSize": 14,
+                "fontWeight": "700",
+              }
+            }
+          >
+            Days in Canada by year
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#94a3b8",
+                "fontSize": 11,
+                "fontWeight": "600",
+              }
+            }
+          >
+            last 5 yrs
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flexDirection": "row",
+              "gap": 10,
+              "height": 160,
+              "paddingHorizontal": 4,
+              "paddingTop": 18,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              186
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 69,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={69}
+                bbWidth="100%"
+                focusable={false}
+                height={69}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 69,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4294286859,
+                        "type": 0,
+                      }
+                    }
+                    height={69}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y="0"
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2022
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              235
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 88,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={88}
+                bbWidth="100%"
+                focusable={false}
+                height={88}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 88,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4294286859,
+                        "type": 0,
+                      }
+                    }
+                    height={88}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y="0"
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2023
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              118
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 44,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={44}
+                bbWidth="100%"
+                focusable={false}
+                height={44}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 44,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4294286859,
+                        "type": 0,
+                      }
+                    }
+                    height={18}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y="0"
+                  />
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4279203438,
+                        "type": 0,
+                      }
+                    }
+                    height={26}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y={18}
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2024
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              348
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 130,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={130}
+                bbWidth="100%"
+                focusable={false}
+                height={130}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 130,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4279203438,
+                        "type": 0,
+                      }
+                    }
+                    height={130}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y={0}
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2025
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              142
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 53,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={53}
+                bbWidth="100%"
+                focusable={false}
+                height={53}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 53,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4279203438,
+                        "type": 0,
+                      }
+                    }
+                    height={53}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y={0}
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2026
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 14,
+              "justifyContent": "center",
+              "marginTop": 12,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 5,
+              }
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 3,
+                    "height": 10,
+                    "width": 10,
+                  },
+                  {
+                    "backgroundColor": "#0f766e",
+                  },
+                ]
+              }
+            />
+            <Text
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                }
+              }
+            >
+              PR days
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 5,
+              }
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 3,
+                    "height": 10,
+                    "width": 10,
+                  },
+                  {
+                    "backgroundColor": "#f59e0b",
+                  },
+                ]
+              }
+            />
+            <Text
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                }
+              }
+            >
+              Pre-PR days
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#ffffff",
+              "borderColor": "#e6e8ef",
+              "borderRadius": 14,
+              "borderWidth": 1,
+              "elevation": 1,
+              "padding": 16,
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 1,
+                "width": 0,
+              },
+              "shadowOpacity": 0.06,
+              "shadowRadius": 2,
+            },
+            [
+              {
+                "borderRadius": 20,
+                "padding": 16,
+              },
+              undefined,
+            ],
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginBottom": 12,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0f172a",
+                "fontSize": 14,
+                "fontWeight": "700",
+              }
+            }
+          >
+            5-year rolling window
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#94a3b8",
+                "fontSize": 11,
+                "fontWeight": "600",
+              }
+            }
+          >
+            today
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "height": 56,
+              "marginBottom": 4,
+              "marginTop": 4,
+              "position": "relative",
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#eef0f5",
+                "borderRadius": 999,
+                "height": 6,
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 26,
+              }
+            }
+          />
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "rgba(216, 35, 42, 0.15)",
+                  "borderColor": "#d8232a",
+                  "borderRadius": 999,
+                  "borderWidth": 1.5,
+                  "height": 14,
+                  "position": "absolute",
+                  "top": 22,
+                },
+                {
+                  "left": "18%",
+                  "width": "62%",
+                },
+              ]
+            }
+          />
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#4f46e5",
+                  "height": 40,
+                  "position": "absolute",
+                  "top": 8,
+                  "transform": [
+                    {
+                      "translateX": -1,
+                    },
+                  ],
+                  "width": 2,
+                },
+                {
+                  "left": "80%",
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                {
+                  "backgroundColor": "#4f46e5",
+                  "borderColor": "#ffffff",
+                  "borderRadius": 5,
+                  "borderWidth": 2,
+                  "height": 10,
+                  "left": -4,
+                  "position": "absolute",
+                  "top": -4,
+                  "width": 10,
+                }
+              }
+            />
+          </View>
+          <Text
+            style={
+              [
+                {
+                  "bottom": 0,
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "translateX": -12,
+                    },
+                  ],
+                },
+                {
+                  "left": "18%",
+                },
+              ]
+            }
+          >
+            2021
+          </Text>
+          <Text
+            style={
+              [
+                {
+                  "bottom": 0,
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "translateX": -12,
+                    },
+                  ],
+                },
+                {
+                  "left": "30%",
+                },
+              ]
+            }
+          >
+            2022
+          </Text>
+          <Text
+            style={
+              [
+                {
+                  "bottom": 0,
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "translateX": -12,
+                    },
+                  ],
+                },
+                {
+                  "left": "80%",
+                },
+              ]
+            }
+          >
+            Today
+          </Text>
+        </View>
+        <Text
+          style={
+            {
+              "color": "#475569",
+              "fontSize": 11,
+              "lineHeight": 16,
+              "marginTop": 8,
+            }
+          }
+        >
+          Only days inside the red window count. Older days drop off the back as time moves forward.
+        </Text>
+      </View>
+      <View
+        style={
+          [
+            {
+              "gap": 10,
+            },
+            undefined,
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 10,
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(216, 35, 42, 0.10)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#d8232a",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              214d
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Longest streak in Canada
+            </Text>
+          </View>
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(79, 70, 229, 0.12)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#4f46e5",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              14
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Total trips abroad
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 10,
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(15, 118, 110, 0.10)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#0f766e",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              21d
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Average trip length
+            </Text>
+          </View>
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(180, 83, 9, 0.12)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#b45309",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              42d
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Longest single trip
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`InsightsScreen renders screen with pace and stats data 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#f3f4f8",
+      "flex": 1,
+    }
+  }
+>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "paddingBottom": 22,
+          "paddingHorizontal": 18,
+          "paddingTop": 4,
+        },
+        {
+          "gap": 16,
+        },
+      ]
+    }
+    keyboardShouldPersistTaps="handled"
+    showsVerticalScrollIndicator={false}
+    style={
+      {
+        "flex": 1,
+      }
+    }
+  >
+    <View>
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "paddingBottom": 14,
+              "paddingHorizontal": 4,
+              "paddingTop": 6,
+            },
+            undefined,
+          ]
+        }
+      >
+        <View>
+          <Text
+            style={
+              {
+                "color": "#0f172a",
+                "fontSize": 22,
+                "fontWeight": "700",
+              }
+            }
+          >
+            Insights
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#94a3b8",
+                "fontSize": 13,
+                "fontWeight": "600",
+                "letterSpacing": 0.26,
+                "marginTop": 2,
+              }
+            }
+          >
+            Trends & forecasts
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "borderRadius": 19,
+              "elevation": 1,
+              "height": 38,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 1,
+                "width": 0,
+              },
+              "shadowOpacity": 0.06,
+              "shadowRadius": 2,
+              "width": 38,
+            }
+          }
+        >
+          <RNSVGSvgView
+            bbHeight={38}
+            bbWidth={38}
+            focusable={false}
+            height={38}
+            style={
+              [
+                {
+                  "backgroundColor": "transparent",
+                  "borderWidth": 0,
+                },
+                {
+                  "bottom": 0,
+                  "left": 0,
+                  "position": "absolute",
+                  "right": 0,
+                  "top": 0,
+                },
+                {
+                  "flex": 0,
+                  "height": 38,
+                  "width": 38,
+                },
+              ]
+            }
+            width={38}
+          >
+            <RNSVGGroup
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+            >
+              <RNSVGDefs>
+                <RNSVGLinearGradient
+                  gradient={
+                    [
+                      0,
+                      -2294553,
+                      1,
+                      -4458544,
+                    ]
+                  }
+                  gradientTransform={null}
+                  gradientUnits={0}
+                  name="insightsAvatarGradient"
+                  x1="0"
+                  x2="1"
+                  y1="0"
+                  y2="1"
+                />
+              </RNSVGDefs>
+              <RNSVGRect
+                fill={
+                  {
+                    "brushRef": "insightsAvatarGradient",
+                    "type": 1,
+                  }
+                }
+                height={38}
+                propList={
+                  [
+                    "fill",
+                  ]
+                }
+                width={38}
+                x="0"
+                y="0"
+              />
+            </RNSVGGroup>
+          </RNSVGSvgView>
+          <Text
+            allowFontScaling={false}
+            selectable={false}
+            style={
+              [
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                },
+                undefined,
+                {
+                  "fontFamily": "Material Design Icons",
+                  "fontStyle": "normal",
+                  "fontWeight": "normal",
+                },
+                {},
+              ]
+            }
+          >
+            󰄨
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "borderRadius": 22,
+              "elevation": 8,
+              "overflow": "hidden",
+              "padding": 18,
+              "position": "relative",
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 8,
+                "width": 0,
+              },
+              "shadowOpacity": 0.08,
+              "shadowRadius": 24,
+            },
+            undefined,
+          ]
+        }
+      >
+        <RNSVGSvgView
+          focusable={false}
+          pointerEvents="none"
+          style={
+            [
+              {
+                "backgroundColor": "transparent",
+                "borderWidth": 0,
+              },
+              {
+                "bottom": 0,
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 0,
+              },
+            ]
+          }
+        >
+          <RNSVGGroup
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+          >
+            <RNSVGDefs>
+              <RNSVGLinearGradient
+                gradient={
+                  [
+                    0,
+                    -14804149,
+                    1,
+                    -12371766,
+                  ]
+                }
+                gradientTransform={null}
+                gradientUnits={0}
+                name="paceBg"
+                x1="0"
+                x2="1"
+                y1="0"
+                y2="1"
+              />
+              <RNSVGRadialGradient
+                cx="50%"
+                cy="50%"
+                fx="50%"
+                fy="50%"
+                gradient={
+                  [
+                    0,
+                    536870911,
+                    0.6,
+                    16777215,
+                  ]
+                }
+                gradientTransform={null}
+                gradientUnits={0}
+                name="paceGlow"
+                rx="50%"
+                ry="50%"
+              />
+            </RNSVGDefs>
+            <RNSVGRect
+              fill={
+                {
+                  "brushRef": "paceBg",
+                  "type": 1,
+                }
+              }
+              height="100%"
+              propList={
+                [
+                  "fill",
+                ]
+              }
+              width="100%"
+              x="0"
+              y="0"
+            />
+            <RNSVGRect
+              fill={
+                {
+                  "brushRef": "paceGlow",
+                  "type": 1,
+                }
+              }
+              height={160}
+              matrix={
+                [
+                  1,
+                  0,
+                  -0,
+                  1,
+                  -110,
+                  -120,
+                ]
+              }
+              propList={
+                [
+                  "fill",
+                ]
+              }
+              width={160}
+              x="100%"
+              y="100%"
+            />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontSize": 11,
+              "fontWeight": "700",
+              "letterSpacing": 0.88,
+              "opacity": 0.75,
+              "textTransform": "uppercase",
+            }
+          }
+        >
+          At your current pace
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontSize": 24,
+              "fontWeight": "800",
+              "marginTop": 4,
+            }
+          }
+        >
+          Eligible 
+          <Text
+            style={
+              {
+                "fontSize": 12,
+                "fontWeight": "500",
+                "opacity": 0.8,
+              }
+            }
+          >
+            by
+          </Text>
+           
+          Mar 1, 2027
+        </Text>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 14,
+              "marginTop": 14,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "rgba(255, 255, 255, 0.08)",
+                "borderRadius": 12,
+                "flex": 1,
+                "paddingHorizontal": 12,
+                "paddingVertical": 10,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#ffffff",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "letterSpacing": 0.6,
+                  "opacity": 0.7,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Avg / month
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#ffffff",
+                  "fontSize": 16,
+                  "fontWeight": "800",
+                  "marginTop": 2,
+                }
+              }
+            >
+              26 days
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "backgroundColor": "rgba(255, 255, 255, 0.08)",
+                "borderRadius": 12,
+                "flex": 1,
+                "paddingHorizontal": 12,
+                "paddingVertical": 10,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#ffffff",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "letterSpacing": 0.6,
+                  "opacity": 0.7,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              If you stay put
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#ffffff",
+                  "fontSize": 16,
+                  "fontWeight": "800",
+                  "marginTop": 2,
+                }
+              }
+            >
+              Nov 8, 2026
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#ffffff",
+              "borderColor": "#e6e8ef",
+              "borderRadius": 14,
+              "borderWidth": 1,
+              "elevation": 1,
+              "padding": 16,
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 1,
+                "width": 0,
+              },
+              "shadowOpacity": 0.06,
+              "shadowRadius": 2,
+            },
+            [
+              {
+                "borderRadius": 20,
+                "padding": 16,
+              },
+              undefined,
+            ],
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginBottom": 12,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0f172a",
+                "fontSize": 14,
+                "fontWeight": "700",
+              }
+            }
+          >
+            Days in Canada by year
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#94a3b8",
+                "fontSize": 11,
+                "fontWeight": "600",
+              }
+            }
+          >
+            last 5 yrs
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flexDirection": "row",
+              "gap": 10,
+              "height": 160,
+              "paddingHorizontal": 4,
+              "paddingTop": 18,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              186
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 69,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={69}
+                bbWidth="100%"
+                focusable={false}
+                height={69}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 69,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4294286859,
+                        "type": 0,
+                      }
+                    }
+                    height={69}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y="0"
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2022
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              235
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 88,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={88}
+                bbWidth="100%"
+                focusable={false}
+                height={88}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 88,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4294286859,
+                        "type": 0,
+                      }
+                    }
+                    height={88}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y="0"
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2023
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              118
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 44,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={44}
+                bbWidth="100%"
+                focusable={false}
+                height={44}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 44,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4294286859,
+                        "type": 0,
+                      }
+                    }
+                    height={18}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y="0"
+                  />
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4279203438,
+                        "type": 0,
+                      }
+                    }
+                    height={26}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y={18}
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2024
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              348
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 130,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={130}
+                bbWidth="100%"
+                focusable={false}
+                height={130}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 130,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4279203438,
+                        "type": 0,
+                      }
+                    }
+                    height={130}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y={0}
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2025
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flex": 1,
+                "gap": 6,
+                "height": "100%",
+                "justifyContent": "flex-end",
+              }
+            }
+          >
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "textAlign": "center",
+                }
+              }
+            >
+              142
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 10,
+                    "maxWidth": 36,
+                    "overflow": "hidden",
+                    "width": "100%",
+                  },
+                  {
+                    "height": 53,
+                  },
+                ]
+              }
+            >
+              <RNSVGSvgView
+                bbHeight={53}
+                bbWidth="100%"
+                focusable={false}
+                height={53}
+                style={
+                  [
+                    {
+                      "backgroundColor": "transparent",
+                      "borderWidth": 0,
+                    },
+                    {
+                      "flex": 0,
+                      "height": 53,
+                      "width": "100%",
+                    },
+                  ]
+                }
+                width="100%"
+              >
+                <RNSVGGroup
+                  fill={
+                    {
+                      "payload": 4278190080,
+                      "type": 0,
+                    }
+                  }
+                >
+                  <RNSVGRect
+                    fill={
+                      {
+                        "payload": 4279203438,
+                        "type": 0,
+                      }
+                    }
+                    height={53}
+                    propList={
+                      [
+                        "fill",
+                      ]
+                    }
+                    rx={4}
+                    ry={4}
+                    width="100%"
+                    x="0"
+                    y={0}
+                  />
+                </RNSVGGroup>
+              </RNSVGSvgView>
+            </View>
+            <Text
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                }
+              }
+            >
+              2026
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 14,
+              "justifyContent": "center",
+              "marginTop": 12,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 5,
+              }
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 3,
+                    "height": 10,
+                    "width": 10,
+                  },
+                  {
+                    "backgroundColor": "#0f766e",
+                  },
+                ]
+              }
+            />
+            <Text
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                }
+              }
+            >
+              PR days
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 5,
+              }
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "borderRadius": 3,
+                    "height": 10,
+                    "width": 10,
+                  },
+                  {
+                    "backgroundColor": "#f59e0b",
+                  },
+                ]
+              }
+            />
+            <Text
+              style={
+                {
+                  "color": "#475569",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                }
+              }
+            >
+              Pre-PR days
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#ffffff",
+              "borderColor": "#e6e8ef",
+              "borderRadius": 14,
+              "borderWidth": 1,
+              "elevation": 1,
+              "padding": 16,
+              "shadowColor": "#0f172a",
+              "shadowOffset": {
+                "height": 1,
+                "width": 0,
+              },
+              "shadowOpacity": 0.06,
+              "shadowRadius": 2,
+            },
+            [
+              {
+                "borderRadius": 20,
+                "padding": 16,
+              },
+              undefined,
+            ],
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginBottom": 12,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0f172a",
+                "fontSize": 14,
+                "fontWeight": "700",
+              }
+            }
+          >
+            5-year rolling window
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#94a3b8",
+                "fontSize": 11,
+                "fontWeight": "600",
+              }
+            }
+          >
+            today
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "height": 56,
+              "marginBottom": 4,
+              "marginTop": 4,
+              "position": "relative",
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#eef0f5",
+                "borderRadius": 999,
+                "height": 6,
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 26,
+              }
+            }
+          />
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "rgba(216, 35, 42, 0.15)",
+                  "borderColor": "#d8232a",
+                  "borderRadius": 999,
+                  "borderWidth": 1.5,
+                  "height": 14,
+                  "position": "absolute",
+                  "top": 22,
+                },
+                {
+                  "left": "18%",
+                  "width": "62%",
+                },
+              ]
+            }
+          />
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#4f46e5",
+                  "height": 40,
+                  "position": "absolute",
+                  "top": 8,
+                  "transform": [
+                    {
+                      "translateX": -1,
+                    },
+                  ],
+                  "width": 2,
+                },
+                {
+                  "left": "80%",
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                {
+                  "backgroundColor": "#4f46e5",
+                  "borderColor": "#ffffff",
+                  "borderRadius": 5,
+                  "borderWidth": 2,
+                  "height": 10,
+                  "left": -4,
+                  "position": "absolute",
+                  "top": -4,
+                  "width": 10,
+                }
+              }
+            />
+          </View>
+          <Text
+            style={
+              [
+                {
+                  "bottom": 0,
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "translateX": -12,
+                    },
+                  ],
+                },
+                {
+                  "left": "18%",
+                },
+              ]
+            }
+          >
+            2021
+          </Text>
+          <Text
+            style={
+              [
+                {
+                  "bottom": 0,
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "translateX": -12,
+                    },
+                  ],
+                },
+                {
+                  "left": "30%",
+                },
+              ]
+            }
+          >
+            2022
+          </Text>
+          <Text
+            style={
+              [
+                {
+                  "bottom": 0,
+                  "color": "#94a3b8",
+                  "fontSize": 10,
+                  "fontWeight": "700",
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "translateX": -12,
+                    },
+                  ],
+                },
+                {
+                  "left": "80%",
+                },
+              ]
+            }
+          >
+            Today
+          </Text>
+        </View>
+        <Text
+          style={
+            {
+              "color": "#475569",
+              "fontSize": 11,
+              "lineHeight": 16,
+              "marginTop": 8,
+            }
+          }
+        >
+          Only days inside the red window count. Older days drop off the back as time moves forward.
+        </Text>
+      </View>
+      <View
+        style={
+          [
+            {
+              "gap": 10,
+            },
+            undefined,
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 10,
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(216, 35, 42, 0.10)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#d8232a",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              214d
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Longest streak in Canada
+            </Text>
+          </View>
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(79, 70, 229, 0.12)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#4f46e5",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              14
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Total trips abroad
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "gap": 10,
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(15, 118, 110, 0.10)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#0f766e",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              21d
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Average trip length
+            </Text>
+          </View>
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e8ef",
+                  "borderRadius": 16,
+                  "borderWidth": 1,
+                  "elevation": 1,
+                  "paddingHorizontal": 14,
+                  "paddingVertical": 12,
+                  "shadowColor": "#0f172a",
+                  "shadowOffset": {
+                    "height": 1,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.06,
+                  "shadowRadius": 2,
+                },
+                {
+                  "flex": 1,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 10,
+                    "justifyContent": "center",
+                  },
+                  {
+                    "backgroundColor": "rgba(180, 83, 9, 0.12)",
+                    "height": 28,
+                    "width": 28,
+                  },
+                  undefined,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                selectable={false}
+                style={
+                  [
+                    {
+                      "color": "#b45309",
+                      "fontSize": 16,
+                    },
+                    undefined,
+                    {
+                      "fontFamily": "Ionicons",
+                      "fontStyle": "normal",
+                      "fontWeight": "normal",
+                    },
+                    {},
+                  ]
+                }
+              >
+                
+              </Text>
+            </View>
+            <Text
+              numberOfLines={1}
+              style={
+                {
+                  "color": "#0f172a",
+                  "fontSize": 20,
+                  "fontWeight": "800",
+                  "letterSpacing": -0.2,
+                  "marginTop": 8,
+                }
+              }
+            >
+              42d
+            </Text>
+            <Text
+              numberOfLines={2}
+              style={
+                {
+                  "color": "#94a3b8",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.44,
+                  "marginTop": 2,
+                  "textTransform": "uppercase",
+                }
+              }
+            >
+              Longest single trip
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;

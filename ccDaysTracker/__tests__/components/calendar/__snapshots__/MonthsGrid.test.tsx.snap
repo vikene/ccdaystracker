@@ -1,0 +1,8560 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders 12 measured skeleton cards while loading 1`] = `
+<View
+  onLayout={[Function]}
+  style={
+    {
+      "flexDirection": "row",
+      "flexWrap": "wrap",
+      "gap": 14,
+      "width": "100%",
+    }
+  }
+  testID="months-grid"
+>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": 377,
+          },
+        ],
+      ]
+    }
+    testID="month-skeleton"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#e6e8ef",
+          "borderRadius": 3,
+          "height": 14,
+          "marginBottom": 8,
+          "width": "48%",
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "aspectRatio": 1.4,
+          "backgroundColor": "#f7f7fb",
+          "borderRadius": 10,
+          "width": "100%",
+        }
+      }
+    />
+  </View>
+</View>
+`;
+
+exports[`renders all months in order with correct non-leap-year slices 1`] = `
+<View
+  onLayout={[Function]}
+  style={
+    {
+      "flexDirection": "row",
+      "flexWrap": "wrap",
+      "gap": 14,
+      "width": "100%",
+    }
+  }
+  testID="months-grid"
+>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        JANUARY
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          accessibilityLabel="JANUARY 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JANUARY 31: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        FEBRUARY
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          accessibilityLabel="FEBRUARY 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="FEBRUARY 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        MARCH
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          accessibilityLabel="MARCH 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MARCH 31: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        APRIL
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          accessibilityLabel="APRIL 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="APRIL 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        MAY
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          accessibilityLabel="MAY 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="MAY 31: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        JUNE
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          accessibilityLabel="JUNE 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JUNE 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        JULY
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          accessibilityLabel="JULY 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="JULY 31: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        AUGUST
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          accessibilityLabel="AUGUST 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="AUGUST 31: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        SEPTEMBER
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="SEPTEMBER 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        OCTOBER
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          accessibilityLabel="OCTOBER 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="OCTOBER 31: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        NOVEMBER
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          accessibilityLabel="NOVEMBER 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="NOVEMBER 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "padding": 12,
+          },
+          {
+            "width": "48%",
+          },
+        ],
+      ]
+    }
+    testID="month-card"
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "marginBottom": 8,
+          }
+        }
+      >
+        DECEMBER
+      </Text>
+      <View
+        onLayout={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 3,
+            "width": "100%",
+          }
+        }
+        testID="month-heatmap-grid"
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "backgroundColor": "transparent",
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+            ]
+          }
+          testID="month-heatmap-pad"
+        />
+        <View
+          accessibilityLabel="DECEMBER 1: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 2: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 3: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 4: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 5: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 6: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 7: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 8: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 9: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 10: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 11: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 12: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 13: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 14: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 15: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 16: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 17: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 18: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 19: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 20: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 21: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 22: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 23: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 24: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 25: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 26: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 27: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 28: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 29: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 30: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+        <View
+          accessibilityLabel="DECEMBER 31: in"
+          style={
+            [
+              {
+                "borderRadius": 3,
+              },
+              {
+                "height": 0,
+                "width": 0,
+              },
+              {
+                "backgroundColor": "#4f46e5",
+              },
+            ]
+          }
+          testID="month-heatmap-day"
+        />
+      </View>
+    </View>
+  </View>
+</View>
+`;
+
+exports[`renders the empty state and invokes its CTA 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#ffffff",
+        "borderColor": "#e6e8ef",
+        "borderRadius": 14,
+        "borderWidth": 1,
+        "elevation": 1,
+        "padding": 16,
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 1,
+          "width": 0,
+        },
+        "shadowOpacity": 0.06,
+        "shadowRadius": 2,
+      },
+      {
+        "alignItems": "center",
+        "gap": 16,
+      },
+    ]
+  }
+  testID="months-empty-state"
+>
+  <Text
+    style={
+      {
+        "color": "#0f172a",
+        "fontSize": 15,
+        "fontWeight": "700",
+        "textAlign": "center",
+      }
+    }
+  >
+    No trips logged for 
+    2027
+     yet
+  </Text>
+  <View
+    style={
+      [
+        {
+          "overflow": "hidden",
+        },
+        {
+          "borderRadius": 2,
+        },
+        undefined,
+        false,
+      ]
+    }
+    testID="RNE_BUTTON_WRAPPER"
+  >
+    <View
+      accessibilityLabel="Record arrival"
+      accessibilityRole="button"
+      accessibilityState={
+        {
+          "busy": false,
+          "checked": undefined,
+          "disabled": false,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "backgroundColor": "#d8232a",
+            "borderColor": "#2089dc",
+            "borderRadius": 12,
+            "borderWidth": 0,
+            "flexDirection": "row",
+            "justifyContent": "center",
+            "minHeight": 44,
+            "padding": 8,
+            "paddingHorizontal": 16,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "white",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "paddingVertical": 1,
+              "textAlign": "center",
+            }
+          }
+        >
+          Record arrival
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

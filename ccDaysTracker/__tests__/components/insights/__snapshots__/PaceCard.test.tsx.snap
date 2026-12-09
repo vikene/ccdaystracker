@@ -1,0 +1,826 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PaceCard renders already eligible branch with success accent 1`] = `
+<View
+  style={
+    [
+      {
+        "borderRadius": 22,
+        "elevation": 8,
+        "overflow": "hidden",
+        "padding": 18,
+        "position": "relative",
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 8,
+          "width": 0,
+        },
+        "shadowOpacity": 0.08,
+        "shadowRadius": 24,
+      },
+      undefined,
+    ]
+  }
+>
+  <RNSVGSvgView
+    focusable={false}
+    pointerEvents="none"
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        },
+      ]
+    }
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGDefs>
+        <RNSVGLinearGradient
+          gradient={
+            [
+              0,
+              -14804149,
+              1,
+              -12371766,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="paceBg"
+          x1="0"
+          x2="1"
+          y1="0"
+          y2="1"
+        />
+        <RNSVGRadialGradient
+          cx="50%"
+          cy="50%"
+          fx="50%"
+          fy="50%"
+          gradient={
+            [
+              0,
+              536870911,
+              0.6,
+              16777215,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="paceGlow"
+          rx="50%"
+          ry="50%"
+        />
+      </RNSVGDefs>
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "paceBg",
+            "type": 1,
+          }
+        }
+        height="100%"
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width="100%"
+        x="0"
+        y="0"
+      />
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "paceGlow",
+            "type": 1,
+          }
+        }
+        height={160}
+        matrix={
+          [
+            1,
+            0,
+            -0,
+            1,
+            -110,
+            -120,
+          ]
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width={160}
+        x="100%"
+        y="100%"
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <Text
+    style={
+      {
+        "color": "#ffffff",
+        "fontSize": 11,
+        "fontWeight": "700",
+        "letterSpacing": 0.88,
+        "opacity": 0.75,
+        "textTransform": "uppercase",
+      }
+    }
+  >
+    At your current pace
+  </Text>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 8,
+        "marginTop": 6,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "backgroundColor": "#16a34a",
+          "borderRadius": 11,
+          "height": 22,
+          "justifyContent": "center",
+          "width": 22,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 13,
+            "fontWeight": "800",
+          }
+        }
+      >
+        ✓
+      </Text>
+    </View>
+    <Text
+      style={
+        {
+          "color": "#ffffff",
+          "fontSize": 24,
+          "fontWeight": "800",
+        }
+      }
+    >
+      You're eligible today
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "gap": 14,
+        "marginTop": 14,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.08)",
+          "borderRadius": 12,
+          "flex": 1,
+          "paddingHorizontal": 12,
+          "paddingVertical": 10,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "letterSpacing": 0.6,
+            "opacity": 0.7,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Avg / month
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 16,
+            "fontWeight": "800",
+            "marginTop": 2,
+          }
+        }
+      >
+        28 days
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.08)",
+          "borderRadius": 12,
+          "flex": 1,
+          "paddingHorizontal": 12,
+          "paddingVertical": 10,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "letterSpacing": 0.6,
+            "opacity": 0.7,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        If you stay put
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 16,
+            "fontWeight": "800",
+            "marginTop": 2,
+          }
+        }
+      >
+        Eligible
+      </Text>
+    </View>
+  </View>
+</View>
+`;
+
+exports[`PaceCard renders forced isEligible=true branch with success accent 1`] = `
+<View
+  style={
+    [
+      {
+        "borderRadius": 22,
+        "elevation": 8,
+        "overflow": "hidden",
+        "padding": 18,
+        "position": "relative",
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 8,
+          "width": 0,
+        },
+        "shadowOpacity": 0.08,
+        "shadowRadius": 24,
+      },
+      undefined,
+    ]
+  }
+>
+  <RNSVGSvgView
+    focusable={false}
+    pointerEvents="none"
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        },
+      ]
+    }
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGDefs>
+        <RNSVGLinearGradient
+          gradient={
+            [
+              0,
+              -14804149,
+              1,
+              -12371766,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="paceBg"
+          x1="0"
+          x2="1"
+          y1="0"
+          y2="1"
+        />
+        <RNSVGRadialGradient
+          cx="50%"
+          cy="50%"
+          fx="50%"
+          fy="50%"
+          gradient={
+            [
+              0,
+              536870911,
+              0.6,
+              16777215,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="paceGlow"
+          rx="50%"
+          ry="50%"
+        />
+      </RNSVGDefs>
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "paceBg",
+            "type": 1,
+          }
+        }
+        height="100%"
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width="100%"
+        x="0"
+        y="0"
+      />
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "paceGlow",
+            "type": 1,
+          }
+        }
+        height={160}
+        matrix={
+          [
+            1,
+            0,
+            -0,
+            1,
+            -110,
+            -120,
+          ]
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width={160}
+        x="100%"
+        y="100%"
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <Text
+    style={
+      {
+        "color": "#ffffff",
+        "fontSize": 11,
+        "fontWeight": "700",
+        "letterSpacing": 0.88,
+        "opacity": 0.75,
+        "textTransform": "uppercase",
+      }
+    }
+  >
+    At your current pace
+  </Text>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 8,
+        "marginTop": 6,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "backgroundColor": "#16a34a",
+          "borderRadius": 11,
+          "height": 22,
+          "justifyContent": "center",
+          "width": 22,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 13,
+            "fontWeight": "800",
+          }
+        }
+      >
+        ✓
+      </Text>
+    </View>
+    <Text
+      style={
+        {
+          "color": "#ffffff",
+          "fontSize": 24,
+          "fontWeight": "800",
+        }
+      }
+    >
+      You're eligible today
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "gap": 14,
+        "marginTop": 14,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.08)",
+          "borderRadius": 12,
+          "flex": 1,
+          "paddingHorizontal": 12,
+          "paddingVertical": 10,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "letterSpacing": 0.6,
+            "opacity": 0.7,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Avg / month
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 16,
+            "fontWeight": "800",
+            "marginTop": 2,
+          }
+        }
+      >
+        30 days
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.08)",
+          "borderRadius": 12,
+          "flex": 1,
+          "paddingHorizontal": 12,
+          "paddingVertical": 10,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "letterSpacing": 0.6,
+            "opacity": 0.7,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        If you stay put
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 16,
+            "fontWeight": "800",
+            "marginTop": 2,
+          }
+        }
+      >
+        Eligible
+      </Text>
+    </View>
+  </View>
+</View>
+`;
+
+exports[`PaceCard renders pace projection branch with projected and stay-put dates 1`] = `
+<View
+  style={
+    [
+      {
+        "borderRadius": 22,
+        "elevation": 8,
+        "overflow": "hidden",
+        "padding": 18,
+        "position": "relative",
+        "shadowColor": "#0f172a",
+        "shadowOffset": {
+          "height": 8,
+          "width": 0,
+        },
+        "shadowOpacity": 0.08,
+        "shadowRadius": 24,
+      },
+      undefined,
+    ]
+  }
+>
+  <RNSVGSvgView
+    focusable={false}
+    pointerEvents="none"
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        },
+      ]
+    }
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGDefs>
+        <RNSVGLinearGradient
+          gradient={
+            [
+              0,
+              -14804149,
+              1,
+              -12371766,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="paceBg"
+          x1="0"
+          x2="1"
+          y1="0"
+          y2="1"
+        />
+        <RNSVGRadialGradient
+          cx="50%"
+          cy="50%"
+          fx="50%"
+          fy="50%"
+          gradient={
+            [
+              0,
+              536870911,
+              0.6,
+              16777215,
+            ]
+          }
+          gradientTransform={null}
+          gradientUnits={0}
+          name="paceGlow"
+          rx="50%"
+          ry="50%"
+        />
+      </RNSVGDefs>
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "paceBg",
+            "type": 1,
+          }
+        }
+        height="100%"
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width="100%"
+        x="0"
+        y="0"
+      />
+      <RNSVGRect
+        fill={
+          {
+            "brushRef": "paceGlow",
+            "type": 1,
+          }
+        }
+        height={160}
+        matrix={
+          [
+            1,
+            0,
+            -0,
+            1,
+            -110,
+            -120,
+          ]
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        width={160}
+        x="100%"
+        y="100%"
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <Text
+    style={
+      {
+        "color": "#ffffff",
+        "fontSize": 11,
+        "fontWeight": "700",
+        "letterSpacing": 0.88,
+        "opacity": 0.75,
+        "textTransform": "uppercase",
+      }
+    }
+  >
+    At your current pace
+  </Text>
+  <Text
+    style={
+      {
+        "color": "#ffffff",
+        "fontSize": 24,
+        "fontWeight": "800",
+        "marginTop": 4,
+      }
+    }
+  >
+    Eligible 
+    <Text
+      style={
+        {
+          "fontSize": 12,
+          "fontWeight": "500",
+          "opacity": 0.8,
+        }
+      }
+    >
+      by
+    </Text>
+     
+    Mar 1, 2027
+  </Text>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "gap": 14,
+        "marginTop": 14,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.08)",
+          "borderRadius": 12,
+          "flex": 1,
+          "paddingHorizontal": 12,
+          "paddingVertical": 10,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "letterSpacing": 0.6,
+            "opacity": 0.7,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Avg / month
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 16,
+            "fontWeight": "800",
+            "marginTop": 2,
+          }
+        }
+      >
+        26 days
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.08)",
+          "borderRadius": 12,
+          "flex": 1,
+          "paddingHorizontal": 12,
+          "paddingVertical": 10,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 10,
+            "fontWeight": "700",
+            "letterSpacing": 0.6,
+            "opacity": 0.7,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        If you stay put
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#ffffff",
+            "fontSize": 16,
+            "fontWeight": "800",
+            "marginTop": 2,
+          }
+        }
+      >
+        Nov 8, 2026
+      </Text>
+    </View>
+  </View>
+</View>
+`;

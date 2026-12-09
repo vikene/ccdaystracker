@@ -1,0 +1,73 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`IconTile renders tint=accent 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "borderRadius": 10,
+        "justifyContent": "center",
+      },
+      {
+        "backgroundColor": "rgba(15, 118, 110, 0.10)",
+        "height": 32,
+        "width": 32,
+      },
+      undefined,
+    ]
+  }
+>
+  <Text>
+    ★
+  </Text>
+</View>
+`;
+
+exports[`IconTile renders tint=indigo 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "borderRadius": 10,
+        "justifyContent": "center",
+      },
+      {
+        "backgroundColor": "rgba(79, 70, 229, 0.12)",
+        "height": 32,
+        "width": 32,
+      },
+      undefined,
+    ]
+  }
+>
+  <Text>
+    ★
+  </Text>
+</View>
+`;
+
+exports[`IconTile renders tint=warn 1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "borderRadius": 10,
+        "justifyContent": "center",
+      },
+      {
+        "backgroundColor": "rgba(180, 83, 9, 0.12)",
+        "height": 32,
+        "width": 32,
+      },
+      undefined,
+    ]
+  }
+>
+  <Text>
+    ★
+  </Text>
+</View>
+`;

@@ -1,0 +1,515 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ProfileCard snapshot — Permanent Resident 1`] = `
+<View
+  accessibilityLabel="Edit profile"
+  accessibilityRole="button"
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onBlur={[Function]}
+  onClick={[Function]}
+  onFocus={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    [
+      undefined,
+      false,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 14,
+        },
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "borderRadius": 16,
+          "height": 56,
+          "justifyContent": "center",
+          "overflow": "hidden",
+          "width": 56,
+        }
+      }
+    >
+      <RNSVGSvgView
+        bbHeight={56}
+        bbWidth={56}
+        focusable={false}
+        height={56}
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "flex": 0,
+              "height": 56,
+              "width": 56,
+            },
+          ]
+        }
+        width={56}
+      >
+        <RNSVGGroup
+          fill={
+            {
+              "payload": 4278190080,
+              "type": 0,
+            }
+          }
+        >
+          <RNSVGDefs>
+            <RNSVGLinearGradient
+              gradient={
+                [
+                  0,
+                  -136983,
+                  1,
+                  -79158,
+                ]
+              }
+              gradientTransform={null}
+              gradientUnits={0}
+              name="profileAvatarGradient"
+              x1="0"
+              x2="1"
+              y1="0"
+              y2="1"
+            />
+          </RNSVGDefs>
+          <RNSVGRect
+            fill={
+              {
+                "brushRef": "profileAvatarGradient",
+                "type": 1,
+              }
+            }
+            height={56}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            width={56}
+            x="0"
+            y="0"
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": "#8a1418",
+            "fontSize": 20,
+            "fontWeight": "700",
+          }
+        }
+      >
+        VS
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "flex": 1,
+        }
+      }
+    >
+      <Text
+        numberOfLines={1}
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 16,
+            "fontWeight": "700",
+          }
+        }
+      >
+        Vigneash Sundararajan
+      </Text>
+      <Text
+        numberOfLines={1}
+        style={
+          {
+            "color": "#475569",
+            "fontSize": 12,
+            "marginTop": 2,
+          }
+        }
+      >
+        v@ex.com
+      </Text>
+      <View
+        style={
+          [
+            {
+              "alignSelf": "flex-start",
+              "borderRadius": 24,
+              "paddingHorizontal": 8,
+              "paddingVertical": 2,
+            },
+            {
+              "backgroundColor": "rgba(15, 118, 110, 0.10)",
+            },
+            {
+              "marginTop": 8,
+            },
+          ]
+        }
+      >
+        <Text
+          style={
+            [
+              {
+                "fontSize": 11,
+                "fontWeight": "700",
+                "letterSpacing": 0.4,
+              },
+              {
+                "color": "#0f766e",
+              },
+            ]
+          }
+        >
+          Permanent Resident · since Mar 2024
+        </Text>
+      </View>
+    </View>
+    <Text
+      allowFontScaling={false}
+      selectable={false}
+      style={
+        [
+          {
+            "color": "#94a3b8",
+            "fontSize": 20,
+          },
+          {
+            "marginLeft": 4,
+          },
+          {
+            "fontFamily": "Ionicons",
+            "fontStyle": "normal",
+            "fontWeight": "normal",
+          },
+          {},
+        ]
+      }
+    >
+      
+    </Text>
+  </View>
+</View>
+`;
+
+exports[`ProfileCard snapshot — Pre-PR 1`] = `
+<View
+  accessibilityLabel="Edit profile"
+  accessibilityRole="button"
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onBlur={[Function]}
+  onClick={[Function]}
+  onFocus={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    [
+      undefined,
+      false,
+    ]
+  }
+>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 14,
+        },
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "borderRadius": 16,
+          "height": 56,
+          "justifyContent": "center",
+          "overflow": "hidden",
+          "width": 56,
+        }
+      }
+    >
+      <RNSVGSvgView
+        bbHeight={56}
+        bbWidth={56}
+        focusable={false}
+        height={56}
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "flex": 0,
+              "height": 56,
+              "width": 56,
+            },
+          ]
+        }
+        width={56}
+      >
+        <RNSVGGroup
+          fill={
+            {
+              "payload": 4278190080,
+              "type": 0,
+            }
+          }
+        >
+          <RNSVGDefs>
+            <RNSVGLinearGradient
+              gradient={
+                [
+                  0,
+                  -136983,
+                  1,
+                  -79158,
+                ]
+              }
+              gradientTransform={null}
+              gradientUnits={0}
+              name="profileAvatarGradient"
+              x1="0"
+              x2="1"
+              y1="0"
+              y2="1"
+            />
+          </RNSVGDefs>
+          <RNSVGRect
+            fill={
+              {
+                "brushRef": "profileAvatarGradient",
+                "type": 1,
+              }
+            }
+            height={56}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            width={56}
+            x="0"
+            y="0"
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": "#8a1418",
+            "fontSize": 20,
+            "fontWeight": "700",
+          }
+        }
+      >
+        VS
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "flex": 1,
+        }
+      }
+    >
+      <Text
+        numberOfLines={1}
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 16,
+            "fontWeight": "700",
+          }
+        }
+      >
+        Vigneash Sundararajan
+      </Text>
+      <Text
+        numberOfLines={1}
+        style={
+          {
+            "color": "#475569",
+            "fontSize": 12,
+            "marginTop": 2,
+          }
+        }
+      >
+        v@ex.com
+      </Text>
+      <View
+        style={
+          [
+            {
+              "alignSelf": "flex-start",
+              "borderRadius": 24,
+              "paddingHorizontal": 8,
+              "paddingVertical": 2,
+            },
+            {
+              "backgroundColor": "rgba(180, 83, 9, 0.12)",
+            },
+            {
+              "marginTop": 8,
+            },
+          ]
+        }
+      >
+        <Text
+          style={
+            [
+              {
+                "fontSize": 11,
+                "fontWeight": "700",
+                "letterSpacing": 0.4,
+              },
+              {
+                "color": "#b45309",
+              },
+            ]
+          }
+        >
+          Pre-PR
+        </Text>
+      </View>
+    </View>
+    <Text
+      allowFontScaling={false}
+      selectable={false}
+      style={
+        [
+          {
+            "color": "#94a3b8",
+            "fontSize": 20,
+          },
+          {
+            "marginLeft": 4,
+          },
+          {
+            "fontFamily": "Ionicons",
+            "fontStyle": "normal",
+            "fontWeight": "normal",
+          },
+          {},
+        ]
+      }
+    >
+      
+    </Text>
+  </View>
+</View>
+`;

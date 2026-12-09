@@ -1,0 +1,2080 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>ccDaysTracker — modern redesign</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f3f4f8;
+            --surface: #ffffff;
+            --surface-2: #f7f7fb;
+            --ink: #0f172a;
+            --ink-2: #475569;
+            --ink-3: #94a3b8;
+            --line: #e6e8ef;
+            --brand: #d8232a;
+            /* maple red */
+            --brand-ink: #8a1418;
+            --brand-soft: #fde8e9;
+            --accent: #0f766e;
+            /* teal accent for PR */
+            --warn: #b45309;
+            --success: #16a34a;
+            --indigo: #4f46e5;
+            --shadow-1: 0 1px 2px rgba(15, 23, 42, .06), 0 1px 1px rgba(15, 23, 42, .04);
+            --shadow-2: 0 8px 24px rgba(15, 23, 42, .08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            background:
+                radial-gradient(1200px 600px at 10% -10%, #eef2ff 0%, transparent 60%),
+                radial-gradient(900px 600px at 100% 10%, #fef2f2 0%, transparent 55%),
+                #eef0f5;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--ink);
+            min-height: 100vh;
+        }
+
+        .stage {
+            display: grid;
+            grid-template-columns: repeat(2, max-content);
+            gap: 32px 26px;
+            padding: 32px 24px 40px;
+            justify-content: center;
+            align-items: start;
+            width: max-content;
+            margin: 0 auto;
+        }
+
+        .frame-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .frame-label {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--ink-2);
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+
+        /* Phone frame */
+        .phone {
+            width: 330px;
+            height: 720px;
+            background: var(--bg);
+            border-radius: 40px;
+            border: 8px solid #111827;
+            box-shadow: var(--shadow-2), 0 0 0 1px #000 inset;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .notch {
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 28px;
+            background: #111827;
+            border-radius: 0 0 18px 18px;
+            z-index: 30;
+        }
+
+        .status-bar {
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 26px 0 24px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--ink);
+            background: transparent;
+            z-index: 20;
+        }
+
+        .status-bar .right {
+            display: inline-flex;
+            gap: 6px;
+            align-items: center;
+            color: var(--ink);
+        }
+
+        .status-bar svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .screen {
+            flex: 1;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ---- Dashboard ---- */
+        .scroll {
+            flex: 1;
+            overflow-y: auto;
+            padding: 4px 18px 100px;
+        }
+
+        .greeting {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 6px 4px 14px;
+        }
+
+        .greeting h1 {
+            font-size: 13px;
+            color: var(--ink-3);
+            margin: 0;
+            font-weight: 600;
+            letter-spacing: .02em;
+        }
+
+        .greeting h2 {
+            font-size: 20px;
+            margin: 2px 0 0;
+            font-weight: 700;
+        }
+
+        .avatar {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #fee2e2, #fecaca);
+            color: var(--brand-ink);
+            font-weight: 700;
+            font-size: 14px;
+            display: grid;
+            place-items: center;
+            box-shadow: var(--shadow-1);
+        }
+
+        /* Hero progress card */
+        .hero {
+            background: linear-gradient(160deg, #ffffff 0%, #fafbff 100%);
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            padding: 22px 20px 18px;
+            box-shadow: var(--shadow-1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            right: -50px;
+            top: -50px;
+            width: 180px;
+            height: 180px;
+            background: radial-gradient(circle, rgba(216, 35, 42, .08), transparent 60%);
+            pointer-events: none;
+        }
+
+        .ring-wrap {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .ring {
+            position: relative;
+            width: 132px;
+            height: 132px;
+            flex-shrink: 0;
+        }
+
+        .ring svg {
+            transform: rotate(-90deg);
+        }
+
+        .ring .num {
+            position: absolute;
+            inset: 0;
+            display: grid;
+            place-items: center;
+            text-align: center;
+        }
+
+        .ring .num .big {
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: -.02em;
+            line-height: 1;
+        }
+
+        .ring .num .small {
+            font-size: 11px;
+            color: var(--ink-3);
+            margin-top: 4px;
+            font-weight: 600;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+
+        .hero-side .label {
+            font-size: 11px;
+            color: var(--ink-3);
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            font-weight: 700;
+        }
+
+        .hero-side .v {
+            font-size: 18px;
+            font-weight: 700;
+            margin: 4px 0 12px;
+        }
+
+        .hero-side .v small {
+            font-size: 12px;
+            color: var(--ink-2);
+            font-weight: 500;
+        }
+
+        .eligible-date {
+            margin-top: 16px;
+            background: var(--brand-soft);
+            color: var(--brand-ink);
+            border-radius: 14px;
+            padding: 12px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .eligible-date .date {
+            font-weight: 800;
+        }
+
+        /* Status pill row */
+        .status-row {
+            display: flex;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .status-pill {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            padding: 8px 12px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--ink-2);
+            box-shadow: var(--shadow-1);
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--success);
+            box-shadow: 0 0 0 3px rgba(22, 163, 74, .18);
+        }
+
+        .dot.amber {
+            background: var(--warn);
+            box-shadow: 0 0 0 3px rgba(180, 83, 9, .18);
+        }
+
+        /* Breakdown cards */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .stat-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 14px 14px 12px;
+            box-shadow: var(--shadow-1);
+        }
+
+        .stat-card .top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .stat-card .lbl {
+            font-size: 11px;
+            color: var(--ink-3);
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            font-weight: 700;
+        }
+
+        .stat-card .ico {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            display: grid;
+            place-items: center;
+        }
+
+        .stat-card.pr .ico {
+            background: rgba(15, 118, 110, .1);
+            color: var(--accent);
+        }
+
+        .stat-card.tr .ico {
+            background: rgba(180, 83, 9, .12);
+            color: var(--warn);
+        }
+
+        .stat-card .val {
+            font-size: 24px;
+            font-weight: 800;
+            margin-top: 8px;
+            letter-spacing: -.01em;
+        }
+
+        .stat-card .sub {
+            font-size: 11px;
+            color: var(--ink-3);
+            margin-top: 2px;
+            font-weight: 500;
+        }
+
+        .barbg {
+            background: #eef0f5;
+            border-radius: 999px;
+            height: 5px;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+
+        .bar {
+            height: 100%;
+            border-radius: 999px;
+        }
+
+        .stat-card.pr .bar {
+            background: var(--accent);
+            width: 58%;
+        }
+
+        .stat-card.tr .bar {
+            background: var(--warn);
+            width: 100%;
+        }
+
+        /* Section heading */
+        .section-h {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 22px 4px 10px;
+        }
+
+        .section-h h3 {
+            font-size: 15px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .section-h a {
+            font-size: 12px;
+            color: var(--indigo);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        /* Trip cards */
+        .trips {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .trip {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 14px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: var(--shadow-1);
+        }
+
+        .trip .flag {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: var(--surface-2);
+            display: grid;
+            place-items: center;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .trip .meta {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .trip .meta .t {
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .trip .meta .s {
+            font-size: 12px;
+            color: var(--ink-2);
+            margin-top: 2px;
+        }
+
+        .trip .right {
+            text-align: right;
+        }
+
+        .trip .right .d {
+            font-size: 16px;
+            font-weight: 800;
+        }
+
+        .trip .right .l {
+            font-size: 10px;
+            color: var(--ink-3);
+            text-transform: uppercase;
+            letter-spacing: .06em;
+            font-weight: 700;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 2px 8px;
+            font-size: 10px;
+            font-weight: 700;
+            border-radius: 999px;
+            letter-spacing: .04em;
+        }
+
+        .badge.pr {
+            background: rgba(15, 118, 110, .12);
+            color: var(--accent);
+        }
+
+        .badge.tr {
+            background: rgba(180, 83, 9, .12);
+            color: var(--warn);
+        }
+
+        .badge.open {
+            background: rgba(79, 70, 229, .12);
+            color: var(--indigo);
+        }
+
+        /* FAB */
+        .fab {
+            position: absolute;
+            right: 18px;
+            bottom: 88px;
+            width: 56px;
+            height: 56px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, var(--brand) 0%, #b91c1c 100%);
+            color: #fff;
+            display: grid;
+            place-items: center;
+            box-shadow: 0 12px 24px rgba(216, 35, 42, .35);
+            z-index: 5;
+        }
+
+        /* Bottom nav */
+        .nav {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 76px;
+            background: rgba(255, 255, 255, .92);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--line);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            z-index: 4;
+        }
+
+        .nav .item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            color: var(--ink-3);
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .nav .item.active {
+            color: var(--brand);
+        }
+
+        .nav .item svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        /* ---- Calendar / timeline screen ---- */
+        .yearbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 6px 4px 12px;
+        }
+
+        .yearbar .pill {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            padding: 6px 10px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--ink-2);
+            display: inline-flex;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .legend {
+            display: flex;
+            gap: 12px;
+            padding: 0 4px 12px;
+            font-size: 11px;
+            color: var(--ink-2);
+        }
+
+        .legend span {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .legend i {
+            width: 10px;
+            height: 10px;
+            border-radius: 3px;
+            display: inline-block;
+        }
+
+        .legend i.inc {
+            background: #c7d2fe;
+        }
+
+        .legend i.in {
+            background: var(--indigo);
+        }
+
+        .legend i.out {
+            background: #e5e7eb;
+        }
+
+        .months {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .month {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 12px;
+            box-shadow: var(--shadow-1);
+        }
+
+        .month h4 {
+            font-size: 12px;
+            margin: 0 0 8px;
+            color: var(--ink-2);
+            font-weight: 700;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+
+        .heat {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 3px;
+        }
+
+        .heat span {
+            aspect-ratio: 1/1;
+            border-radius: 3px;
+            background: #e5e7eb;
+        }
+
+        .summary-card {
+            margin-top: 16px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #fff;
+            border-radius: 20px;
+            padding: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: var(--shadow-2);
+        }
+
+        .summary-card .l {
+            font-size: 11px;
+            opacity: .7;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            font-weight: 700;
+        }
+
+        .summary-card .v {
+            font-size: 26px;
+            font-weight: 800;
+            margin-top: 4px;
+        }
+
+        .summary-card .v small {
+            font-size: 12px;
+            opacity: .7;
+            font-weight: 500;
+        }
+
+        .summary-card .ico {
+            width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, .1);
+            display: grid;
+            place-items: center;
+        }
+
+        /* ---- Settings ---- */
+        .settings-header {
+            padding: 8px 4px 18px;
+        }
+
+        .settings-header h2 {
+            font-size: 22px;
+            margin: 0;
+            font-weight: 800;
+            letter-spacing: -.01em;
+        }
+
+        .settings-header p {
+            font-size: 13px;
+            color: var(--ink-2);
+            margin: 4px 0 0;
+        }
+
+        .profile-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 18px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            box-shadow: var(--shadow-1);
+        }
+
+        .profile-card .avatar-lg {
+            width: 56px;
+            height: 56px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, #fde8e9, #fecaca);
+            color: var(--brand-ink);
+            font-weight: 800;
+            font-size: 18px;
+            display: grid;
+            place-items: center;
+        }
+
+        .profile-card .name {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .profile-card .email {
+            font-size: 12px;
+            color: var(--ink-2);
+            margin-top: 2px;
+        }
+
+        .profile-card .badge {
+            margin-top: 6px;
+        }
+
+        .group {
+            margin-top: 18px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            box-shadow: var(--shadow-1);
+            overflow: hidden;
+        }
+
+        .group .row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--line);
+            cursor: pointer;
+        }
+
+        .group .row:last-child {
+            border-bottom: 0;
+        }
+
+        .group .row .ico {
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            background: var(--surface-2);
+            display: grid;
+            place-items: center;
+            color: var(--ink-2);
+        }
+
+        .group .row .lbl {
+            flex: 1;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .group .row .val {
+            font-size: 13px;
+            color: var(--ink-3);
+            font-weight: 500;
+        }
+
+        .group .row .chev {
+            color: var(--ink-3);
+        }
+
+        .group .row .switch {
+            width: 36px;
+            height: 22px;
+            border-radius: 999px;
+            background: var(--accent);
+            position: relative;
+        }
+
+        .group .row .switch::after {
+            content: '';
+            position: absolute;
+            right: 2px;
+            top: 2px;
+            width: 18px;
+            height: 18px;
+            background: #fff;
+            border-radius: 50%;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, .2);
+        }
+
+        .group .row.danger .ico {
+            background: rgba(216, 35, 42, .1);
+            color: var(--brand);
+        }
+
+        .group .row.danger .lbl {
+            color: var(--brand);
+        }
+
+        .section-title {
+            font-size: 11px;
+            color: var(--ink-3);
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            font-weight: 700;
+            margin: 22px 4px 8px;
+        }
+
+        /* Icons */
+        .ic {
+            width: 18px;
+            height: 18px;
+            stroke-width: 2;
+        }
+
+        /* ---- Insights screen ---- */
+        .insight-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 16px;
+            box-shadow: var(--shadow-1);
+            margin-top: 14px;
+        }
+
+        .insight-card .head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        .insight-card .head h4 {
+            margin: 0;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .insight-card .head .meta {
+            font-size: 11px;
+            color: var(--ink-3);
+            font-weight: 600;
+        }
+
+        /* Pace prediction card (dark hero) */
+        .pace-card {
+            background: linear-gradient(135deg, #1e1b4b 0%, #4338ca 100%);
+            color: #fff;
+            border-radius: 22px;
+            padding: 18px;
+            box-shadow: var(--shadow-2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pace-card::after {
+            content: '';
+            position: absolute;
+            right: -30px;
+            bottom: -40px;
+            width: 160px;
+            height: 160px;
+            background: radial-gradient(circle, rgba(255, 255, 255, .12), transparent 60%);
+        }
+
+        .pace-card .l {
+            font-size: 11px;
+            opacity: .75;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            font-weight: 700;
+        }
+
+        .pace-card .v {
+            font-size: 24px;
+            font-weight: 800;
+            margin-top: 4px;
+        }
+
+        .pace-card .v small {
+            font-size: 12px;
+            opacity: .8;
+            font-weight: 500;
+        }
+
+        .pace-card .row2 {
+            display: flex;
+            gap: 14px;
+            margin-top: 14px;
+        }
+
+        .pace-card .row2 .item {
+            flex: 1;
+            background: rgba(255, 255, 255, .08);
+            border-radius: 12px;
+            padding: 10px 12px;
+        }
+
+        .pace-card .row2 .item .k {
+            font-size: 10px;
+            opacity: .7;
+            text-transform: uppercase;
+            letter-spacing: .06em;
+            font-weight: 700;
+        }
+
+        .pace-card .row2 .item .vv {
+            font-size: 16px;
+            font-weight: 800;
+            margin-top: 2px;
+        }
+
+        /* Bar chart (days per year) */
+        .bars {
+            display: flex;
+            align-items: flex-end;
+            gap: 10px;
+            height: 150px;
+            padding: 18px 4px 0;
+        }
+
+        .bars .col {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            height: 100%;
+            justify-content: flex-end;
+        }
+
+        .bars .col .bar-stack {
+            width: 100%;
+            border-radius: 8px 8px 4px 4px;
+            background: #eef0f5;
+            display: flex;
+            flex-direction: column-reverse;
+            position: relative;
+        }
+
+        .bars .col .pr-seg {
+            background: linear-gradient(180deg, #0f766e, #0d6b62);
+            width: 100%;
+        }
+
+        .bars .col .tr-seg {
+            background: linear-gradient(180deg, #f59e0b, #d97706);
+            width: 100%;
+        }
+
+        .bars .col .pr-seg:first-child,
+        .bars .col .tr-seg:first-child {
+            border-radius: 0 0 4px 4px;
+        }
+
+        .bars .col .pr-seg:last-child,
+        .bars .col .tr-seg:last-child {
+            border-radius: 8px 8px 0 0;
+        }
+
+        .bars .col .lbl {
+            font-size: 10px;
+            color: var(--ink-3);
+            font-weight: 700;
+        }
+
+        .bars .col .num {
+            font-size: 11px;
+            color: var(--ink-2);
+            font-weight: 700;
+            position: absolute;
+            top: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+            z-index: 2;
+        }
+
+        .chart-legend {
+            display: flex;
+            gap: 14px;
+            justify-content: center;
+            margin-top: 10px;
+            font-size: 11px;
+            color: var(--ink-2);
+            font-weight: 600;
+        }
+
+        .chart-legend i {
+            width: 10px;
+            height: 10px;
+            border-radius: 3px;
+            display: inline-block;
+            margin-right: 5px;
+            vertical-align: middle;
+        }
+
+        /* Stat tile grid */
+        .stat-tiles {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .stat-tile {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 12px 14px;
+            box-shadow: var(--shadow-1);
+        }
+
+        .stat-tile .ico-sm {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: var(--surface-2);
+            color: var(--ink-2);
+            display: grid;
+            place-items: center;
+        }
+
+        .stat-tile .v {
+            font-size: 20px;
+            font-weight: 800;
+            margin-top: 8px;
+            letter-spacing: -.01em;
+        }
+
+        .stat-tile .l {
+            font-size: 11px;
+            color: var(--ink-3);
+            margin-top: 2px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+        }
+
+        .stat-tile.streak .ico-sm {
+            background: rgba(216, 35, 42, .1);
+            color: var(--brand);
+        }
+
+        .stat-tile.trips .ico-sm {
+            background: rgba(79, 70, 229, .1);
+            color: var(--indigo);
+        }
+
+        .stat-tile.avg .ico-sm {
+            background: rgba(15, 118, 110, .1);
+            color: var(--accent);
+        }
+
+        .stat-tile.long .ico-sm {
+            background: rgba(180, 83, 9, .12);
+            color: var(--warn);
+        }
+
+        /* Top destinations list */
+        .dest-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .dest-row:last-child {
+            border-bottom: 0;
+        }
+
+        .dest-row .flag-sm {
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            background: var(--surface-2);
+            display: grid;
+            place-items: center;
+            font-size: 17px;
+        }
+
+        .dest-row .name {
+            flex: 1;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .dest-row .bar-wrap {
+            flex: 1.4;
+            height: 6px;
+            background: #eef0f5;
+            border-radius: 999px;
+            overflow: hidden;
+            margin: 0 8px;
+        }
+
+        .dest-row .bar-wrap>i {
+            display: block;
+            height: 100%;
+            background: linear-gradient(90deg, var(--indigo), #7c3aed);
+            border-radius: 999px;
+        }
+
+        .dest-row .count {
+            font-size: 12px;
+            color: var(--ink-2);
+            font-weight: 700;
+            min-width: 38px;
+            text-align: right;
+        }
+
+        /* Tax-residency callout */
+        .tax-card {
+            background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+            border: 1px solid #a7f3d0;
+            border-radius: 16px;
+            padding: 14px;
+            margin-top: 14px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .tax-card .ico {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            background: #10b981;
+            color: #fff;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
+
+        .tax-card .t {
+            font-size: 13px;
+            font-weight: 700;
+            color: #065f46;
+        }
+
+        .tax-card .s {
+            font-size: 11px;
+            color: #047857;
+            margin-top: 2px;
+        }
+
+        /* 5-year window slider visualization */
+        .window-viz {
+            margin-top: 12px;
+            position: relative;
+            height: 56px;
+        }
+
+        .window-viz .timeline {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 26px;
+            height: 6px;
+            background: #eef0f5;
+            border-radius: 999px;
+        }
+
+        .window-viz .window {
+            position: absolute;
+            left: 18%;
+            right: 6%;
+            top: 22px;
+            height: 14px;
+            background: rgba(216, 35, 42, .15);
+            border: 1.5px solid var(--brand);
+            border-radius: 999px;
+        }
+
+        .window-viz .marker {
+            position: absolute;
+            top: 8px;
+            width: 2px;
+            height: 40px;
+            background: var(--indigo);
+        }
+
+        .window-viz .marker::after {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--indigo);
+            border: 2px solid #fff;
+            box-shadow: 0 0 0 1px var(--indigo);
+        }
+
+        .window-viz .yr-label {
+            position: absolute;
+            bottom: 0;
+            font-size: 10px;
+            color: var(--ink-3);
+            font-weight: 700;
+            transform: translateX(-50%);
+        }
+
+        /* Hide scrollbars cleanly */
+        .scroll::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="stage">
+
+        <!-- =================== DASHBOARD =================== -->
+        <div class="frame-wrap">
+            <div class="phone">
+                <div class="notch"></div>
+                <div class="screen">
+                    <div class="status-bar">
+                        <span>9:41</span>
+                        <span class="right">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M2 8a10 10 0 0 1 20 0" />
+                                <path d="M5 11a7 7 0 0 1 14 0" />
+                                <path d="M8.5 14a3.5 3.5 0 0 1 7 0" />
+                                <circle cx="12" cy="17" r="1.5" fill="currentColor" />
+                            </svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M2 17h20v3H2z" opacity=".3" />
+                                <path d="M2 11h16v9H2z" />
+                            </svg>
+                        </span>
+                    </div>
+
+                    <div class="scroll">
+                        <div class="greeting">
+                            <div>
+                                <h1>Good morning,</h1>
+                                <h2>Vigneash 🇨🇦</h2>
+                            </div>
+                            <div class="avatar">VS</div>
+                        </div>
+
+                        <!-- Hero with progress ring -->
+                        <div class="hero">
+                            <div class="ring-wrap">
+                                <div class="ring">
+                                    <svg width="132" height="132" viewBox="0 0 132 132">
+                                        <circle cx="66" cy="66" r="58" stroke="#eef0f5" stroke-width="12" fill="none" />
+                                        <circle cx="66" cy="66" r="58" stroke="url(#g1)" stroke-width="12" fill="none"
+                                            stroke-linecap="round" stroke-dasharray="364.4" stroke-dashoffset="76.5" />
+                                        <defs>
+                                            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                                                <stop offset="0%" stop-color="#d8232a" />
+                                                <stop offset="100%" stop-color="#7f1d1d" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                    <div class="num">
+                                        <div>
+                                            <div class="big">829.5</div>
+                                            <div class="small">of 1,095</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="hero-side">
+                                    <div class="label">Days remaining</div>
+                                    <div class="v">265.5 <small>days</small></div>
+                                    <div class="label">Progress</div>
+                                    <div class="v">76% <small>complete</small></div>
+                                </div>
+                            </div>
+                            <div class="eligible-date">
+                                <span>🍁 Earliest eligible date</span>
+                                <span class="date">Mar 1, 2027</span>
+                            </div>
+                        </div>
+
+                        <div class="status-row">
+                            <span class="status-pill"><span class="dot"></span> In Canada · 142 days</span>
+                            <span class="status-pill"><span class="dot amber"></span> 5-yr window</span>
+                        </div>
+
+                        <div class="grid-2">
+                            <div class="stat-card pr">
+                                <div class="top">
+                                    <span class="lbl">PR days</span>
+                                    <span class="ico">
+                                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <path d="M9 12l2 2 4-4" />
+                                            <circle cx="12" cy="12" r="9" />
+                                        </svg>
+                                    </span>
+                                </div>
+                                <div class="val">630</div>
+                                <div class="sub">Credited 1:1</div>
+                                <div class="barbg">
+                                    <div class="bar"></div>
+                                </div>
+                            </div>
+                            <div class="stat-card tr">
+                                <div class="top">
+                                    <span class="lbl">Pre-PR days</span>
+                                    <span class="ico">
+                                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <circle cx="12" cy="12" r="9" />
+                                            <path d="M12 7v5l3 2" />
+                                        </svg>
+                                    </span>
+                                </div>
+                                <div class="val">199.5 <span style="font-size:13px;color:var(--ink-3);">/ 365</span>
+                                </div>
+                                <div class="sub">½ credit · cap 365</div>
+                                <div class="barbg">
+                                    <div class="bar"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-h">
+                            <h3>Recent trips</h3>
+                            <a href="#">See all</a>
+                        </div>
+
+                        <div class="trips">
+                            <div class="trip">
+                                <div class="flag">🇮🇹</div>
+                                <div class="meta">
+                                    <div class="t">Italy · Touring</div>
+                                    <div class="s">Jun 23 → Dec 18, 2022</div>
+                                </div>
+                                <div class="right">
+                                    <div class="d">179<span style="font-size:11px;color:var(--ink-3);">d</span></div>
+                                    <div class="badge tr">Pre-PR</div>
+                                </div>
+                            </div>
+                            <div class="trip">
+                                <div class="flag">🇮🇳</div>
+                                <div class="meta">
+                                    <div class="t">India · Family</div>
+                                    <div class="s">Jan 18 → May 27, 2023</div>
+                                </div>
+                                <div class="right">
+                                    <div class="d">130<span style="font-size:11px;color:var(--ink-3);">d</span></div>
+                                    <div class="badge tr">Pre-PR</div>
+                                </div>
+                            </div>
+                            <div class="trip">
+                                <div class="flag">🇺🇸</div>
+                                <div class="meta">
+                                    <div class="t">United States · Work</div>
+                                    <div class="s">Feb 04 → Feb 14, 2026</div>
+                                </div>
+                                <div class="right">
+                                    <div class="d">10<span style="font-size:11px;color:var(--ink-3);">d</span></div>
+                                    <div class="badge pr">PR</div>
+                                </div>
+                            </div>
+                            <div class="trip">
+                                <div class="flag">✈️</div>
+                                <div class="meta">
+                                    <div class="t">Currently outside Canada</div>
+                                    <div class="s">Since May 30, 2026</div>
+                                </div>
+                                <div class="right">
+                                    <div class="d">8<span style="font-size:11px;color:var(--ink-3);">d</span></div>
+                                    <div class="badge open">Open</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fab">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round">
+                            <path d="M12 5v14M5 12h14" />
+                        </svg>
+                    </div>
+
+                    <div class="nav">
+                        <div class="item active">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 12l9-9 9 9" />
+                                <path d="M5 10v10h14V10" />
+                            </svg>
+                            <span>Home</span>
+                        </div>
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M16 3v4M8 3v4M3 10h18" />
+                            </svg>
+                            <span>Calendar</span>
+                        </div>
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 17l6-6 4 4 8-8" />
+                                <path d="M14 7h7v7" />
+                            </svg>
+                            <span>Insights</span>
+                        </div>
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 21c0-4 4-7 8-7s8 3 8 7" />
+                            </svg>
+                            <span>Profile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="frame-label">Dashboard</div>
+        </div>
+
+        <!-- =================== CALENDAR / TIMELINE =================== -->
+        <div class="frame-wrap">
+            <div class="phone">
+                <div class="notch"></div>
+                <div class="screen">
+                    <div class="status-bar">
+                        <span>9:41</span>
+                        <span class="right">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M2 8a10 10 0 0 1 20 0" />
+                                <path d="M5 11a7 7 0 0 1 14 0" />
+                                <path d="M8.5 14a3.5 3.5 0 0 1 7 0" />
+                                <circle cx="12" cy="17" r="1.5" fill="currentColor" />
+                            </svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M2 17h20v3H2z" opacity=".3" />
+                                <path d="M2 11h16v9H2z" />
+                            </svg>
+                        </span>
+                    </div>
+
+                    <div class="scroll">
+                        <div class="greeting">
+                            <div>
+                                <h1>Presence calendar</h1>
+                                <h2>2026 · Year overview</h2>
+                            </div>
+                            <div class="avatar"
+                                style="background:linear-gradient(135deg,#e0e7ff,#c7d2fe);color:#3730a3;">YR</div>
+                        </div>
+
+                        <div class="summary-card">
+                            <div>
+                                <div class="l">In Canada this year</div>
+                                <div class="v">142 <small>/ 159 days</small></div>
+                            </div>
+                            <div class="ico">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff"
+                                    stroke-width="2">
+                                    <path d="M12 2l2 4 5 .7-3.5 3.4.8 4.9L12 12.8 7.7 15l.8-4.9L5 6.7 10 6z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="yearbar" style="margin-top:18px;">
+                            <span class="pill">◀ 2025</span>
+                            <span class="pill"
+                                style="background:var(--brand);color:#fff;border-color:var(--brand);">2026</span>
+                            <span class="pill">2027 ▶</span>
+                        </div>
+
+                        <div class="legend">
+                            <span><i class="in"></i> In Canada</span>
+                            <span><i class="inc"></i> Travel day</span>
+                            <span><i class="out"></i> Outside</span>
+                        </div>
+
+                        <div class="months">
+                            <div class="month">
+                                <h4>Jan</h4>
+                                <div class="heat" id="m1"></div>
+                            </div>
+                            <div class="month">
+                                <h4>Feb</h4>
+                                <div class="heat" id="m2"></div>
+                            </div>
+                            <div class="month">
+                                <h4>Mar</h4>
+                                <div class="heat" id="m3"></div>
+                            </div>
+                            <div class="month">
+                                <h4>Apr</h4>
+                                <div class="heat" id="m4"></div>
+                            </div>
+                            <div class="month">
+                                <h4>May</h4>
+                                <div class="heat" id="m5"></div>
+                            </div>
+                            <div class="month">
+                                <h4>Jun</h4>
+                                <div class="heat" id="m6"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fab">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round">
+                            <path d="M12 5v14M5 12h14" />
+                        </svg>
+                    </div>
+
+                    <div class="nav">
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 12l9-9 9 9" />
+                                <path d="M5 10v10h14V10" />
+                            </svg>
+                            <span>Home</span>
+                        </div>
+                        <div class="item active">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M16 3v4M8 3v4M3 10h18" />
+                            </svg>
+                            <span>Calendar</span>
+                        </div>
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 17l6-6 4 4 8-8" />
+                                <path d="M14 7h7v7" />
+                            </svg>
+                            <span>Insights</span>
+                        </div>
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 21c0-4 4-7 8-7s8 3 8 7" />
+                            </svg>
+                            <span>Profile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="frame-label">Calendar / timeline</div>
+        </div>
+
+        <!-- =================== PROFILE / SETTINGS =================== -->
+        <div class="frame-wrap">
+            <div class="phone">
+                <div class="notch"></div>
+                <div class="screen">
+                    <div class="status-bar">
+                        <span>9:41</span>
+                        <span class="right">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M2 8a10 10 0 0 1 20 0" />
+                                <path d="M5 11a7 7 0 0 1 14 0" />
+                                <path d="M8.5 14a3.5 3.5 0 0 1 7 0" />
+                                <circle cx="12" cy="17" r="1.5" fill="currentColor" />
+                            </svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M2 17h20v3H2z" opacity=".3" />
+                                <path d="M2 11h16v9H2z" />
+                            </svg>
+                        </span>
+                    </div>
+
+                    <div class="scroll">
+                        <div class="settings-header">
+                            <h2>Profile</h2>
+                            <p>Manage your account, data and notifications</p>
+                        </div>
+
+                        <div class="profile-card">
+                            <div class="avatar-lg">VS</div>
+                            <div style="flex:1;">
+                                <div class="name">Vigneash Sundararajan</div>
+                                <div class="email">vigneashsundar@live.com</div>
+                                <div class="badge pr" style="margin-top:6px;">Permanent Resident · since Jan 2024</div>
+                            </div>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#94a3b8"
+                                stroke-width="2">
+                                <path d="M9 6l6 6-6 6" />
+                            </svg>
+                        </div>
+
+                        <div class="section-title">Citizenship</div>
+                        <div class="group">
+                            <div class="row">
+                                <div class="ico">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M12 2l2 4 5 .7-3.5 3.4.8 4.9L12 12.8 7.7 15l.8-4.9L5 6.7 10 6z" />
+                                    </svg>
+                                </div>
+                                <div class="lbl">Application target date</div>
+                                <div class="val">Mar 1, 2027</div>
+                                <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M9 6l6 6-6 6" />
+                                </svg>
+                            </div>
+                            <div class="row">
+                                <div class="ico">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <rect x="3" y="5" width="18" height="16" rx="2" />
+                                        <path d="M16 3v4M8 3v4M3 10h18" />
+                                    </svg>
+                                </div>
+                                <div class="lbl">PR granted on</div>
+                                <div class="val">Jan 12, 2024</div>
+                                <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M9 6l6 6-6 6" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="section-title">Preferences</div>
+                        <div class="group">
+                            <div class="row">
+                                <div class="ico">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path
+                                            d="M15 17h5l-1.4-1.4A7 7 0 0 0 19 11a7 7 0 1 0-14 0c0 1.7.6 3.2 1.4 4.6L5 17h5" />
+                                        <path d="M9 17a3 3 0 0 0 6 0" />
+                                    </svg>
+                                </div>
+                                <div class="lbl">Travel reminders</div>
+                                <div class="switch"></div>
+                            </div>
+                            <div class="row">
+                                <div class="ico">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <circle cx="12" cy="12" r="9" />
+                                        <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+                                    </svg>
+                                </div>
+                                <div class="lbl">Appearance</div>
+                                <div class="val">System</div>
+                                <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M9 6l6 6-6 6" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="section-title">Data</div>
+                        <div class="group">
+                            <div class="row">
+                                <div class="ico">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M12 3v12" />
+                                        <path d="M7 10l5 5 5-5" />
+                                        <path d="M5 21h14" />
+                                    </svg>
+                                </div>
+                                <div class="lbl">Export CSV</div>
+                                <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M9 6l6 6-6 6" />
+                                </svg>
+                            </div>
+                            <div class="row">
+                                <div class="ico">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M12 21V9" />
+                                        <path d="M7 14l5-5 5 5" />
+                                        <path d="M5 3h14" />
+                                    </svg>
+                                </div>
+                                <div class="lbl">Import from CBSA</div>
+                                <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M9 6l6 6-6 6" />
+                                </svg>
+                            </div>
+                            <div class="row">
+                                <div class="ico">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M4 7h16" />
+                                        <path d="M10 11v6M14 11v6" />
+                                        <path d="M5 7l1 13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-13" />
+                                        <path d="M9 7V4h6v3" />
+                                    </svg>
+                                </div>
+                                <div class="lbl">Email me a backup</div>
+                                <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M9 6l6 6-6 6" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="section-title">Account</div>
+                        <div class="group">
+                            <div class="row">
+                                <div class="ico">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M15 12H3" />
+                                        <path d="M9 6l-6 6 6 6" />
+                                        <path d="M21 4v16" />
+                                    </svg>
+                                </div>
+                                <div class="lbl">Log out</div>
+                                <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M9 6l6 6-6 6" />
+                                </svg>
+                            </div>
+                            <div class="row danger">
+                                <div class="ico">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M4 7h16" />
+                                        <path d="M10 11v6M14 11v6" />
+                                        <path d="M5 7l1 13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-13" />
+                                        <path d="M9 7V4h6v3" />
+                                    </svg>
+                                </div>
+                                <div class="lbl">Delete account</div>
+                                <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M9 6l6 6-6 6" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="nav">
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 12l9-9 9 9" />
+                                <path d="M5 10v10h14V10" />
+                            </svg>
+                            <span>Home</span>
+                        </div>
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M16 3v4M8 3v4M3 10h18" />
+                            </svg>
+                            <span>Calendar</span>
+                        </div>
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 17l6-6 4 4 8-8" />
+                                <path d="M14 7h7v7" />
+                            </svg>
+                            <span>Insights</span>
+                        </div>
+                        <div class="item active">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 21c0-4 4-7 8-7s8 3 8 7" />
+                            </svg>
+                            <span>Profile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="frame-label">Profile &amp; settings</div>
+        </div>
+
+        <!-- =================== INSIGHTS =================== -->
+        <div class="frame-wrap" id="insights-frame">
+            <div class="phone" style="height:1480px;">
+                <div class="notch"></div>
+                <div class="screen">
+                    <div class="status-bar">
+                        <span>9:41</span>
+                        <span class="right">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M2 8a10 10 0 0 1 20 0" />
+                                <path d="M5 11a7 7 0 0 1 14 0" />
+                                <path d="M8.5 14a3.5 3.5 0 0 1 7 0" />
+                                <circle cx="12" cy="17" r="1.5" fill="currentColor" />
+                            </svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M2 17h20v3H2z" opacity=".3" />
+                                <path d="M2 11h16v9H2z" />
+                            </svg>
+                        </span>
+                    </div>
+
+                    <div class="scroll">
+                        <div class="greeting">
+                            <div>
+                                <h1>Insights</h1>
+                                <h2>Trends &amp; forecasts</h2>
+                            </div>
+                            <div class="avatar"
+                                style="background:linear-gradient(135deg,#dcfce7,#bbf7d0);color:#065f46;">📊</div>
+                        </div>
+
+                        <!-- Forecast hero -->
+                        <div class="pace-card">
+                            <div class="l">At your current pace</div>
+                            <div class="v">Eligible <small>by</small> Mar 1, 2027</div>
+                            <div class="row2">
+                                <div class="item">
+                                    <div class="k">Avg / month</div>
+                                    <div class="vv">26 days</div>
+                                </div>
+                                <div class="item">
+                                    <div class="k">If you stay put</div>
+                                    <div class="vv">Nov 8, 2026</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Days per year bar chart -->
+                        <div class="insight-card">
+                            <div class="head">
+                                <h4>Days in Canada by year</h4>
+                                <span class="meta">last 5 yrs</span>
+                            </div>
+                            <div class="bars">
+                                <div class="col">
+                                    <div class="bar-stack" style="height:70px;">
+                                        <span class="num">186</span>
+                                        <div class="tr-seg" style="height:100%;"></div>
+                                    </div>
+                                    <span class="lbl">2022</span>
+                                </div>
+                                <div class="col">
+                                    <div class="bar-stack" style="height:90px;">
+                                        <span class="num">235</span>
+                                        <div class="tr-seg" style="height:100%;"></div>
+                                    </div>
+                                    <span class="lbl">2023</span>
+                                </div>
+                                <div class="col">
+                                    <div class="bar-stack" style="height:118px;">
+                                        <span class="num">324</span>
+                                        <div class="pr-seg" style="height:70px;"></div>
+                                        <div class="tr-seg" style="height:48px;"></div>
+                                    </div>
+                                    <span class="lbl">2024</span>
+                                </div>
+                                <div class="col">
+                                    <div class="bar-stack" style="height:130px;">
+                                        <span class="num">348</span>
+                                        <div class="pr-seg" style="height:100%;"></div>
+                                    </div>
+                                    <span class="lbl">2025</span>
+                                </div>
+                                <div class="col">
+                                    <div class="bar-stack" style="height:54px;">
+                                        <span class="num">142</span>
+                                        <div class="pr-seg" style="height:100%;"></div>
+                                    </div>
+                                    <span class="lbl">2026</span>
+                                </div>
+                            </div>
+                            <div class="chart-legend">
+                                <span><i style="background:#0f766e"></i>PR days</span>
+                                <span><i style="background:#f59e0b"></i>Pre-PR days</span>
+                            </div>
+                        </div>
+
+                        <!-- 5-year rolling window visualization -->
+                        <div class="insight-card">
+                            <div class="head">
+                                <h4>5-year rolling window</h4>
+                                <span class="meta">today</span>
+                            </div>
+                            <div class="window-viz">
+                                <div class="timeline"></div>
+                                <div class="window"></div>
+                                <div class="marker" style="left:80%;"></div>
+                                <div class="yr-label" style="left:6%;">2021</div>
+                                <div class="yr-label" style="left:30%;">2023</div>
+                                <div class="yr-label" style="left:55%;">2024</div>
+                                <div class="yr-label" style="left:80%;">Today</div>
+                                <div class="yr-label" style="left:94%;color:var(--brand);">Apply</div>
+                            </div>
+                            <div style="font-size:11px;color:var(--ink-2);margin-top:8px;line-height:1.45;">
+                                Only days inside the red window count. Older days drop off the back as time moves
+                                forward.
+                            </div>
+                        </div>
+
+                        <!-- Stat tiles -->
+                        <div class="stat-tiles">
+                            <div class="stat-tile streak">
+                                <div class="ico-sm">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M12 2s5 5 5 10a5 5 0 0 1-10 0c0-5 5-10 5-10z" />
+                                    </svg>
+                                </div>
+                                <div class="v">214d</div>
+                                <div class="l">Longest streak in Canada</div>
+                            </div>
+                            <div class="stat-tile trips">
+                                <div class="ico-sm">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M2 12l20-9-4 20-5-8-11-3z" />
+                                    </svg>
+                                </div>
+                                <div class="v">14</div>
+                                <div class="l">Total trips abroad</div>
+                            </div>
+                            <div class="stat-tile avg">
+                                <div class="ico-sm">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <circle cx="12" cy="12" r="9" />
+                                        <path d="M12 7v5l3 2" />
+                                    </svg>
+                                </div>
+                                <div class="v">21d</div>
+                                <div class="l">Average trip length</div>
+                            </div>
+                            <div class="stat-tile long">
+                                <div class="ico-sm">
+                                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M3 12h18M3 6h18M3 18h12" />
+                                    </svg>
+                                </div>
+                                <div class="v">179d</div>
+                                <div class="l">Longest single trip</div>
+                            </div>
+                        </div>
+
+                        <!-- Top destinations -->
+                        <div class="insight-card">
+                            <div class="head">
+                                <h4>Top destinations</h4>
+                                <span class="meta">all time</span>
+                            </div>
+                            <div class="dest-row">
+                                <span class="flag-sm">🇮🇳</span>
+                                <span class="name">India</span>
+                                <span class="bar-wrap"><i style="width:88%;"></i></span>
+                                <span class="count">312d</span>
+                            </div>
+                            <div class="dest-row">
+                                <span class="flag-sm">🇮🇹</span>
+                                <span class="name">Italy</span>
+                                <span class="bar-wrap"><i style="width:55%;"></i></span>
+                                <span class="count">186d</span>
+                            </div>
+                            <div class="dest-row">
+                                <span class="flag-sm">🇺🇸</span>
+                                <span class="name">United States</span>
+                                <span class="bar-wrap"><i style="width:18%;"></i></span>
+                                <span class="count">42d</span>
+                            </div>
+                            <div class="dest-row">
+                                <span class="flag-sm">🇲🇽</span>
+                                <span class="name">Mexico</span>
+                                <span class="bar-wrap"><i style="width:8%;"></i></span>
+                                <span class="count">12d</span>
+                            </div>
+                        </div>
+
+                        <!-- CRA tax residency callout -->
+                        <div class="tax-card">
+                            <div class="ico">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M9 12l2 2 4-4" />
+                                    <circle cx="12" cy="12" r="9" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="t">Tax resident for 2026 (CRA)</div>
+                                <div class="s">142 of 183 days needed · 41 to go</div>
+                            </div>
+                        </div>
+
+                        <!-- Travel reasons breakdown -->
+                        <div class="insight-card">
+                            <div class="head">
+                                <h4>Why you travel</h4>
+                                <span class="meta">14 trips</span>
+                            </div>
+                            <div
+                                style="display:flex; height:10px; border-radius:999px; overflow:hidden; background:#eef0f5;">
+                                <div style="flex:0.42; background:#4f46e5;"></div>
+                                <div style="flex:0.28; background:#0f766e;"></div>
+                                <div style="flex:0.18; background:#f59e0b;"></div>
+                                <div style="flex:0.12; background:#d8232a;"></div>
+                            </div>
+                            <div
+                                style="display:grid; grid-template-columns:1fr 1fr; gap:6px 14px; margin-top:12px; font-size:11px; color:var(--ink-2); font-weight:600;">
+                                <span><i
+                                        style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#4f46e5;margin-right:6px;"></i>Family
+                                    · 42%</span>
+                                <span><i
+                                        style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#0f766e;margin-right:6px;"></i>Work
+                                    · 28%</span>
+                                <span><i
+                                        style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#f59e0b;margin-right:6px;"></i>Tourism
+                                    · 18%</span>
+                                <span><i
+                                        style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#d8232a;margin-right:6px;"></i>Other
+                                    · 12%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="nav">
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 12l9-9 9 9" />
+                                <path d="M5 10v10h14V10" />
+                            </svg>
+                            <span>Home</span>
+                        </div>
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M16 3v4M8 3v4M3 10h18" />
+                            </svg>
+                            <span>Calendar</span>
+                        </div>
+                        <div class="item active">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 17l6-6 4 4 8-8" />
+                                <path d="M14 7h7v7" />
+                            </svg>
+                            <span>Insights</span>
+                        </div>
+                        <div class="item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 21c0-4 4-7 8-7s8 3 8 7" />
+                            </svg>
+                            <span>Profile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="frame-label">Insights</div>
+        </div>
+
+    </div>
+
+    <script>
+        // Render the heatmap months
+        const monthLens = { m1: 31, m2: 28, m3: 31, m4: 30, m5: 31, m6: 30 };
+        const palette = {
+            out: '#e5e7eb',
+            inc: '#c7d2fe',
+            in: '#4f46e5',
+        };
+        // Simulated pattern: mostly in Canada, with one trip in May
+        for (const id of Object.keys(monthLens)) {
+            const root = document.getElementById(id);
+            const days = monthLens[id];
+            for (let d = 1; d <= days; d++) {
+                const s = document.createElement('span');
+                let color = palette.in;
+                // simulate trip May 30 - Jun 7 outside
+                if (id === 'm5' && d >= 30) color = palette.out;
+                if (id === 'm5' && d === 29) color = palette.inc;
+                if (id === 'm6' && d <= 7) color = palette.out;
+                if (id === 'm6' && d === 8) color = palette.inc;
+                // simulate Feb trip
+                if (id === 'm2' && d >= 4 && d <= 14) color = palette.out;
+                if (id === 'm2' && (d === 3 || d === 15)) color = palette.inc;
+                s.style.background = color;
+                root.appendChild(s);
+            }
+        }
+    </script>
+</body>
+
+</html>

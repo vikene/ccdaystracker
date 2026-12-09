@@ -1,0 +1,1288 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BreakdownStatCards snapshots renders 0% bars snapshot 1`] = `
+<View
+  style={
+    {
+      "flexDirection": "row",
+      "gap": 12,
+      "marginTop": 16,
+    }
+  }
+>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "borderRadius": 18,
+          },
+          {
+            "flex": 1,
+          },
+        ],
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 11,
+            "fontWeight": "700",
+            "letterSpacing": 0.8,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        PR days
+      </Text>
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "borderRadius": 10,
+              "justifyContent": "center",
+            },
+            {
+              "backgroundColor": "rgba(15, 118, 110, 0.10)",
+              "height": 28,
+              "width": 28,
+            },
+            undefined,
+          ]
+        }
+      >
+        <RNSVGSvgView
+          align="xMidYMid"
+          bbHeight={16}
+          bbWidth={16}
+          fill="none"
+          focusable={false}
+          height={16}
+          meetOrSlice={0}
+          minX={0}
+          minY={0}
+          style={
+            [
+              {
+                "backgroundColor": "transparent",
+                "borderWidth": 0,
+              },
+              {
+                "flex": 0,
+                "height": 16,
+                "width": 16,
+              },
+            ]
+          }
+          vbHeight={24}
+          vbWidth={24}
+          width={16}
+        >
+          <RNSVGGroup
+            fill={null}
+            propList={
+              [
+                "fill",
+              ]
+            }
+          >
+            <RNSVGPath
+              d="M9 12l2 2 4-4"
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                  "strokeLinecap",
+                  "strokeLinejoin",
+                ]
+              }
+              stroke={
+                {
+                  "payload": 4279203438,
+                  "type": 0,
+                }
+              }
+              strokeLinecap={1}
+              strokeLinejoin={1}
+              strokeWidth={2}
+            />
+            <RNSVGCircle
+              cx={12}
+              cy={12}
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                ]
+              }
+              r={9}
+              stroke={
+                {
+                  "payload": 4279203438,
+                  "type": 0,
+                }
+              }
+              strokeWidth={2}
+            />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+    </View>
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 24,
+          "fontWeight": "800",
+          "marginTop": 8,
+        }
+      }
+    >
+      0
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "500",
+          "marginTop": 2,
+        }
+      }
+    >
+      Credited 1:1
+    </Text>
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 24,
+          "height": 5,
+          "marginTop": 12,
+          "overflow": "hidden",
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 24,
+              "height": "100%",
+            },
+            {
+              "backgroundColor": "#0f766e",
+              "width": "0%",
+            },
+          ]
+        }
+      />
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "borderRadius": 18,
+          },
+          {
+            "flex": 1,
+          },
+        ],
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 11,
+            "fontWeight": "700",
+            "letterSpacing": 0.8,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Pre-PR days
+      </Text>
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "borderRadius": 10,
+              "justifyContent": "center",
+            },
+            {
+              "backgroundColor": "rgba(180, 83, 9, 0.12)",
+              "height": 28,
+              "width": 28,
+            },
+            undefined,
+          ]
+        }
+      >
+        <RNSVGSvgView
+          align="xMidYMid"
+          bbHeight={16}
+          bbWidth={16}
+          fill="none"
+          focusable={false}
+          height={16}
+          meetOrSlice={0}
+          minX={0}
+          minY={0}
+          style={
+            [
+              {
+                "backgroundColor": "transparent",
+                "borderWidth": 0,
+              },
+              {
+                "flex": 0,
+                "height": 16,
+                "width": 16,
+              },
+            ]
+          }
+          vbHeight={24}
+          vbWidth={24}
+          width={16}
+        >
+          <RNSVGGroup
+            fill={null}
+            propList={
+              [
+                "fill",
+              ]
+            }
+          >
+            <RNSVGCircle
+              cx={12}
+              cy={12}
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                ]
+              }
+              r={9}
+              stroke={
+                {
+                  "payload": 4290007817,
+                  "type": 0,
+                }
+              }
+              strokeWidth={2}
+            />
+            <RNSVGPath
+              d="M12 7v5l3 2"
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                  "strokeLinecap",
+                  "strokeLinejoin",
+                ]
+              }
+              stroke={
+                {
+                  "payload": 4290007817,
+                  "type": 0,
+                }
+              }
+              strokeLinecap={1}
+              strokeLinejoin={1}
+              strokeWidth={2}
+            />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+    </View>
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 24,
+          "fontWeight": "800",
+          "marginTop": 8,
+        }
+      }
+    >
+      0 / 365
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "500",
+          "marginTop": 2,
+        }
+      }
+    >
+      1/2 credit · cap 365
+    </Text>
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 24,
+          "height": 5,
+          "marginTop": 12,
+          "overflow": "hidden",
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 24,
+              "height": "100%",
+            },
+            {
+              "backgroundColor": "#b45309",
+              "width": "0%",
+            },
+          ]
+        }
+      />
+    </View>
+  </View>
+</View>
+`;
+
+exports[`BreakdownStatCards snapshots renders 50% bars snapshot 1`] = `
+<View
+  style={
+    {
+      "flexDirection": "row",
+      "gap": 12,
+      "marginTop": 16,
+    }
+  }
+>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "borderRadius": 18,
+          },
+          {
+            "flex": 1,
+          },
+        ],
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 11,
+            "fontWeight": "700",
+            "letterSpacing": 0.8,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        PR days
+      </Text>
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "borderRadius": 10,
+              "justifyContent": "center",
+            },
+            {
+              "backgroundColor": "rgba(15, 118, 110, 0.10)",
+              "height": 28,
+              "width": 28,
+            },
+            undefined,
+          ]
+        }
+      >
+        <RNSVGSvgView
+          align="xMidYMid"
+          bbHeight={16}
+          bbWidth={16}
+          fill="none"
+          focusable={false}
+          height={16}
+          meetOrSlice={0}
+          minX={0}
+          minY={0}
+          style={
+            [
+              {
+                "backgroundColor": "transparent",
+                "borderWidth": 0,
+              },
+              {
+                "flex": 0,
+                "height": 16,
+                "width": 16,
+              },
+            ]
+          }
+          vbHeight={24}
+          vbWidth={24}
+          width={16}
+        >
+          <RNSVGGroup
+            fill={null}
+            propList={
+              [
+                "fill",
+              ]
+            }
+          >
+            <RNSVGPath
+              d="M9 12l2 2 4-4"
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                  "strokeLinecap",
+                  "strokeLinejoin",
+                ]
+              }
+              stroke={
+                {
+                  "payload": 4279203438,
+                  "type": 0,
+                }
+              }
+              strokeLinecap={1}
+              strokeLinejoin={1}
+              strokeWidth={2}
+            />
+            <RNSVGCircle
+              cx={12}
+              cy={12}
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                ]
+              }
+              r={9}
+              stroke={
+                {
+                  "payload": 4279203438,
+                  "type": 0,
+                }
+              }
+              strokeWidth={2}
+            />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+    </View>
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 24,
+          "fontWeight": "800",
+          "marginTop": 8,
+        }
+      }
+    >
+      547.5
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "500",
+          "marginTop": 2,
+        }
+      }
+    >
+      Credited 1:1
+    </Text>
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 24,
+          "height": 5,
+          "marginTop": 12,
+          "overflow": "hidden",
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 24,
+              "height": "100%",
+            },
+            {
+              "backgroundColor": "#0f766e",
+              "width": "50%",
+            },
+          ]
+        }
+      />
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "borderRadius": 18,
+          },
+          {
+            "flex": 1,
+          },
+        ],
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 11,
+            "fontWeight": "700",
+            "letterSpacing": 0.8,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Pre-PR days
+      </Text>
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "borderRadius": 10,
+              "justifyContent": "center",
+            },
+            {
+              "backgroundColor": "rgba(180, 83, 9, 0.12)",
+              "height": 28,
+              "width": 28,
+            },
+            undefined,
+          ]
+        }
+      >
+        <RNSVGSvgView
+          align="xMidYMid"
+          bbHeight={16}
+          bbWidth={16}
+          fill="none"
+          focusable={false}
+          height={16}
+          meetOrSlice={0}
+          minX={0}
+          minY={0}
+          style={
+            [
+              {
+                "backgroundColor": "transparent",
+                "borderWidth": 0,
+              },
+              {
+                "flex": 0,
+                "height": 16,
+                "width": 16,
+              },
+            ]
+          }
+          vbHeight={24}
+          vbWidth={24}
+          width={16}
+        >
+          <RNSVGGroup
+            fill={null}
+            propList={
+              [
+                "fill",
+              ]
+            }
+          >
+            <RNSVGCircle
+              cx={12}
+              cy={12}
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                ]
+              }
+              r={9}
+              stroke={
+                {
+                  "payload": 4290007817,
+                  "type": 0,
+                }
+              }
+              strokeWidth={2}
+            />
+            <RNSVGPath
+              d="M12 7v5l3 2"
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                  "strokeLinecap",
+                  "strokeLinejoin",
+                ]
+              }
+              stroke={
+                {
+                  "payload": 4290007817,
+                  "type": 0,
+                }
+              }
+              strokeLinecap={1}
+              strokeLinejoin={1}
+              strokeWidth={2}
+            />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+    </View>
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 24,
+          "fontWeight": "800",
+          "marginTop": 8,
+        }
+      }
+    >
+      182.5 / 365
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "500",
+          "marginTop": 2,
+        }
+      }
+    >
+      1/2 credit · cap 365
+    </Text>
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 24,
+          "height": 5,
+          "marginTop": 12,
+          "overflow": "hidden",
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 24,
+              "height": "100%",
+            },
+            {
+              "backgroundColor": "#b45309",
+              "width": "50%",
+            },
+          ]
+        }
+      />
+    </View>
+  </View>
+</View>
+`;
+
+exports[`BreakdownStatCards snapshots renders 100% bars snapshot 1`] = `
+<View
+  style={
+    {
+      "flexDirection": "row",
+      "gap": 12,
+      "marginTop": 16,
+    }
+  }
+>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "borderRadius": 18,
+          },
+          {
+            "flex": 1,
+          },
+        ],
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 11,
+            "fontWeight": "700",
+            "letterSpacing": 0.8,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        PR days
+      </Text>
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "borderRadius": 10,
+              "justifyContent": "center",
+            },
+            {
+              "backgroundColor": "rgba(15, 118, 110, 0.10)",
+              "height": 28,
+              "width": 28,
+            },
+            undefined,
+          ]
+        }
+      >
+        <RNSVGSvgView
+          align="xMidYMid"
+          bbHeight={16}
+          bbWidth={16}
+          fill="none"
+          focusable={false}
+          height={16}
+          meetOrSlice={0}
+          minX={0}
+          minY={0}
+          style={
+            [
+              {
+                "backgroundColor": "transparent",
+                "borderWidth": 0,
+              },
+              {
+                "flex": 0,
+                "height": 16,
+                "width": 16,
+              },
+            ]
+          }
+          vbHeight={24}
+          vbWidth={24}
+          width={16}
+        >
+          <RNSVGGroup
+            fill={null}
+            propList={
+              [
+                "fill",
+              ]
+            }
+          >
+            <RNSVGPath
+              d="M9 12l2 2 4-4"
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                  "strokeLinecap",
+                  "strokeLinejoin",
+                ]
+              }
+              stroke={
+                {
+                  "payload": 4279203438,
+                  "type": 0,
+                }
+              }
+              strokeLinecap={1}
+              strokeLinejoin={1}
+              strokeWidth={2}
+            />
+            <RNSVGCircle
+              cx={12}
+              cy={12}
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                ]
+              }
+              r={9}
+              stroke={
+                {
+                  "payload": 4279203438,
+                  "type": 0,
+                }
+              }
+              strokeWidth={2}
+            />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+    </View>
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 24,
+          "fontWeight": "800",
+          "marginTop": 8,
+        }
+      }
+    >
+      1095
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "500",
+          "marginTop": 2,
+        }
+      }
+    >
+      Credited 1:1
+    </Text>
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 24,
+          "height": 5,
+          "marginTop": 12,
+          "overflow": "hidden",
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 24,
+              "height": "100%",
+            },
+            {
+              "backgroundColor": "#0f766e",
+              "width": "100%",
+            },
+          ]
+        }
+      />
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 14,
+          "borderWidth": 1,
+          "elevation": 1,
+          "padding": 16,
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        [
+          {
+            "borderRadius": 18,
+          },
+          {
+            "flex": 1,
+          },
+        ],
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#94a3b8",
+            "fontSize": 11,
+            "fontWeight": "700",
+            "letterSpacing": 0.8,
+            "textTransform": "uppercase",
+          }
+        }
+      >
+        Pre-PR days
+      </Text>
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "borderRadius": 10,
+              "justifyContent": "center",
+            },
+            {
+              "backgroundColor": "rgba(180, 83, 9, 0.12)",
+              "height": 28,
+              "width": 28,
+            },
+            undefined,
+          ]
+        }
+      >
+        <RNSVGSvgView
+          align="xMidYMid"
+          bbHeight={16}
+          bbWidth={16}
+          fill="none"
+          focusable={false}
+          height={16}
+          meetOrSlice={0}
+          minX={0}
+          minY={0}
+          style={
+            [
+              {
+                "backgroundColor": "transparent",
+                "borderWidth": 0,
+              },
+              {
+                "flex": 0,
+                "height": 16,
+                "width": 16,
+              },
+            ]
+          }
+          vbHeight={24}
+          vbWidth={24}
+          width={16}
+        >
+          <RNSVGGroup
+            fill={null}
+            propList={
+              [
+                "fill",
+              ]
+            }
+          >
+            <RNSVGCircle
+              cx={12}
+              cy={12}
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                ]
+              }
+              r={9}
+              stroke={
+                {
+                  "payload": 4290007817,
+                  "type": 0,
+                }
+              }
+              strokeWidth={2}
+            />
+            <RNSVGPath
+              d="M12 7v5l3 2"
+              fill={
+                {
+                  "payload": 4278190080,
+                  "type": 0,
+                }
+              }
+              propList={
+                [
+                  "stroke",
+                  "strokeWidth",
+                  "strokeLinecap",
+                  "strokeLinejoin",
+                ]
+              }
+              stroke={
+                {
+                  "payload": 4290007817,
+                  "type": 0,
+                }
+              }
+              strokeLinecap={1}
+              strokeLinejoin={1}
+              strokeWidth={2}
+            />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+    </View>
+    <Text
+      style={
+        {
+          "color": "#0f172a",
+          "fontSize": 24,
+          "fontWeight": "800",
+          "marginTop": 8,
+        }
+      }
+    >
+      365 / 365
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#94a3b8",
+          "fontSize": 11,
+          "fontWeight": "500",
+          "marginTop": 2,
+        }
+      }
+    >
+      1/2 credit · cap 365
+    </Text>
+    <View
+      style={
+        {
+          "backgroundColor": "#eef0f5",
+          "borderRadius": 24,
+          "height": 5,
+          "marginTop": 12,
+          "overflow": "hidden",
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 24,
+              "height": "100%",
+            },
+            {
+              "backgroundColor": "#b45309",
+              "width": "100%",
+            },
+          ]
+        }
+      />
+    </View>
+  </View>
+</View>
+`;

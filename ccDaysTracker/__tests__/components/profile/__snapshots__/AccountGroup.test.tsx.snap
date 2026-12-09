@@ -1,0 +1,265 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AccountGroup snapshot — normal (logout) and danger (delete) rows 1`] = `
+<View>
+  <Text
+    style={
+      {
+        "color": "#94a3b8",
+        "fontSize": 11,
+        "fontWeight": "700",
+        "letterSpacing": 0.9,
+        "marginBottom": 8,
+        "marginHorizontal": 4,
+        "marginTop": 22,
+        "textTransform": "uppercase",
+      }
+    }
+  >
+    Account
+  </Text>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#ffffff",
+          "borderColor": "#e6e8ef",
+          "borderRadius": 18,
+          "borderWidth": 1,
+          "elevation": 1,
+          "overflow": "hidden",
+          "shadowColor": "#0f172a",
+          "shadowOffset": {
+            "height": 1,
+            "width": 0,
+          },
+          "shadowOpacity": 0.06,
+          "shadowRadius": 2,
+        },
+        undefined,
+      ]
+    }
+  >
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "borderBottomColor": "#e6e8ef",
+              "borderBottomWidth": 0.5,
+              "flexDirection": "row",
+              "gap": 14,
+              "paddingHorizontal": 16,
+              "paddingVertical": 14,
+            },
+            false,
+            undefined,
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "alignItems": "center",
+                "backgroundColor": "#f7f7fb",
+                "borderRadius": 10,
+                "height": 32,
+                "justifyContent": "center",
+                "width": 32,
+              },
+              {
+                "backgroundColor": "#fde8e9",
+              },
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            selectable={false}
+            style={
+              [
+                {
+                  "color": "#475569",
+                  "fontSize": 18,
+                },
+                undefined,
+                {
+                  "fontFamily": "Ionicons",
+                  "fontStyle": "normal",
+                  "fontWeight": "normal",
+                },
+                {},
+              ]
+            }
+          >
+            
+          </Text>
+        </View>
+        <Text
+          numberOfLines={1}
+          style={
+            [
+              {
+                "color": "#0f172a",
+                "flex": 1,
+                "fontSize": 14,
+                "fontWeight": "600",
+              },
+              false,
+            ]
+          }
+        >
+          Log out
+        </Text>
+      </View>
+    </View>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "alignItems": "center",
+              "borderBottomColor": "#e6e8ef",
+              "borderBottomWidth": 0.5,
+              "flexDirection": "row",
+              "gap": 14,
+              "paddingHorizontal": 16,
+              "paddingVertical": 14,
+            },
+            {
+              "borderBottomWidth": 0,
+            },
+            undefined,
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "alignItems": "center",
+                "backgroundColor": "#f7f7fb",
+                "borderRadius": 10,
+                "height": 32,
+                "justifyContent": "center",
+                "width": 32,
+              },
+              {
+                "backgroundColor": "#fde8e9",
+              },
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            selectable={false}
+            style={
+              [
+                {
+                  "color": "#d8232a",
+                  "fontSize": 18,
+                },
+                undefined,
+                {
+                  "fontFamily": "Ionicons",
+                  "fontStyle": "normal",
+                  "fontWeight": "normal",
+                },
+                {},
+              ]
+            }
+          >
+            
+          </Text>
+        </View>
+        <Text
+          numberOfLines={1}
+          style={
+            [
+              {
+                "color": "#0f172a",
+                "flex": 1,
+                "fontSize": 14,
+                "fontWeight": "600",
+              },
+              {
+                "color": "#d8232a",
+              },
+            ]
+          }
+        >
+          Delete account
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

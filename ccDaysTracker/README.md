@@ -32,6 +32,25 @@ npm run android
 yarn android
 ```
 
+### Android release signing
+
+For signed Android release builds, keep the upload keystore outside the repository
+and configure these properties in your local `~/.gradle/gradle.properties`:
+
+```properties
+MYAPP_UPLOAD_STORE_FILE=/absolute/path/to/your-upload-key.keystore
+MYAPP_UPLOAD_KEY_ALIAS=your-upload-key-alias
+MYAPP_UPLOAD_STORE_PASSWORD=<local-store-password>
+MYAPP_UPLOAD_KEY_PASSWORD=<local-key-password>
+```
+
+Replace the example values locally and restrict access to that file. Never commit
+release keystores or signing passwords. CI can supply the same properties through
+environment variables prefixed with `ORG_GRADLE_PROJECT_`, such as
+`ORG_GRADLE_PROJECT_MYAPP_UPLOAD_STORE_PASSWORD`.
+
+Debug builds continue to use the bundled development-only debug keystore.
+
 ### For iOS
 
 ```bash

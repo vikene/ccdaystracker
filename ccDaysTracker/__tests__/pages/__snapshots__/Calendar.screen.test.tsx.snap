@@ -30,6 +30,7 @@ exports[`Calendar screen binds the current-year response 1`] = `
         },
       ]
     }
+    keyboardShouldPersistTaps="handled"
     refreshControl={
       <RefreshControlMock
         colors={

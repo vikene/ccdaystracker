@@ -35,6 +35,7 @@ export function ScreenContainer({
                         contentContainerStyle,
                     ]}
                     refreshControl={refreshControl}
+                    keyboardShouldPersistTaps="handled"
                     showsVerticalScrollIndicator={false}>
                     {children}
                 </ScrollView>

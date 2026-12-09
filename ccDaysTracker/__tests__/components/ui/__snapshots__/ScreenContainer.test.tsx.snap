@@ -28,6 +28,7 @@ exports[`ScreenContainer renders scrollable children 1`] = `
         undefined,
       ]
     }
+    keyboardShouldPersistTaps="handled"
     showsVerticalScrollIndicator={false}
     style={
       {

@@ -1,27 +1,23 @@
-import { Button, Dialog, Divider, Input } from '@rneui/themed';
-import React from 'react';
-import {
-    Image,
-    ScrollView,
-    Text,
-    View,
-    Alert
-} from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { Button, Dialog, Input } from '@rneui/themed';
+import React, { useState } from 'react';
+import { Alert, Image, StyleSheet, Text, View } from 'react-native';
 import { useMutation, useQueryClient } from 'react-query';
 import agent from '../../agent';
 import { LoginDto } from '../DTOs/incoming/login.dto';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
 import { useStorage } from '../Storage/mmkvStorageUtil';
+import { Card, ScreenContainer } from '@/components/ui';
+import { colors, radii, spacing, typography } from '@/theme/tokens';
+import { CountryFlagIcon } from '@/components/dashboard/CountryFlagIcon';
 
 type Props = {
     navigation: any;
 };
 const LoginScreen = ({ navigation }: Props) => {
     const queryClient = useQueryClient();
-    const [authToken, setAuthToken] = useStorage('authenticationToken', '');
-    const [email, setEmail] = React.useState('');
-    const [password, setPassword] = React.useState('');
+    const [, setAuthToken] = useStorage('authenticationToken', '');
+    const [email, setEmail] = useState('');
+    const [password, setPassword] = useState('');
     const loginMutation = useMutation({
         mutationFn: (loginDto: LoginDto) => agent.Authentication.login(loginDto.email, loginDto.password),
         onSuccess: (responseData) => {
@@ -53,7 +49,7 @@ const LoginScreen = ({ navigation }: Props) => {
                     Alert.alert("Error, user does not exist. Please sign up.");
                 }
             }
-            catch (e) {
+            catch {
                 Alert.alert('Error, unable to reach server. Try again later.');
             }
         },
@@ -88,66 +84,169 @@ const LoginScreen = ({ navigation }: Props) => {
 
 
     return (
-        <SafeAreaView style={{ flex: 1 }} edges={['top', 'left', 'right']}>
-            <ScrollView
-                contentInsetAdjustmentBehavior="automatic"
-                contentContainerStyle={{ flexGrow: 1, paddingHorizontal: 16, paddingBottom: 24 }}
-                keyboardShouldPersistTaps="handled"
-            >
+        <ScreenContainer contentContainerStyle={styles.screenContent}>
+            <View style={styles.header}>
+                <View style={styles.headerChip}>
+                    <CountryFlagIcon code="CA" width={18} height={12} />
+                    <Text style={styles.headerChipText}>Welcome back</Text>
+                </View>
+                <Text style={styles.title}>Log in</Text>
+                <Text style={styles.subtitle}>
+                    Continue tracking your Canada presence journey.
+                </Text>
+            </View>
+
+            <View style={styles.logoWrap}>
                 <Image
                     source={require('../../assets/images/ccLogo.jpg')}
-                    style={{ width: 200, height: 200, alignSelf: 'center', marginTop: 16 }}
+                    style={styles.logo}
                     resizeMode="contain"
                 />
-                <Text style={{
-                    fontSize: 26,
-                    fontWeight: '600',
-                    textAlign: 'center',
-                    marginTop: 8,
-                }}>
-                    Login
-                </Text>
-                <View style={{ width: '100%', alignSelf: 'stretch', marginTop: 16 }}>
-                    <Input placeholder='Email' autoCapitalize='none' onChangeText={(email) => setEmail(email.toLowerCase())} />
-                    <Input placeholder='Password' autoCapitalize='none' secureTextEntry={true} onChangeText={(password) => setPassword(password)} />
-                    <Button
-                        title="LOG IN"
-                        buttonStyle={{
-                            backgroundColor: 'black',
-                            borderWidth: 2,
-                            borderColor: 'white',
-                            borderRadius: 30,
-                        }}
-                        containerStyle={{
-                            width: '70%',
-                            maxWidth: 320,
-                            alignSelf: 'center',
-                            marginVertical: 10,
-                        }}
-                        titleStyle={{ fontWeight: 'bold' }}
-                        onPress={submit}
-                    />
-                </View>
-                <Divider style={{ marginTop: 15 }} inset={true} insetType={"middle"} />
-                <View style={{
-                    justifyContent: 'center',
-                    alignItems: 'center',
-                    flexDirection: 'row',
-                    flexWrap: 'wrap',
-                    marginTop: 15,
-                }}>
-                    <Text style={{
-                        fontSize: 18,
-                        fontWeight: '300',
-                        textAlign: 'center',
-                    }}>
-                        Not having a account?
-                    </Text>
-                    <Button type="clear" onPress={() => navigation.navigate('Register')}>Sign up now!</Button>
-                </View>
-            </ScrollView>
-        </SafeAreaView>
-    )
+            </View>
+
+            <Card style={styles.card}>
+                <Input
+                    label="Email"
+                    placeholder="name@email.com"
+                    autoCapitalize="none"
+                    autoCorrect={false}
+                    keyboardType="email-address"
+                    onChangeText={(value) => setEmail(value.toLowerCase())}
+                    inputContainerStyle={styles.inputContainer}
+                    labelStyle={styles.label}
+                    inputStyle={styles.input}
+                />
+                <Input
+                    label="Password"
+                    placeholder="Enter password"
+                    autoCapitalize="none"
+                    autoCorrect={false}
+                    secureTextEntry={true}
+                    onChangeText={(value) => setPassword(value)}
+                    inputContainerStyle={styles.inputContainer}
+                    labelStyle={styles.label}
+                    inputStyle={styles.input}
+                />
+
+                <Button
+                    title="Log In"
+                    buttonStyle={styles.primaryButton}
+                    containerStyle={styles.primaryButtonContainer}
+                    titleStyle={styles.primaryButtonTitle}
+                    onPress={submit}
+                />
+            </Card>
+
+            <View style={styles.footerRow}>
+                <Text style={styles.footerText}>Don&apos;t have an account?</Text>
+                <Button
+                    type="clear"
+                    title="Sign up now"
+                    titleStyle={styles.footerAction}
+                    onPress={() => navigation.navigate('Register')}
+                />
+            </View>
+        </ScreenContainer>
+    );
 }
+
+const styles = StyleSheet.create({
+    screenContent: {
+        paddingHorizontal: 16,
+        paddingTop: 22,
+        paddingBottom: 28,
+    },
+    header: {
+        marginBottom: spacing.lg,
+        paddingHorizontal: spacing.xs,
+    },
+    headerChip: {
+        alignSelf: 'flex-start',
+        flexDirection: 'row',
+        alignItems: 'center',
+        gap: spacing.xs,
+        paddingHorizontal: spacing.sm,
+        paddingVertical: spacing.xs / 2,
+        borderRadius: radii.pill,
+        backgroundColor: colors.surface2,
+        borderWidth: 1,
+        borderColor: colors.line,
+    },
+    headerChipText: {
+        fontSize: typography.sizes.xs,
+        color: colors.ink2,
+        fontWeight: typography.weights.semibold,
+        letterSpacing: 0.4,
+    },
+    title: {
+        marginTop: spacing.sm,
+        fontSize: typography.sizes['3xl'],
+        color: colors.ink,
+        fontWeight: typography.weights.extrabold,
+    },
+    subtitle: {
+        marginTop: spacing.xs,
+        fontSize: typography.sizes.base,
+        color: colors.ink2,
+    },
+    logoWrap: {
+        alignItems: 'center',
+        marginBottom: spacing.md,
+    },
+    logo: {
+        width: 176,
+        height: 176,
+        borderRadius: radii.xl,
+    },
+    card: {
+        paddingHorizontal: spacing.lg,
+        paddingVertical: spacing.lg,
+    },
+    label: {
+        color: colors.ink3,
+        textTransform: 'uppercase',
+        fontSize: typography.sizes.xs,
+        fontWeight: typography.weights.bold,
+        letterSpacing: 0.8,
+    },
+    inputContainer: {
+        borderBottomColor: colors.line,
+        borderBottomWidth: 1,
+    },
+    input: {
+        color: colors.ink,
+        fontSize: typography.sizes.base,
+    },
+    primaryButtonContainer: {
+        marginTop: spacing.sm,
+        alignSelf: 'center',
+        width: '100%',
+        maxWidth: 320,
+    },
+    primaryButton: {
+        backgroundColor: colors.brand,
+        borderRadius: radii.pill,
+        paddingVertical: 12,
+    },
+    primaryButtonTitle: {
+        fontWeight: typography.weights.bold,
+        letterSpacing: 0.3,
+    },
+    footerRow: {
+        marginTop: spacing.lg,
+        flexDirection: 'row',
+        justifyContent: 'center',
+        alignItems: 'center',
+        flexWrap: 'wrap',
+    },
+    footerText: {
+        color: colors.ink2,
+        fontSize: typography.sizes.base,
+    },
+    footerAction: {
+        color: colors.brand,
+        fontWeight: typography.weights.bold,
+    },
+});
 
 export default LoginScreen;

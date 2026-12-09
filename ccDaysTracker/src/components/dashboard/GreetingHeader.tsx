@@ -3,6 +3,7 @@ import { StyleProp, StyleSheet, Text, View, ViewStyle } from 'react-native';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 import { colors, radii, shadows, typography } from '@/theme/tokens';
 import { useUserInfo } from '@/hooks/useUserInfo';
+import { CountryFlagIcon } from './CountryFlagIcon';
 
 export interface GreetingHeaderProps {
     /**
@@ -90,7 +91,7 @@ function Skeleton(): React.JSX.Element {
 
 /**
  * Dashboard greeting header: a time-of-day greeting, the user's first name with
- * a maple-leaf emoji, and an initials avatar. Mirrors the `.greeting` primitive
+ * a Canada flag icon, and an initials avatar. Mirrors the `.greeting` primitive
  * from the redesign mockup. Renders a skeleton while the user query is pending.
  */
 export function GreetingHeader({
@@ -111,7 +112,10 @@ export function GreetingHeader({
         <View style={[styles.container, style]}>
             <View>
                 <Text style={styles.greeting}>{greetingForHour(hour)}</Text>
-                <Text style={styles.name}>{firstName} 🇨🇦</Text>
+                <View style={styles.nameRow}>
+                    <Text style={styles.name}>{firstName}</Text>
+                    <CountryFlagIcon code="CA" width={20} height={14} />
+                </View>
             </View>
             <Avatar initials={initials} />
         </View>
@@ -137,7 +141,12 @@ const styles = StyleSheet.create({
         fontSize: typography.sizes['2xl'],
         fontWeight: typography.weights.bold,
         color: colors.ink,
+    },
+    nameRow: {
         marginTop: 2,
+        flexDirection: 'row',
+        alignItems: 'center',
+        gap: 6,
     },
     avatar: {
         width: AVATAR_SIZE,

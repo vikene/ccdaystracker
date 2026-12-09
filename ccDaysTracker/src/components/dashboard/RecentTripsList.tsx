@@ -13,6 +13,7 @@ import agent from '../../../agent';
 import { ERROR_CODES } from '@/ErrorCodes/errorCodes';
 import { Badge, Card, SectionHeader } from '@/components/ui';
 import { colors, radii, spacing, typography } from '@/theme/tokens';
+import { CountryFlagIcon, type FlagCode } from './CountryFlagIcon';
 
 export type TravelLogEvent = {
     TripUniqueId: string;
@@ -32,27 +33,27 @@ export type RecentTripsListProps = {
     onPressSeeAll?: () => void;
 };
 
-export const destinationToFlag = (destination?: string): string => {
+export const destinationToFlag = (destination?: string): FlagCode => {
     const value = (destination ?? '').trim().toLowerCase();
     if (value === 'canada') {
-        return '🇨🇦';
+        return 'CA';
     }
     if (value === 'usa' || value === 'us' || value === 'united states') {
-        return '🇺🇸';
+        return 'US';
     }
     if (value === 'india') {
-        return '🇮🇳';
+        return 'IN';
     }
     if (value === 'italy') {
-        return '🇮🇹';
+        return 'IT';
     }
     if (value === 'mexico') {
-        return '🇲🇽';
+        return 'MX';
     }
     if (value === 'uk' || value === 'united kingdom') {
-        return '🇬🇧';
+        return 'UK';
     }
-    return '✈️';
+    return 'OTHER';
 };
 
 export const tripBadgeVariant = (trip: TravelLogEvent): 'pr' | 'tr' | 'open' => {
@@ -75,7 +76,7 @@ export const tripBadgeLabel = (trip: TravelLogEvent): string => {
 
 export const tripTitle = (trip: TravelLogEvent): string => {
     if (!trip.DepartedCanadaOnDate) {
-        return 'Currently outside Canada';
+        return 'Currently inside Canada';
     }
     const destination = (trip.Destination ?? '').trim() || 'Trip';
     const reason = (trip.ReasonForTravel ?? '').trim();
@@ -116,7 +117,7 @@ export function RecentTripRow({ trip, onPress }: RecentTripRowProps): React.JSX.
             onPress={() => onPress(trip.TripUniqueId)}>
             <Card style={styles.rowCard}>
                 <View style={styles.flagTile}>
-                    <Text style={styles.flagText}>{destinationToFlag(trip.Destination)}</Text>
+                    <CountryFlagIcon code={destinationToFlag(trip.Destination)} />
                 </View>
                 <View style={styles.meta}>
                     <Text numberOfLines={1} style={styles.title}>
@@ -248,9 +249,6 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         justifyContent: 'center',
         flexShrink: 0,
-    },
-    flagText: {
-        fontSize: 20,
     },
     meta: {
         flex: 1,

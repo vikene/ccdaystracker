@@ -112,6 +112,7 @@ const HomeScreen = ({ navigation }: Props) => {
                             <DashboardScreen
                                 navigation={navigation}
                                 setHasTokenExpired={setHasTokenExpired}
+                                showGlobalFab={true}
                             />
                         )}
                     </Tab.Screen>

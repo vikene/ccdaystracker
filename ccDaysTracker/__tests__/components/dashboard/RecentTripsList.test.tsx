@@ -27,14 +27,14 @@ const baseTrip: TravelLogEvent = {
 
 describe('RecentTripsList helpers', () => {
     test('destinationToFlag covers required countries and fallback', () => {
-        expect(destinationToFlag('Canada')).toBe('🇨🇦');
-        expect(destinationToFlag('USA')).toBe('🇺🇸');
-        expect(destinationToFlag('United States')).toBe('🇺🇸');
-        expect(destinationToFlag('India')).toBe('🇮🇳');
-        expect(destinationToFlag('Italy')).toBe('🇮🇹');
-        expect(destinationToFlag('Mexico')).toBe('🇲🇽');
-        expect(destinationToFlag('UK')).toBe('🇬🇧');
-        expect(destinationToFlag('Unknownland')).toBe('✈️');
+        expect(destinationToFlag('Canada')).toBe('CA');
+        expect(destinationToFlag('USA')).toBe('US');
+        expect(destinationToFlag('United States')).toBe('US');
+        expect(destinationToFlag('India')).toBe('IN');
+        expect(destinationToFlag('Italy')).toBe('IT');
+        expect(destinationToFlag('Mexico')).toBe('MX');
+        expect(destinationToFlag('UK')).toBe('UK');
+        expect(destinationToFlag('Unknownland')).toBe('OTHER');
     });
 
     test('tripBadgeVariant and label resolve pr/tr/open', () => {
@@ -57,7 +57,7 @@ describe('RecentTripsList helpers', () => {
             ArrivalInCanadaDate: '2026-05-30',
         };
         expect(tripSubtitle(openTrip)).toBe('Since May 30, 2026');
-        expect(tripTitle(openTrip)).toBe('Currently outside Canada');
+        expect(tripTitle(openTrip)).toBe('Currently inside Canada');
     });
 
     test('sortTripsDesc orders trips by most recent date first', () => {

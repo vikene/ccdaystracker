@@ -29,19 +29,130 @@ exports[`GreetingHeader skeleton snapshot 1`] = `
     >
       Good morning,
     </Text>
-    <Text
+    <View
       style={
         {
-          "color": "#0f172a",
-          "fontSize": 20,
-          "fontWeight": "700",
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 6,
           "marginTop": 2,
         }
       }
     >
-      Vigneash
-       🇨🇦
-    </Text>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 20,
+            "fontWeight": "700",
+          }
+        }
+      >
+        Vigneash
+      </Text>
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={14}
+        bbWidth={20}
+        focusable={false}
+        height={14}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "flex": 0,
+              "height": 14,
+              "width": 20,
+            },
+          ]
+        }
+        vbHeight={16}
+        vbWidth={24}
+        width={20}
+      >
+        <RNSVGGroup
+          fill={
+            {
+              "payload": 4278190080,
+              "type": 0,
+            }
+          }
+        >
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4294967295,
+                "type": 0,
+              }
+            }
+            height="16"
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx="2"
+            width="24"
+            x="0"
+            y="0"
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4292160286,
+                "type": 0,
+              }
+            }
+            height="16"
+            propList={
+              [
+                "fill",
+              ]
+            }
+            width="5"
+            x="0"
+            y="0"
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4292160286,
+                "type": 0,
+              }
+            }
+            height="16"
+            propList={
+              [
+                "fill",
+              ]
+            }
+            width="5"
+            x="19"
+            y="0"
+          />
+          <RNSVGPath
+            d="M12 2.5l.7 1.8 1.7-.5-.8 1.7 1.6.9-1.8.6.3 1.8-1.3-.9V12h-1v-3.4l-1.3.9.3-1.8-1.8-.6 1.6-.9-.8-1.7 1.7.5z"
+            fill={
+              {
+                "payload": 4292160286,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "fill",
+              ]
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+    </View>
   </View>
   <View
     style={
@@ -180,19 +291,130 @@ exports[`GreetingHeader snapshot 1`] = `
     >
       Good morning,
     </Text>
-    <Text
+    <View
       style={
         {
-          "color": "#0f172a",
-          "fontSize": 20,
-          "fontWeight": "700",
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 6,
           "marginTop": 2,
         }
       }
     >
-      Vigneash
-       🇨🇦
-    </Text>
+      <Text
+        style={
+          {
+            "color": "#0f172a",
+            "fontSize": 20,
+            "fontWeight": "700",
+          }
+        }
+      >
+        Vigneash
+      </Text>
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={14}
+        bbWidth={20}
+        focusable={false}
+        height={14}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "flex": 0,
+              "height": 14,
+              "width": 20,
+            },
+          ]
+        }
+        vbHeight={16}
+        vbWidth={24}
+        width={20}
+      >
+        <RNSVGGroup
+          fill={
+            {
+              "payload": 4278190080,
+              "type": 0,
+            }
+          }
+        >
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4294967295,
+                "type": 0,
+              }
+            }
+            height="16"
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx="2"
+            width="24"
+            x="0"
+            y="0"
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4292160286,
+                "type": 0,
+              }
+            }
+            height="16"
+            propList={
+              [
+                "fill",
+              ]
+            }
+            width="5"
+            x="0"
+            y="0"
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4292160286,
+                "type": 0,
+              }
+            }
+            height="16"
+            propList={
+              [
+                "fill",
+              ]
+            }
+            width="5"
+            x="19"
+            y="0"
+          />
+          <RNSVGPath
+            d="M12 2.5l.7 1.8 1.7-.5-.8 1.7 1.6.9-1.8.6.3 1.8-1.3-.9V12h-1v-3.4l-1.3.9.3-1.8-1.8-.6 1.6-.9-.8-1.7 1.7.5z"
+            fill={
+              {
+                "payload": 4292160286,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "fill",
+              ]
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+    </View>
   </View>
   <View
     style={

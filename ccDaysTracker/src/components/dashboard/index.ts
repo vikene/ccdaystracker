@@ -39,3 +39,6 @@ export {
     tripTitle,
 } from './RecentTripsList';
 export type { RecentTripRowProps, RecentTripsListProps, TravelLogEvent } from './RecentTripsList';
+
+export { GlobalFab } from './GlobalFab';
+export type { GlobalFabProps } from './GlobalFab';

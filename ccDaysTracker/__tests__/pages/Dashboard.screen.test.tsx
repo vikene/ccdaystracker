@@ -1,5 +1,6 @@
 import React from 'react';
 import { ScrollView } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import ReactTestRenderer from 'react-test-renderer';
 import { QueryClient, QueryClientProvider } from 'react-query';
 import { GlobalFab } from '@/components/dashboard';
@@ -58,6 +59,10 @@ async function renderDashboard(showGlobalFab?: boolean) {
 
 test('Dashboard keeps quick-add outside the scrollable content when enabled', async () => {
     const rendered = await renderDashboard(true);
+    expect(rendered.root.findByType(SafeAreaView).props.edges)
+        .toEqual(['top', 'left', 'right']);
+    expect(rendered.root.findByType(ScrollView).props.contentInsetAdjustmentBehavior)
+        .toBe('never');
     expect(rendered.root.findAllByType(GlobalFab)).toHaveLength(1);
     expect(rendered.root.findByType(ScrollView).findAllByType(GlobalFab))
         .toHaveLength(0);

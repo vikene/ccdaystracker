@@ -36,7 +36,7 @@ test('getCalendar requests and returns the selected year', async () => {
 
     await expect(agent.TravelLog.getCalendar(2026)).resolves.toEqual(calendar);
     expect(fetchMock).toHaveBeenCalledWith(
-        'https://stage-trackerbackend.onrender.com/travel-log/calendar?year=2026',
+        'http://localhost:3000/travel-log/calendar?year=2026',
         { method: 'GET', headers: {} },
     );
 });
@@ -55,7 +55,7 @@ test('Insights.getPace requests /insights/pace and returns pace data', async () 
 
     await expect(agent.Insights.getPace()).resolves.toEqual(paceData);
     expect(fetchMock).toHaveBeenCalledWith(
-        'https://stage-trackerbackend.onrender.com/insights/pace',
+        'http://localhost:3000/insights/pace',
         { method: 'GET', headers: {} },
     );
 });
@@ -75,7 +75,7 @@ test('Insights.getStats requests /insights/stats and returns stats data', async 
 
     await expect(agent.Insights.getStats()).resolves.toEqual(statsData);
     expect(fetchMock).toHaveBeenCalledWith(
-        'https://stage-trackerbackend.onrender.com/insights/stats',
+        'http://localhost:3000/insights/stats',
         { method: 'GET', headers: {} },
     );
 });
@@ -96,7 +96,7 @@ test('Insights.getYearly requests /insights/yearly and returns yearly data', asy
 
     await expect(agent.Insights.getYearly()).resolves.toEqual(yearlyData);
     expect(fetchMock).toHaveBeenCalledWith(
-        'https://stage-trackerbackend.onrender.com/insights/yearly',
+        'http://localhost:3000/insights/yearly',
         { method: 'GET', headers: {} },
     );
 });

@@ -2,6 +2,7 @@ import React from 'react';
 import { ScrollView, StyleProp, StyleSheet, ViewStyle } from 'react-native';
 import type { ScrollViewProps } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import type { SafeAreaViewProps } from 'react-native-safe-area-context';
 import { colors, spacing } from '@/theme/tokens';
 
 export interface ScreenContainerProps {
@@ -13,6 +14,8 @@ export interface ScreenContainerProps {
     scrollable?: boolean;
     /** Pull-to-refresh control for the scrollable body. */
     refreshControl?: ScrollViewProps['refreshControl'];
+    /** Tab screens omit the bottom edge because the navigator handles it. */
+    edges?: SafeAreaViewProps['edges'];
 }
 
 /**
@@ -24,9 +27,10 @@ export function ScreenContainer({
     contentContainerStyle,
     scrollable = true,
     refreshControl,
+    edges,
 }: ScreenContainerProps): React.JSX.Element {
     return (
-        <SafeAreaView style={styles.safeArea}>
+        <SafeAreaView style={styles.safeArea} edges={edges}>
             {scrollable ? (
                 <ScrollView
                     style={styles.scroll}

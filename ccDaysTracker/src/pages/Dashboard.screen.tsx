@@ -74,9 +74,9 @@ const DashboardScreen = ({
         let data = JSON.parse(JSON.stringify(eligibleDaysQuery.data));
         return (
             <View style={styles.container}>
-                <SafeAreaView style={styles.container}>
+                <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
                     <ScrollView
-                        contentInsetAdjustmentBehavior="automatic"
+                        contentInsetAdjustmentBehavior="never"
                         contentContainerStyle={{ flexGrow: 1 }}
                         refreshControl={
                             <RefreshControl

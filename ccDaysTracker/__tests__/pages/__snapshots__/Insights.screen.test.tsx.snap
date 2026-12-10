@@ -4,7 +4,7 @@ exports[`InsightsScreen renders error message when pace query fails 1`] = `
 <RNCSafeAreaView
   edges={
     {
-      "bottom": "additive",
+      "bottom": "off",
       "left": "additive",
       "right": "additive",
       "top": "additive",
@@ -1533,7 +1533,7 @@ exports[`InsightsScreen renders screen with already-eligible pace data 1`] = `
 <RNCSafeAreaView
   edges={
     {
-      "bottom": "additive",
+      "bottom": "off",
       "left": "additive",
       "right": "additive",
       "top": "additive",
@@ -3321,7 +3321,7 @@ exports[`InsightsScreen renders screen with pace and stats data 1`] = `
 <RNCSafeAreaView
   edges={
     {
-      "bottom": "additive",
+      "bottom": "off",
       "left": "additive",
       "right": "additive",
       "top": "additive",

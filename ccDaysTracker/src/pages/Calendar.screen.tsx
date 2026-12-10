@@ -43,6 +43,7 @@ export function CalendarScreen({ navigation }: CalendarScreenProps): React.JSX.E
 
     return (
         <ScreenContainer
+            edges={['top', 'left', 'right']}
             contentContainerStyle={styles.content}
             refreshControl={
                 <RefreshControl

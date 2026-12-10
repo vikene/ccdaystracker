@@ -22,7 +22,7 @@ export function InsightsScreen(): React.JSX.Element {
     const userInfoQuery = useUserInfo();
 
     return (
-        <ScreenContainer contentContainerStyle={styles.content}>
+        <ScreenContainer edges={['top', 'left', 'right']} contentContainerStyle={styles.content}>
             <InsightsHeader />
 
             {paceQuery.isLoading ? (

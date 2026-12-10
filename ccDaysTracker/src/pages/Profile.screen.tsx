@@ -11,7 +11,7 @@ import agent from "../../agent";
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { ProfileCard, CitizenshipGroup, PreferencesGroup, AccountGroup, DataGroup } from '../components/profile';
-import { colors, typography } from '../theme/tokens';
+import { colors, spacing, typography } from '../theme/tokens';
 
 type Props = {
     navigation: any;
@@ -58,10 +58,11 @@ const ProfileScreen = ({ navigation, setHasTokenExpired }: Props) => {
     }
     if (settingsQuery.isSuccess) {
         return (
-            <SafeAreaView style={{ flex: 1 }}>
+            <SafeAreaView style={{ flex: 1 }} edges={['top', 'left', 'right']}>
                 <ScrollView
-                    contentInsetAdjustmentBehavior="automatic"
-                    contentContainerStyle={{ flexGrow: 1, paddingBottom: 40 }}
+                    style={{ flex: 1 }}
+                    contentInsetAdjustmentBehavior="never"
+                    contentContainerStyle={{ flexGrow: 1, paddingBottom: spacing.xl }}
                     keyboardShouldPersistTaps="handled"
                 >
                     <View style={{

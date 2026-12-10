@@ -5,7 +5,9 @@ import DatePicker from 'react-native-date-picker';
 import { useMutation, useQueryClient } from 'react-query';
 import agent from '../../agent';
 import { ArrivalLogDto } from '../DTOs/incoming/arrivalLog.dto';
+import type { UserInfoDto } from '../DTOs/incoming/userInfo.dto';
 import { ERROR_CODES } from '../ErrorCodes/errorCodes';
+import { useUserInfo } from '@/hooks/useUserInfo';
 import { Card, ScreenContainer } from '@/components/ui';
 import { colors, radii, spacing, typography } from '@/theme/tokens';
 
@@ -20,12 +22,40 @@ const formatDate = (dateValue: Date) =>
     '-' +
     ('0' + dateValue.getDate()).slice(-2);
 
+const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+export const deriveArrivalPrStatus = (
+    arrivalDateIso: string,
+    userInfo?: UserInfoDto,
+): boolean => {
+    if (!userInfo?.IsPermanentResident) {
+        return false;
+    }
+    const prGrantedOn = userInfo.PrGrantedOn;
+    if (
+        prGrantedOn &&
+        ISO_DATE_RE.test(prGrantedOn) &&
+        ISO_DATE_RE.test(arrivalDateIso)
+    ) {
+        return arrivalDateIso >= prGrantedOn;
+    }
+    return true;
+};
+
 const RecordArrivalScreen = ({ navigation }: Props) => {
     const queryClient = useQueryClient();
+    const userInfoQuery = useUserInfo();
     const [dateArrived, setArrivedDate] = useState(new Date());
     const [openArrived, setArrivedOpen] = useState(false);
     const [dateValue, setDateValue] = useState(formatDate(dateArrived));
-    const [isPermanentResident, setIsPermanentResident] = useState(false);
+    const [manualPrOverride, setManualPrOverride] = useState<boolean | null>(
+        null,
+    );
+
+    const isPermanentResident =
+        manualPrOverride ?? deriveArrivalPrStatus(dateValue, userInfoQuery.data);
+    const isAwaitingInitialPrStatus =
+        userInfoQuery.isLoading && manualPrOverride === null;
 
     const handleConfirmArrived = (date: Date) => {
         setArrivedDate(date);
@@ -99,6 +129,9 @@ const RecordArrivalScreen = ({ navigation }: Props) => {
     }
 
     const submitArrival = () => {
+        if (isAwaitingInitialPrStatus) {
+            return;
+        }
         if (dateValue === '') {
             Alert.alert('Please enter a date');
             return;
@@ -151,12 +184,12 @@ const RecordArrivalScreen = ({ navigation }: Props) => {
                     <View style={styles.toggleTextWrap}>
                         <Text style={styles.toggleTitle}>Permanent resident</Text>
                         <Text style={styles.toggleHint}>
-                            Enable if this arrival started PR status.
+                            Enable if you held PR status on this arrival date.
                         </Text>
                     </View>
                     <Switch
                         value={isPermanentResident}
-                        onValueChange={(status) => setIsPermanentResident(status)}
+                        onValueChange={setManualPrOverride}
                     />
                 </View>
             </Card>
@@ -166,6 +199,7 @@ const RecordArrivalScreen = ({ navigation }: Props) => {
                 buttonStyle={styles.primaryButton}
                 containerStyle={styles.primaryButtonContainer}
                 titleStyle={styles.primaryButtonTitle}
+                disabled={isAwaitingInitialPrStatus}
                 onPress={submitArrival}
             />
         </ScreenContainer>

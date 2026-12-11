@@ -24,7 +24,7 @@ export function MonthHeatmap({
     const [gridWidth, setGridWidth] = React.useState(0);
     const cellSize = Math.max(
         0,
-        (gridWidth - spacing.heatmapGap * 6) / 7,
+        Math.floor((gridWidth - spacing.heatmapGap * 6) / 7),
     );
     const cellStyle = { width: cellSize, height: cellSize };
 

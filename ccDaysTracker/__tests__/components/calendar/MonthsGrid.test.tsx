@@ -10,6 +10,7 @@ import type { CalendarDto, CalendarDayStatus } from '@/DTOs/incoming/calendar.dt
 import { MonthHeatmap } from '@/components/calendar/MonthHeatmap';
 import { MonthsGrid } from '@/components/calendar/MonthsGrid';
 import { Card } from '@/components/ui';
+import { spacing } from '@/theme/tokens';
 
 function createCalendar(year: number, status: CalendarDayStatus = 'in'): CalendarDto {
     const dayCount = new Date(year, 1, 29).getMonth() === 1 ? 366 : 365;
@@ -100,4 +101,25 @@ test('renders the empty state and invokes its CTA', async () => {
 
     expect(onRecordArrival).toHaveBeenCalledTimes(1);
     expect(tree.toJSON()).toMatchSnapshot();
+});
+
+test('floors fractional Android container widths so two cards plus gap never overflow', async () => {
+    const fractionalWidth = 356.727294921875;
+    const tree = await renderGrid({
+        calendar: createCalendar(2026),
+        onRecordArrival: jest.fn(),
+    });
+
+    await ReactTestRenderer.act(() => {
+        tree.root.findByProps({ testID: 'months-grid' }).props.onLayout({
+            nativeEvent: { layout: { x: 0, y: 0, width: fractionalWidth, height: 0 } },
+        } as LayoutChangeEvent);
+    });
+
+    const cards = tree.root.findAll(
+        node => node.type === Card && node.props.testID === 'month-card',
+    );
+    const cardWidth = StyleSheet.flatten(cards[0].props.style).width as number;
+    expect(Number.isInteger(cardWidth)).toBe(true);
+    expect(cardWidth * 2 + spacing.lg).toBeLessThanOrEqual(Math.floor(fractionalWidth));
 });

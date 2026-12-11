@@ -39,7 +39,7 @@ export function MonthsGrid({
     onRecordArrival,
 }: MonthsGridProps): React.JSX.Element | null {
     const [gridWidth, setGridWidth] = React.useState(0);
-    const cardWidth = Math.max(0, (gridWidth - spacing.lg) / 2);
+    const cardWidth = Math.max(0, Math.floor((gridWidth - spacing.lg) / 2));
     const cardStyle = gridWidth > 0
         ? { width: cardWidth }
         : styles.unmeasuredCard;

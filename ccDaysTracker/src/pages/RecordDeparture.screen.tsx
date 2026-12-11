@@ -130,7 +130,9 @@ const RecordDepartureScreen = ({ navigation }: Props) => {
                     placeholder="Select date"
                     label="Departed from Canada"
                     onPressIn={(e) => {
-                        e.currentTarget.blur();
+                        if (typeof e.currentTarget === 'object') {
+                            e.currentTarget.blur();
+                        }
                         setDepartedOpen(true);
                     }}
                     value={dateDeparted.toDateString()}

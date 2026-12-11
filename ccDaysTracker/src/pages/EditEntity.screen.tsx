@@ -186,7 +186,9 @@ const EditEntityScreen = ({ navigation }: Props) => {
                     placeholder="Select date"
                     label="Arrived in Canada"
                     onPressIn={(e) => {
-                        e.currentTarget.blur();
+                        if (typeof e.currentTarget === 'object') {
+                            e.currentTarget.blur();
+                        }
                         setArrivedOpen(true);
                     }}
                     value={format(dateArrived, 'MMM dd, yyyy')}
@@ -208,7 +210,9 @@ const EditEntityScreen = ({ navigation }: Props) => {
                     placeholder="Select date"
                     label="Departed from Canada"
                     onPressIn={(e) => {
-                        e.currentTarget.blur();
+                        if (typeof e.currentTarget === 'object') {
+                            e.currentTarget.blur();
+                        }
                         setDepartedOpen(true);
                     }}
                     value={dateDeparted ? format(dateDeparted, 'MMM dd, yyyy') : 'Not set'}

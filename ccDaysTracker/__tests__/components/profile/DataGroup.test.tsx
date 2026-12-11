@@ -23,7 +23,10 @@ describe('DataGroup', () => {
         queryClient = new QueryClient({
             defaultOptions: { queries: { retry: false } },
         });
-        jest.spyOn(Share, 'share').mockResolvedValue({ action: Share.sharedAction });
+        jest.spyOn(Share, 'share').mockResolvedValue({
+            action: Share.sharedAction,
+            activityType: undefined,
+        });
         jest.spyOn(Alert, 'alert').mockImplementation(() => {});
     });
 

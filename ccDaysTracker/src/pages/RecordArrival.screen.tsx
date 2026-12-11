@@ -162,7 +162,9 @@ const RecordArrivalScreen = ({ navigation }: Props) => {
                     placeholder="Select date"
                     label="Arrived in Canada"
                     onPressIn={(e) => {
-                        e.currentTarget.blur();
+                        if (typeof e.currentTarget === 'object') {
+                            e.currentTarget.blur();
+                        }
                         setArrivedOpen(true);
                     }}
                     value={dateArrived.toDateString()}

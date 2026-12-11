@@ -1,0 +1,111 @@
+diff --git a/node_modules/react-native-date-picker/android/build.gradle b/node_modules/react-native-date-picker/android/build.gradle
+index b2803c4..ea10692 100644
+--- a/node_modules/react-native-date-picker/android/build.gradle
++++ b/node_modules/react-native-date-picker/android/build.gradle
+@@ -51,7 +51,7 @@ android {
+     buildTypes {
+         release {
+             minifyEnabled false
+-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
++            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+         }
+     }
+ }
+diff --git a/node_modules/react-native-date-picker/ios/DatePicker.m b/node_modules/react-native-date-picker/ios/DatePicker.m
+index e747f3f..b5d891c 100644
+--- a/node_modules/react-native-date-picker/ios/DatePicker.m
++++ b/node_modules/react-native-date-picker/ios/DatePicker.m
+@@ -4,13 +4,13 @@
+  * This source code is licensed under the MIT license found in the
+  * LICENSE file in the root directory of this source tree.
+  */
+-#import "RCTComponent.h"
++#import <React/RCTComponent.h>
+ #import "DatePicker.h"
+ 
+-#import "RCTUtils.h"
+-#import "UIView+React.h"
+-#import "RCTConvert.h"
+-#import "RCTView.h"
++#import <React/RCTUtils.h>
++#import <React/UIView+React.h>
++#import <React/RCTConvert.h>
++#import <React/RCTView.h>
+ 
+ @interface DatePicker ()
+ 
+diff --git a/node_modules/react-native-date-picker/ios/RNDatePicker.mm b/node_modules/react-native-date-picker/ios/RNDatePicker.mm
+index 7ec2dd2..c681155 100644
+--- a/node_modules/react-native-date-picker/ios/RNDatePicker.mm
++++ b/node_modules/react-native-date-picker/ios/RNDatePicker.mm
+@@ -1,7 +1,7 @@
+ #import "RNDatePicker.h"
+ 
+ #ifdef RCT_NEW_ARCH_ENABLED
+-#import "RCTConvert.h"
++#import <React/RCTConvert.h>
+ #import <React/RCTConversions.h>
+ #import <react/renderer/components/RNDatePickerSpecs/ComponentDescriptors.h>
+ #import <react/renderer/components/RNDatePickerSpecs/EventEmitters.h>
+diff --git a/node_modules/react-native-date-picker/ios/RNDatePickerManager.mm b/node_modules/react-native-date-picker/ios/RNDatePickerManager.mm
+index da42873..c15e6ff 100644
+--- a/node_modules/react-native-date-picker/ios/RNDatePickerManager.mm
++++ b/node_modules/react-native-date-picker/ios/RNDatePickerManager.mm
+@@ -3,7 +3,7 @@
+ #import <React/RCTViewManager.h>
+ 
+ #import "RNDatePickerManager.h"
+-#import "RCTConvert.h"
++#import <React/RCTConvert.h>
+ #import "DatePicker.h"
+ #import "RNDatePicker.h"
+ 
+@@ -94,7 +94,33 @@ RCT_EXPORT_METHOD(openPicker:(NSDictionary *) props
+     dispatch_async(dispatch_get_main_queue(), ^{
+         
+         bool iPad = UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPad;
+-        UIViewController *rootViewController = [UIApplication sharedApplication].delegate.window.rootViewController;
++        UIWindow *keyWindow = nil;
++        for (UIScene *scene in [UIApplication sharedApplication].connectedScenes) {
++            if ((scene.activationState == UISceneActivationStateForegroundActive ||
++                 scene.activationState == UISceneActivationStateForegroundInactive) &&
++                [scene isKindOfClass:[UIWindowScene class]]) {
++                UIWindowScene *windowScene = (UIWindowScene *)scene;
++                for (UIWindow *w in windowScene.windows) {
++                    if (w.isKeyWindow) {
++                        keyWindow = w;
++                        break;
++                    }
++                }
++                if (!keyWindow) {
++                    keyWindow = windowScene.windows.firstObject;
++                }
++                if (keyWindow) {
++                    break;
++                }
++            }
++        }
++        if (!keyWindow && [[UIApplication sharedApplication].delegate respondsToSelector:@selector(window)]) {
++            keyWindow = [UIApplication sharedApplication].delegate.window;
++        }
++        UIViewController *rootViewController = keyWindow.rootViewController;
++        if (!rootViewController) {
++            return;
++        }
+         CGRect rootBounds = rootViewController.view.bounds;
+         NSString * title = [RCTConvert NSString:[props objectForKey:@"title"]];
+         title = [title isEqualToString:@""] ? nil : title;
+diff --git a/node_modules/react-native-date-picker/package.json b/node_modules/react-native-date-picker/package.json
+index 469386d..36460e4 100644
+--- a/node_modules/react-native-date-picker/package.json
++++ b/node_modules/react-native-date-picker/package.json
+@@ -70,9 +70,6 @@
+     "ios": {
+       "componentProvider": {
+         "RNDatePicker": "RNDatePicker"
+-      },
+-      "modulesProvider": {
+-        "RNDatePicker": "RNDatePickerManager"
+       }
+     }
+   }

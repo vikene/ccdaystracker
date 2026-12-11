@@ -10,6 +10,7 @@ import {
     type MonthDayStatus,
     type MonthHeatmapProps,
 } from '@/components/calendar';
+import { spacing } from '@/theme/tokens';
 
 const gridLayoutEvent = {
     nativeEvent: {
@@ -66,3 +67,27 @@ test.each([
         expect(tree.toJSON()).toMatchSnapshot();
     },
 );
+
+test('floors fractional Android grid widths so seven weekday cells plus gaps never overflow', async () => {
+    const fractionalWidth = 143.3636474609375;
+    let tree: ReactTestRenderer.ReactTestRenderer;
+    await ReactTestRenderer.act(() => {
+        tree = ReactTestRenderer.create(
+            <MonthHeatmap monthName="JANUARY" days={createDays(31)} startWeekday={4} />,
+        );
+    });
+    await ReactTestRenderer.act(() => {
+        tree!.root.findByProps({ testID: 'month-heatmap-grid' }).props.onLayout({
+            nativeEvent: { layout: { x: 0, y: 0, width: fractionalWidth, height: 0 } },
+        } as LayoutChangeEvent);
+    });
+
+    const firstCell = tree!.root.findAll(
+        node => node.type === View && node.props.testID === 'month-heatmap-day',
+    )[0];
+    const cellWidth = StyleSheet.flatten(firstCell.props.style).width as number;
+    expect(Number.isInteger(cellWidth)).toBe(true);
+    expect(cellWidth * 7 + spacing.heatmapGap * 6).toBeLessThanOrEqual(
+        Math.floor(fractionalWidth),
+    );
+});
